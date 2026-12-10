@@ -1451,6 +1451,390 @@
    "desc": "Designs games or plays and manages in the esports industry.",
    "start": "Learn game-making tools, maths and storytelling; join school or online teams.",
    "trend": true
+  },
+  {
+   "id": "g-defence",
+   "name": "Armed Forces Officer (Army, Navy, Air Force)",
+   "cat": "Law & Public Service",
+   "desc": "Leads and serves in the defence forces. Entry is by exams such as NDA and CDS and by service selection boards.",
+   "start": "Stay fit, build maths and science, and read the official notices for NDA, CDS and technical entries.",
+   "more": true
+  },
+  {
+   "id": "g-police",
+   "name": "Police / Investigation Officer",
+   "cat": "Law & Public Service",
+   "desc": "Prevents and investigates crime and keeps public order. Entry is through state police exams and the civil services (IPS).",
+   "start": "Build fitness, legal knowledge and clear writing; follow state and UPSC notices.",
+   "more": true
+  },
+  {
+   "id": "g-fire",
+   "name": "Fire and Safety Officer",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Prevents and fights fires and plans safety in buildings and industry.",
+   "start": "Take a recognised fire and safety diploma or degree and basic first-aid training.",
+   "more": true
+  },
+  {
+   "id": "g-merchant",
+   "name": "Merchant Navy Officer / Marine Engineer",
+   "cat": "Transport & Aviation",
+   "desc": "Sails or runs the engines of cargo and passenger ships.",
+   "start": "Courses are by approved maritime institutes; check medical and eyesight rules early.",
+   "more": true
+  },
+  {
+   "id": "g-rail",
+   "name": "Railway Engineer / Loco Pilot",
+   "cat": "Transport & Aviation",
+   "desc": "Runs and maintains trains, tracks and signals. Entry is mostly through railway recruitment exams.",
+   "start": "Build science and maths; follow Railway Recruitment Board notices.",
+   "more": true
+  },
+  {
+   "id": "g-dentist",
+   "name": "Dentist",
+   "cat": "Medicine",
+   "desc": "Diagnoses and treats teeth, gums and mouth problems.",
+   "start": "Biology-based pathway through NEET-UG and BDS.",
+   "more": true
+  },
+  {
+   "id": "g-ayush",
+   "name": "AYUSH Doctor (Ayurveda, Homeopathy, Unani, Siddha)",
+   "cat": "Medicine",
+   "desc": "Practises traditional systems of medicine after an approved degree.",
+   "start": "Biology-based pathway; the entry exam is NEET-UG in India.",
+   "more": true
+  },
+  {
+   "id": "g-radiographer",
+   "name": "Radiology / Imaging Technologist",
+   "cat": "Health & Allied",
+   "desc": "Operates X-ray, CT and MRI machines to make pictures that help doctors diagnose.",
+   "start": "Science diploma or degree in medical imaging technology.",
+   "more": true
+  },
+  {
+   "id": "g-ot-tech",
+   "name": "Operation Theatre / Anaesthesia Technologist",
+   "cat": "Health & Allied",
+   "desc": "Prepares the operating theatre and supports anaesthetists and surgeons.",
+   "start": "Allied-health diploma or degree after Class 12 Science.",
+   "more": true
+  },
+  {
+   "id": "g-ot",
+   "name": "Occupational Therapist",
+   "cat": "Health & Allied",
+   "desc": "Helps people with injury, illness or disability return to daily activities.",
+   "start": "Degree in occupational therapy after Class 12 Science.",
+   "more": true
+  },
+  {
+   "id": "g-med-coder",
+   "name": "Medical Coder / Health Information Specialist",
+   "cat": "Health & Allied",
+   "desc": "Turns medical records into standard codes for insurance and hospital data.",
+   "start": "Short courses in medical coding with a biology or life-science background.",
+   "more": true
+  },
+  {
+   "id": "g-pet",
+   "name": "Animal Behaviourist / Pet Care Professional",
+   "cat": "Life Sciences",
+   "desc": "Trains, grooms and cares for pets and studies animal behaviour.",
+   "start": "Volunteer with shelters; courses in animal care or veterinary support.",
+   "more": true
+  },
+  {
+   "id": "g-dairy",
+   "name": "Dairy / Poultry Technologist",
+   "cat": "Agriculture",
+   "desc": "Runs milk processing, dairy farms or poultry units safely and profitably.",
+   "start": "Diploma or degree in dairy or animal husbandry, plus farm experience.",
+   "more": true
+  },
+  {
+   "id": "g-special-ed",
+   "name": "Special Educator",
+   "cat": "Teaching & Education",
+   "desc": "Teaches children with learning, hearing, vision or movement needs.",
+   "start": "Recognised special-education course; patience and communication matter most.",
+   "more": true
+  },
+  {
+   "id": "g-early-ed",
+   "name": "Early-Childhood Educator",
+   "cat": "Teaching & Education",
+   "desc": "Teaches and cares for young children in preschool and early primary.",
+   "start": "Early-childhood education diploma or degree.",
+   "more": true
+  },
+  {
+   "id": "g-career-couns",
+   "name": "Career Counsellor",
+   "cat": "Teaching & Education",
+   "desc": "Guides students and workers on study and career choices.",
+   "start": "Psychology or education degree plus counselling training.",
+   "more": true
+  },
+  {
+   "id": "g-librarian",
+   "name": "Librarian / Information Scientist",
+   "cat": "Teaching & Education",
+   "desc": "Organises books, journals and online information and helps people find what they need.",
+   "start": "Library and information science degree.",
+   "more": true
+  },
+  {
+   "id": "g-edtech",
+   "name": "Education Technologist / E-learning Designer",
+   "cat": "Teaching & Education",
+   "desc": "Designs online lessons, games and courses.",
+   "start": "Teaching experience plus design, video and simple coding.",
+   "more": true
+  },
+  {
+   "id": "g-wealth",
+   "name": "Financial Planner / Wealth Adviser",
+   "cat": "Commerce & Finance",
+   "desc": "Helps people plan savings, insurance and investments. A certified or registered adviser is needed.",
+   "start": "Learn finance basics and the registration and exam rules of the regulator (SEBI, IRDAI, as relevant).",
+   "more": true
+  },
+  {
+   "id": "g-valuer",
+   "name": "Property Valuer / Real Estate Professional",
+   "cat": "Commerce & Finance",
+   "desc": "Values land and buildings and helps buy, sell and plan property projects.",
+   "start": "Learn area, costing and local law; courses in valuation or real estate.",
+   "more": true
+  },
+  {
+   "id": "g-business-an",
+   "name": "Business Analyst / Product Manager",
+   "cat": "Commerce & Finance",
+   "desc": "Works out what customers need and guides products from idea to launch.",
+   "start": "Learn data, communication and a bit of tech; build a small product.",
+   "more": true
+  },
+  {
+   "id": "g-ip",
+   "name": "Patent Attorney / IP Analyst",
+   "cat": "Law & Public Service",
+   "desc": "Helps inventors and firms protect inventions and brands.",
+   "start": "Science or engineering degree, then legal training in intellectual property.",
+   "more": true
+  },
+  {
+   "id": "g-esg",
+   "name": "Sustainability / Carbon Accounting Analyst",
+   "cat": "Environment",
+   "desc": "Measures a company's emissions and plans ways to cut them.",
+   "start": "Environment, commerce or engineering background plus carbon-accounting courses.",
+   "more": true
+  },
+  {
+   "id": "g-semi",
+   "name": "Semiconductor / VLSI Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs and makes the chips inside phones, cars and computers.",
+   "start": "Electronics or physics degree; learn digital design and a hardware language.",
+   "more": true
+  },
+  {
+   "id": "g-nano",
+   "name": "Nanotechnologist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Works with materials at the scale of atoms and molecules for medicine, energy and electronics.",
+   "start": "Science degree, then a master's or research in nanoscience.",
+   "more": true
+  },
+  {
+   "id": "g-quantum",
+   "name": "Quantum Technology Researcher",
+   "cat": "Research & Basic Sciences",
+   "desc": "Researches quantum computers, sensors and secure communication.",
+   "start": "Strong physics and maths; research degree.",
+   "more": true
+  },
+  {
+   "id": "g-app-dev",
+   "name": "Mobile App Developer",
+   "cat": "Engineering & Technology",
+   "desc": "Builds apps for phones and tablets.",
+   "start": "Learn a programming language and publish a simple app.",
+   "more": true
+  },
+  {
+   "id": "g-tech-writer",
+   "name": "Technical Writer / UX Researcher",
+   "cat": "Design, Media & Communication",
+   "desc": "Explains complex products in simple words, or studies how users behave.",
+   "start": "Clear writing, curiosity and basic tech or psychology.",
+   "more": true
+  },
+  {
+   "id": "g-iot",
+   "name": "IoT / Embedded Systems Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Builds small connected devices such as smart meters and sensors.",
+   "start": "Learn electronics and a small-board such as Arduino.",
+   "more": true
+  },
+  {
+   "id": "g-writer",
+   "name": "Author / Screenwriter / Copywriter",
+   "cat": "Design, Media & Communication",
+   "desc": "Writes books, scripts or advertisements.",
+   "start": "Read widely, write daily and build a portfolio.",
+   "more": true
+  },
+  {
+   "id": "g-rj",
+   "name": "Radio Jockey / News Anchor / Presenter",
+   "cat": "Design, Media & Communication",
+   "desc": "Presents shows and news on radio, TV and online.",
+   "start": "Clear speech, general knowledge and voice practice; mass-communication courses.",
+   "more": true
+  },
+  {
+   "id": "g-film",
+   "name": "Film Director / Cinematographer",
+   "cat": "Design, Media & Communication",
+   "desc": "Directs films or shoots them with cameras and lights.",
+   "start": "Make short films; study a film institute course.",
+   "more": true
+  },
+  {
+   "id": "g-music",
+   "name": "Musician / Music Teacher",
+   "cat": "Design, Media & Communication",
+   "desc": "Performs, composes or teaches music.",
+   "start": "Train with a teacher, practise daily, and learn recording basics.",
+   "more": true
+  },
+  {
+   "id": "g-dance",
+   "name": "Dancer / Choreographer",
+   "cat": "Design, Media & Communication",
+   "desc": "Performs and designs dance for stage, film and teaching.",
+   "start": "Train in a form and learn anatomy and fitness basics.",
+   "more": true
+  },
+  {
+   "id": "g-artist",
+   "name": "Illustrator / Cartoonist / Fine Artist",
+   "cat": "Design, Media & Communication",
+   "desc": "Creates pictures for books, news, games and galleries.",
+   "start": "Draw daily and build a portfolio; fine-arts or design courses.",
+   "more": true
+  },
+  {
+   "id": "g-pe",
+   "name": "Physical Education Teacher / Sports Coach",
+   "cat": "Sports",
+   "desc": "Teaches sport and fitness and trains teams.",
+   "start": "Degree in physical education and coaching certificates.",
+   "more": true
+  },
+  {
+   "id": "g-sports-an",
+   "name": "Sports Analyst",
+   "cat": "Sports",
+   "desc": "Uses data and video to study players and teams.",
+   "start": "Learn statistics and a sport in depth; try free match data.",
+   "more": true
+  },
+  {
+   "id": "g-referee",
+   "name": "Sports Referee / Umpire / Match Official",
+   "cat": "Sports",
+   "desc": "Applies rules and keeps games fair.",
+   "start": "Learn the rules, gain match experience and take official courses.",
+   "more": true
+  },
+  {
+   "id": "g-plumber",
+   "name": "Plumber / Pipefitter",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Installs and repairs water and gas pipes.",
+   "start": "ITI or skill-course training.",
+   "more": true
+  },
+  {
+   "id": "g-carpenter",
+   "name": "Carpenter / Furniture Maker",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Makes and fits wooden furniture and structures.",
+   "start": "ITI or apprenticeship; learn measuring and drawing.",
+   "more": true
+  },
+  {
+   "id": "g-welder",
+   "name": "Welder / Fabricator",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Joins metal parts for buildings, vehicles and machines.",
+   "start": "ITI or skill-course training with safety certification.",
+   "more": true
+  },
+  {
+   "id": "g-auto",
+   "name": "Automobile Technician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Services and repairs cars and bikes.",
+   "start": "ITI or diploma in automobile engineering.",
+   "more": true
+  },
+  {
+   "id": "g-lineman",
+   "name": "Electrical Lineman / Power Technician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Installs and repairs power lines and transformers.",
+   "start": "ITI electrical training with safety certification.",
+   "more": true
+  },
+  {
+   "id": "g-mason",
+   "name": "Mason / Construction Supervisor",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Builds and supervises buildings and roads.",
+   "start": "Skill training and site experience; a diploma opens supervisor roles.",
+   "more": true
+  },
+  {
+   "id": "g-beauty",
+   "name": "Beautician / Hair Stylist",
+   "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
+   "desc": "Offers hair, skin and make-up services and often runs a salon.",
+   "start": "Certified beauty course and a safe, hygienic practice.",
+   "more": true
+  },
+  {
+   "id": "g-tailor",
+   "name": "Tailor / Garment Maker",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Cuts and stitches clothes, and often runs a boutique.",
+   "start": "Practice, pattern-making and basic business skills.",
+   "more": true
+  },
+  {
+   "id": "g-cabin",
+   "name": "Cabin Crew / Airport Services",
+   "cat": "Transport & Aviation",
+   "desc": "Looks after passengers and safety on flights and at airports.",
+   "start": "Communication, languages and fitness; airline or aviation-institute training.",
+   "more": true
+  },
+  {
+   "id": "g-hotel",
+   "name": "Hotel Manager / Hospitality Professional",
+   "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
+   "desc": "Runs hotels, resorts and restaurants.",
+   "start": "Hotel-management diploma or degree.",
+   "more": true
   }
  ],
  "books": [
@@ -1539,6 +1923,10 @@
       {
        "c": "n-mycologist",
        "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
       }
      ],
      "activity": "Make a leaf and insect classification chart from a school-garden walk (no touching unknown plants or insects)."
@@ -1590,6 +1978,22 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-ayush",
+       "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-dairy",
+       "t": "D"
       }
      ],
      "activity": "Plan a balanced tiffin using a food-group chart."
@@ -1632,6 +2036,22 @@
       },
       {
        "c": "t-ev",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
        "t": "D"
       }
      ],
@@ -1680,6 +2100,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Measure your classroom with a ruler and a string; compare results across groups."
@@ -1735,6 +2171,18 @@
       {
        "c": "t-jewellery",
        "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Test everyday objects for float/sink and see-through/opaque."
@@ -1781,6 +2229,18 @@
       },
       {
        "c": "t-baker",
+       "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
        "t": "D"
       }
      ],
@@ -1832,6 +2292,10 @@
       },
       {
        "c": "t-agripreneur",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
        "t": "D"
       }
      ],
@@ -1923,6 +2387,10 @@
       {
        "c": "n-sericulture",
        "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
       }
      ],
      "activity": "Make a table of characteristics of living things from observations of a plant and a classroom pet photo."
@@ -1961,6 +2429,10 @@
       },
       {
        "c": "t-landscape",
+       "t": "D"
+      },
+      {
+       "c": "g-ayush",
        "t": "D"
       }
      ],
@@ -2131,6 +2603,22 @@
       {
        "c": "t-solar",
        "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
       }
      ],
      "activity": "Light a bulb using a cell, wire and switch; draw the circuit with symbols."
@@ -2185,6 +2673,14 @@
       },
       {
        "c": "t-additive",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
        "t": "D"
       }
      ],
@@ -2276,6 +2772,22 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-pe",
+       "t": "D"
       }
      ],
      "activity": "Discuss healthy routines (sleep, food, activity) and design a one-week healthy-habits poster."
@@ -2314,6 +2826,14 @@
       },
       {
        "c": "t-solar",
+       "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
        "t": "D"
       }
      ],
@@ -2366,6 +2886,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Build a simple pendulum and time 20 swings with different lengths."
@@ -2408,6 +2944,14 @@
       },
       {
        "c": "n-bloodbank",
+       "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
+      },
+      {
+       "c": "g-dairy",
        "t": "D"
       }
      ],
@@ -2491,6 +3035,18 @@
       {
        "c": "t-food-photo",
        "t": "F"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
       }
      ],
      "activity": "Make a pinhole camera from a carton; observe an inverted image."
@@ -2656,6 +3212,22 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-ayush",
+       "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-beauty",
+       "t": "E"
       }
      ],
      "activity": "Make a school hygiene and first-aid awareness poster."
@@ -2715,6 +3287,22 @@
       {
        "c": "t-solar",
        "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
       }
      ],
      "activity": "Make a simple electromagnet with a battery and insulated wire; test how many pins it lifts."
@@ -2762,6 +3350,22 @@
       {
        "c": "t-ev",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-pe",
+       "t": "D"
       }
      ],
      "activity": "Test friction by sliding a block over different surfaces."
@@ -2805,6 +3409,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
+      },
+      {
+       "c": "g-auto",
+       "t": "D"
       }
      ],
      "activity": "Show air pressure with a card-over-glass demo; map a recent cyclone's path from public weather data."
@@ -2840,6 +3460,10 @@
       {
        "c": "n-ceramic",
        "t": "F"
+      },
+      {
+       "c": "g-nano",
+       "t": "D"
       }
      ],
      "activity": "Show diffusion with a drop of ink in water at two temperatures."
@@ -2894,6 +3518,10 @@
       },
       {
        "c": "t-baker",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
        "t": "D"
       }
      ],
@@ -2985,6 +3613,18 @@
       {
        "c": "t-food-photo",
        "t": "F"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
       }
      ],
      "activity": "Make a simple periscope and locate image position with a plane mirror."
@@ -3225,6 +3865,18 @@
       {
        "c": "n-bloodbank",
        "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-ot-tech",
+       "t": "D"
+      },
+      {
+       "c": "g-beauty",
+       "t": "E"
       }
      ],
      "activity": "Make a chart comparing plant and animal tissues."
@@ -3280,6 +3932,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Plot distance-time for a walking friend using a stopwatch and tape."
@@ -3382,6 +4050,22 @@
       {
        "c": "t-ev",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
       }
      ],
      "activity": "Test how a trolley's mass changes its acceleration with a rubber band pull."
@@ -3425,6 +4109,14 @@
       {
        "c": "t-solar",
        "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-auto",
+       "t": "D"
       }
      ],
      "activity": "Compare effort needed with a lever, ramp and pulley model."
@@ -3463,6 +4155,22 @@
       },
       {
        "c": "t-jewellery",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
        "t": "D"
       }
      ],
@@ -3506,6 +4214,22 @@
       },
       {
        "c": "t-jewellery",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
        "t": "D"
       }
      ],
@@ -3554,6 +4278,22 @@
       {
        "c": "t-sound",
        "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
       }
      ],
      "activity": "Make a string-and-cup telephone and a tuning-fork water ripple demo (teacher-led)."
@@ -3600,6 +4340,10 @@
       },
       {
        "c": "n-bee",
+       "t": "D"
+      },
+      {
+       "c": "g-dairy",
        "t": "D"
       }
      ],
@@ -3660,6 +4404,22 @@
       {
        "c": "t-video-edit",
        "t": "F"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-librarian",
+       "t": "E"
       }
      ],
      "activity": "Build a classification key for 10 leaves."
@@ -3706,6 +4466,10 @@
       },
       {
        "c": "t-solar",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
        "t": "D"
       }
      ],
@@ -3776,6 +4540,14 @@
       {
        "c": "t-ev",
        "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
+       "t": "D"
       }
      ],
      "activity": "Observe a safe reaction (baking soda + vinegar) and write the word equation."
@@ -3831,6 +4603,10 @@
       {
        "c": "t-chef",
        "t": "D"
+      },
+      {
+       "c": "g-beauty",
+       "t": "E"
       }
      ],
      "activity": "Test pH of safe household items with a natural indicator or pH paper."
@@ -3885,6 +4661,14 @@
       },
       {
        "c": "t-additive",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
        "t": "D"
       }
      ],
@@ -4003,6 +4787,10 @@
       {
        "c": "sports-sci",
        "t": "F"
+      },
+      {
+       "c": "g-ot",
+       "t": "D"
       }
      ],
      "activity": "Measure reaction time using a falling ruler test."
@@ -4045,6 +4833,10 @@
       },
       {
        "c": "n-bee",
+       "t": "D"
+      },
+      {
+       "c": "g-dairy",
        "t": "D"
       }
      ],
@@ -4136,6 +4928,18 @@
       {
        "c": "t-food-photo",
        "t": "F"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
       }
      ],
      "activity": "Trace rays through a glass slab and measure lateral shift."
@@ -4174,6 +4978,10 @@
       },
       {
        "c": "t-photo",
+       "t": "D"
+      },
+      {
+       "c": "g-artist",
        "t": "D"
       }
      ],
@@ -4230,6 +5038,22 @@
       {
        "c": "t-solar",
        "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
       }
      ],
      "activity": "Verify Ohm's law with a low-voltage cell, ammeter and voltmeter."
@@ -4272,6 +5096,22 @@
       },
       {
        "c": "t-ev",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
        "t": "D"
       }
      ],
@@ -4319,6 +5159,10 @@
       },
       {
        "c": "n-waste",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -4380,6 +5224,22 @@
       {
        "c": "t-video-edit",
        "t": "F"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "g-dance",
+       "t": "E"
       }
      ],
      "activity": "Find and extend 5 patterns from tiles, rangoli or calendars."
@@ -4462,6 +5322,14 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Play a number-puzzle game: make every number 1-20 using four 4s."
@@ -4500,6 +5368,10 @@
       },
       {
        "c": "t-data-sci",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
        "t": "D"
       }
      ],
@@ -4575,6 +5447,22 @@
       {
        "c": "t-landscape",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Compute the perimeter and area of your classroom floor with tape and graph paper."
@@ -4622,6 +5510,10 @@
       {
        "c": "t-event",
        "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Use a recipe to double and halve ingredient fractions."
@@ -4664,6 +5556,22 @@
       },
       {
        "c": "t-craft",
+       "t": "D"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
        "t": "D"
       }
      ],
@@ -4708,6 +5616,22 @@
       {
        "c": "t-food-photo",
        "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-dance",
+       "t": "E"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Find lines of symmetry in leaves, letters and rangoli."
@@ -4826,6 +5750,10 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Write expressions for a shopping bill and check with brackets."
@@ -4891,6 +5819,10 @@
       },
       {
        "c": "t-web-dev",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
        "t": "D"
       }
      ],
@@ -4965,6 +5897,14 @@
       },
       {
        "c": "t-web-dev",
+       "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
        "t": "D"
       }
      ],
@@ -5047,6 +5987,10 @@
       },
       {
        "c": "t-event",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
        "t": "D"
       }
      ],
@@ -5290,6 +6234,22 @@
       {
        "c": "t-animator",
        "t": "D"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Tile a page with a repeating shape and note what tiles without gaps."
@@ -5332,6 +6292,10 @@
       },
       {
        "c": "t-web-dev",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
        "t": "D"
       }
      ],
@@ -5525,6 +6489,14 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Solve digit puzzles and test divisibility rules."
@@ -5645,6 +6617,10 @@
       },
       {
        "c": "t-event",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
        "t": "D"
       }
      ],
@@ -5837,6 +6813,10 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Make a number-trick that works for any starting number and explain it in letters."
@@ -5879,6 +6859,18 @@
       },
       {
        "c": "t-landscape",
+       "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
        "t": "D"
       }
      ],
@@ -5952,6 +6944,14 @@
       },
       {
        "c": "t-web-dev",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
        "t": "D"
       }
      ],
@@ -6058,6 +7058,10 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Prove (a+b)² using area tiles."
@@ -6136,6 +7140,22 @@
       {
        "c": "t-landscape",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
+      },
+      {
+       "c": "g-tailor",
+       "t": "D"
       }
      ],
      "activity": "Plan a fence and floor covering for a school-garden plot."
@@ -6191,6 +7211,18 @@
       {
        "c": "t-esports",
        "t": "E"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Run coin and dice experiments and compare results with predictions."
@@ -6234,6 +7266,10 @@
       {
        "c": "t-cloud",
        "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
       }
      ],
      "activity": "Model savings growth month by month as a sequence."
@@ -6453,6 +7489,10 @@
       {
        "c": "n-geodesist",
        "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
       }
      ],
      "activity": "Use a shadow and similar triangles to measure a tree height."
@@ -6507,6 +7547,14 @@
       },
       {
        "c": "t-web-dev",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
+       "t": "D"
+      },
+      {
+       "c": "g-app-dev",
        "t": "D"
       }
      ],
@@ -6660,6 +7708,18 @@
       {
        "c": "t-landscape",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
       }
      ],
      "activity": "Find the area watered by a rotating sprinkler sector."
@@ -6707,6 +7767,18 @@
       {
        "c": "t-additive",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
+      },
+      {
+       "c": "g-mason",
+       "t": "D"
       }
      ],
      "activity": "Compare packaging for a cylinder and cuboid holding the same volume."
@@ -6753,6 +7825,14 @@
       },
       {
        "c": "t-data-sci",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
        "t": "D"
       }
      ],
@@ -6809,6 +7889,18 @@
       {
        "c": "t-esports",
        "t": "E"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Do a repeated-trial experiment and compare experimental and theoretical probability."
@@ -6869,6 +7961,14 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-cabin",
+       "t": "E"
       }
      ],
      "activity": "Locate your school using a globe, latitude and longitude."
@@ -6900,6 +8000,10 @@
       {
        "c": "fisher",
        "t": "F"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
       }
      ],
      "activity": "Label continents and oceans on a blank world map."
@@ -6994,6 +8098,10 @@
       {
        "c": "n-museologist",
        "t": "D"
+      },
+      {
+       "c": "g-librarian",
+       "t": "E"
       }
      ],
      "activity": "Build a timeline of your own life using documents and photos."
@@ -7029,6 +8137,10 @@
       {
        "c": "t-influencer",
        "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Collect 5 names of India and the stories behind them."
@@ -7127,6 +8239,22 @@
       {
        "c": "t-translator",
        "t": "E"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "g-dance",
+       "t": "E"
       }
      ],
      "activity": "Make a class cultural-heritage chart of festivals and crafts."
@@ -7186,6 +8314,18 @@
       {
        "c": "t-translator",
        "t": "E"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
+      },
+      {
+       "c": "g-tech-writer",
+       "t": "E"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
       }
      ],
      "activity": "Map the languages and foods represented by your class."
@@ -7228,6 +8368,14 @@
       },
       {
        "c": "t-event",
+       "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
        "t": "D"
       }
      ],
@@ -7272,6 +8420,14 @@
       {
        "c": "n-policy-an",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Role-play a gram sabha meeting on a village problem."
@@ -7326,6 +8482,22 @@
       },
       {
        "c": "t-landscape",
+       "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
+      },
+      {
+       "c": "g-carpenter",
        "t": "D"
       }
      ],
@@ -7382,6 +8554,22 @@
       {
        "c": "t-landscape",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
+      },
+      {
+       "c": "g-carpenter",
+       "t": "D"
       }
      ],
      "activity": "Map who is responsible for waste, water and roads in your town."
@@ -7424,6 +8612,10 @@
       },
       {
        "c": "t-fashion",
+       "t": "D"
+      },
+      {
+       "c": "g-career-couns",
        "t": "D"
       }
      ],
@@ -7475,6 +8667,10 @@
       },
       {
        "c": "t-craft",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
        "t": "D"
       }
      ],
@@ -7536,6 +8732,10 @@
       {
        "c": "n-sericulture",
        "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
       }
      ],
      "activity": "Label India's physical regions on a blank map."
@@ -7609,6 +8809,10 @@
       },
       {
        "c": "n-climate-risk",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -7961,6 +9165,14 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
+       "t": "D"
       }
      ],
      "activity": "Set up a mock class market with prices and demand."
@@ -8000,6 +9212,10 @@
       {
        "c": "t-agripreneur",
        "t": "D"
+      },
+      {
+       "c": "g-dairy",
+       "t": "D"
       }
      ],
      "activity": "Interview a farmer or read a local-crop calendar."
@@ -8035,6 +9251,14 @@
       {
        "c": "n-customs",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-cabin",
+       "t": "E"
       }
      ],
      "activity": "Mark neighbours, borders and shared rivers on a map."
@@ -8234,6 +9458,10 @@
       {
        "c": "n-social-ent",
        "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
       }
      ],
      "activity": "List infrastructure in your town and what is missing."
@@ -8272,6 +9500,10 @@
       },
       {
        "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "g-wealth",
        "t": "D"
       }
      ],
@@ -8591,6 +9823,14 @@
       {
        "c": "n-cartography-gis",
        "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-cabin",
+       "t": "E"
       }
      ],
      "activity": "Match countries to climate zones and landforms."
@@ -8625,6 +9865,10 @@
       },
       {
        "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -8708,6 +9952,18 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Conduct a mock court on a simple school dispute."
@@ -8743,6 +9999,18 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "List rights and matching duties for a student."
@@ -8813,6 +10081,10 @@
       {
        "c": "n-urban-eco",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
       }
      ],
      "activity": "Map services (water, transport, waste) in your town."
@@ -8864,6 +10136,22 @@
       {
        "c": "t-translator",
        "t": "E"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "g-dance",
+       "t": "E"
+      },
+      {
+       "c": "g-artist",
+       "t": "D"
       }
      ],
      "activity": "Compare art, music or language traditions of two regions."
@@ -8990,6 +10278,10 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-esg",
+       "t": "D"
       }
      ],
      "activity": "Read a weather map and explain pressure and winds."
@@ -9107,6 +10399,14 @@
       {
        "c": "n-policy-an",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Compare features of democratic and non-democratic systems."
@@ -9142,6 +10442,10 @@
       {
        "c": "n-election-an",
        "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Analyse a past constituency result from the Election Commission website."
@@ -9276,6 +10580,10 @@
       {
        "c": "n-archivist",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
       }
      ],
      "activity": "Compare symbols of nationalism in three countries."
@@ -9310,6 +10618,10 @@
       },
       {
        "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -9420,6 +10732,10 @@
       {
        "c": "n-conservation-gen",
        "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
       }
      ],
      "activity": "Survey trees in school and list uses."
@@ -9462,6 +10778,10 @@
       },
       {
        "c": "t-agripreneur",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
        "t": "D"
       }
      ],
@@ -9509,6 +10829,14 @@
       },
       {
        "c": "t-agripreneur",
+       "t": "D"
+      },
+      {
+       "c": "g-dairy",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
        "t": "D"
       }
      ],
@@ -9619,6 +10947,10 @@
       {
        "c": "n-tax",
        "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
       }
      ],
      "activity": "Map road, rail, air and ports for one journey."
@@ -9653,6 +10985,10 @@
       },
       {
        "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "g-police",
        "t": "D"
       }
      ],
@@ -9689,6 +11025,10 @@
       {
        "c": "n-policy-an",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
       }
      ],
      "activity": "List Union, State and Concurrent subjects with examples."
@@ -9723,6 +11063,10 @@
       },
       {
        "c": "n-forensic-psy",
+       "t": "D"
+      },
+      {
+       "c": "g-police",
        "t": "D"
       }
      ],
@@ -9794,6 +11138,14 @@
       {
        "c": "n-policy-an",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Evaluate one democratic outcome using data."
@@ -9907,6 +11259,10 @@
       {
        "c": "n-consumer",
        "t": "D"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
       }
      ],
      "activity": "Compare loan options in a case study."
@@ -9997,6 +11353,22 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Examine a product label and a sample complaint letter."
@@ -10045,6 +11417,10 @@
       {
        "c": "n-instrument",
        "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
       }
      ],
      "activity": "Measure a coin's diameter with vernier calipers or screw gauge and give error."
@@ -10088,6 +11464,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Record velocity of a toy car over distance markers."
@@ -10131,6 +11523,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Study projectile range by launching a safe ball at different angles."
@@ -10174,6 +11582,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
       }
      ],
      "activity": "Show inertia with a coin-and-card demo."
@@ -10212,6 +11636,10 @@
       },
       {
        "c": "t-solar",
+       "t": "D"
+      },
+      {
+       "c": "g-auto",
        "t": "D"
       }
      ],
@@ -10256,6 +11684,22 @@
       {
        "c": "t-drone",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
       }
      ],
      "activity": "Balance a metre scale to find its centre of mass."
@@ -10361,6 +11805,10 @@
       {
        "c": "n-hydrologist",
        "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
       }
      ],
      "activity": "Compare drop times of liquids of different viscosity down a slope."
@@ -10396,6 +11844,10 @@
       {
        "c": "n-ceramic",
        "t": "F"
+      },
+      {
+       "c": "g-nano",
+       "t": "D"
       }
      ],
      "activity": "Study cooling curve of warm water with a thermometer."
@@ -10427,6 +11879,10 @@
       {
        "c": "energy-aud",
        "t": "F"
+      },
+      {
+       "c": "g-auto",
+       "t": "D"
       }
      ],
      "activity": "Discuss how a pressure cooker and fridge work."
@@ -10493,6 +11949,14 @@
       {
        "c": "t-sound",
        "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
       }
      ],
      "activity": "Measure the time period of a simple pendulum for different lengths."
@@ -10535,6 +11999,18 @@
       },
       {
        "c": "t-sound",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
        "t": "D"
       }
      ],
@@ -10584,6 +12060,10 @@
       {
        "c": "n-analytical",
        "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
       }
      ],
      "activity": "Prepare a solution of known molarity (dilute, safe) using school glassware under supervision."
@@ -10622,6 +12102,22 @@
       },
       {
        "c": "t-jewellery",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
        "t": "D"
       }
      ],
@@ -10666,6 +12162,22 @@
       {
        "c": "n-conservation-gen",
        "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-librarian",
+       "t": "E"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
+       "t": "D"
       }
      ],
      "activity": "Plot an atomic-size trend from a data table."
@@ -10705,6 +12217,14 @@
       {
        "c": "t-jewellery",
        "t": "D"
+      },
+      {
+       "c": "g-semi",
+       "t": "D"
+      },
+      {
+       "c": "g-nano",
+       "t": "D"
       }
      ],
      "activity": "Build 3-D molecular models with a kit."
@@ -10736,6 +12256,10 @@
       {
        "c": "food-tech",
        "t": "F"
+      },
+      {
+       "c": "g-auto",
+       "t": "D"
       }
      ],
      "activity": "Measure temperature change when a safe salt dissolves in water."
@@ -10817,6 +12341,10 @@
       },
       {
        "c": "t-ev",
+       "t": "D"
+      },
+      {
+       "c": "g-fire",
        "t": "D"
       }
      ],
@@ -10900,6 +12428,10 @@
       {
        "c": "n-textile-chem",
        "t": "F"
+      },
+      {
+       "c": "g-auto",
+       "t": "D"
       }
      ],
      "activity": "Make models of alkanes, alkenes and benzene."
@@ -11003,6 +12535,18 @@
       {
        "c": "t-web-dev",
        "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-librarian",
+       "t": "E"
+      },
+      {
+       "c": "g-app-dev",
+       "t": "D"
       }
      ],
      "activity": "Classify specimens or pictures using a key."
@@ -11054,6 +12598,10 @@
       {
        "c": "t-landscape",
        "t": "D"
+      },
+      {
+       "c": "g-ayush",
+       "t": "D"
       }
      ],
      "activity": "Make a herbarium sheet of algae, mosses or ferns from pictures."
@@ -11100,6 +12648,18 @@
       },
       {
        "c": "n-sericulture",
+       "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
+      },
+      {
+       "c": "g-dairy",
        "t": "D"
       }
      ],
@@ -11191,6 +12751,22 @@
       {
        "c": "t-jewellery",
        "t": "D"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-radiographer",
+       "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
       }
      ],
      "activity": "Prepare a stem cross-section and view under microscope."
@@ -11222,6 +12798,14 @@
       {
        "c": "physio",
        "t": "F"
+      },
+      {
+       "c": "g-dentist",
+       "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
       }
      ],
      "activity": "Compare tissue slides or diagrams of 4 animal tissues."
@@ -11303,6 +12887,10 @@
       },
       {
        "c": "t-chef",
+       "t": "D"
+      },
+      {
+       "c": "g-ayush",
        "t": "D"
       }
      ],
@@ -11425,6 +13013,10 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-pe",
+       "t": "D"
       }
      ],
      "activity": "Show CO2 release from germinating seeds."
@@ -11507,6 +13099,14 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-ot-tech",
+       "t": "D"
+      },
+      {
+       "c": "g-pe",
+       "t": "D"
       }
      ],
      "activity": "Measure breathing rate before and after light exercise."
@@ -11557,6 +13157,18 @@
       },
       {
        "c": "t-fitness",
+       "t": "D"
+      },
+      {
+       "c": "g-ot-tech",
+       "t": "D"
+      },
+      {
+       "c": "g-med-coder",
+       "t": "E"
+      },
+      {
+       "c": "g-plumber",
        "t": "D"
       }
      ],
@@ -11636,6 +13248,22 @@
       {
        "c": "t-fitness",
        "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-ot",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
       }
      ],
      "activity": "Map muscle-bone pairs in an arm model."
@@ -11670,6 +13298,10 @@
       },
       {
        "c": "n-neuropsy",
+       "t": "D"
+      },
+      {
+       "c": "g-ot",
        "t": "D"
       }
      ],
@@ -11892,6 +13524,10 @@
       {
        "c": "n-opsres",
        "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
       }
      ],
      "activity": "Plot complex numbers in the plane."
@@ -12032,6 +13668,10 @@
       {
        "c": "t-cloud",
        "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
       }
      ],
      "activity": "Model loan EMI or population growth as a sequence."
@@ -12227,6 +13867,14 @@
       {
        "c": "t-data-sci",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Compute mean deviation and variance of class marks."
@@ -12278,6 +13926,18 @@
       {
        "c": "t-esports",
        "t": "E"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-quantum",
+       "t": "E"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Run a dice experiment and compare with theory."
@@ -12331,6 +13991,10 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
       }
      ],
      "activity": "Trace a family or local business from past to present."
@@ -12370,6 +14034,10 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
       }
      ],
      "activity": "Compare sole proprietorship, partnership and company with local examples."
@@ -12408,6 +14076,10 @@
       },
       {
        "c": "t-digital-mkt",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
        "t": "D"
       }
      ],
@@ -12452,6 +14124,14 @@
       {
        "c": "t-event",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
+       "t": "D"
       }
      ],
      "activity": "List services used in one day and who provides them."
@@ -12490,6 +14170,10 @@
       },
       {
        "c": "t-digital-mkt",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
        "t": "D"
       }
      ],
@@ -12534,6 +14218,10 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
       }
      ],
      "activity": "Discuss one company's CSR report."
@@ -12576,6 +14264,14 @@
       },
       {
        "c": "t-digital-mkt",
+       "t": "D"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
        "t": "D"
       }
      ],
@@ -12624,6 +14320,10 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
       }
      ],
      "activity": "Draft a one-page plan for a school-fair stall."
@@ -12667,6 +14367,18 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
+       "t": "D"
       }
      ],
      "activity": "Map the journey of a product from wholesaler to retailer."
@@ -12709,6 +14421,18 @@
       },
       {
        "c": "t-digital-mkt",
+       "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
        "t": "D"
       }
      ],
@@ -12770,6 +14494,14 @@
       {
        "c": "t-data-sci",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Find real examples of statistics in a newspaper."
@@ -12816,6 +14548,14 @@
       },
       {
        "c": "t-data-sci",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
        "t": "D"
       }
      ],
@@ -12864,6 +14604,14 @@
       {
        "c": "t-data-sci",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Build a frequency table from your survey."
@@ -12911,6 +14659,14 @@
       {
        "c": "t-data-sci",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Present the same data as bar, pie and line charts."
@@ -12957,6 +14713,14 @@
       },
       {
        "c": "t-data-sci",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
        "t": "D"
       }
      ],
@@ -13009,6 +14773,14 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Plot height vs shoe size and judge correlation."
@@ -13060,6 +14832,18 @@
       {
        "c": "t-digital-mkt",
        "t": "D"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Build a mini price index from 5 household items."
@@ -13107,6 +14891,14 @@
       {
        "c": "t-data-sci",
        "t": "D"
+      },
+      {
+       "c": "g-business-an",
+       "t": "D"
+      },
+      {
+       "c": "g-sports-an",
+       "t": "D"
       }
      ],
      "activity": "Critique a news chart for misleading scales."
@@ -13145,6 +14937,10 @@
       },
       {
        "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -13349,6 +15145,10 @@
       {
        "c": "n-social-ent",
        "t": "D"
+      },
+      {
+       "c": "g-career-couns",
+       "t": "D"
       }
      ],
      "activity": "Classify local workers as formal or informal."
@@ -13395,6 +15195,10 @@
       },
       {
        "c": "n-waste",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -13518,6 +15322,18 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Match fundamental rights to real-life cases."
@@ -13553,6 +15369,10 @@
       {
        "c": "n-election-an",
        "t": "D"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "Compare FPTP and proportional representation with a toy election."
@@ -13678,6 +15498,18 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Read a summary of a landmark judgment."
@@ -13712,6 +15544,10 @@
       },
       {
        "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -13935,6 +15771,14 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Audit equal access in your school or neighbourhood."
@@ -13969,6 +15813,10 @@
       },
       {
        "c": "n-legal-aid",
+       "t": "D"
+      },
+      {
+       "c": "g-police",
        "t": "D"
       }
      ],
@@ -14005,6 +15853,18 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
+      },
+      {
+       "c": "g-ip",
+       "t": "E"
+      },
+      {
+       "c": "g-referee",
+       "t": "E"
       }
      ],
      "activity": "Classify rights as civil, political, economic and social."
@@ -14040,6 +15900,10 @@
       {
        "c": "n-legal-aid",
        "t": "D"
+      },
+      {
+       "c": "g-police",
+       "t": "D"
       }
      ],
      "activity": "Compare citizenship rules of two countries from official sites."
@@ -14074,6 +15938,10 @@
       },
       {
        "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -14271,6 +16139,10 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
       }
      ],
      "activity": "Cut out continents and fit them together."
@@ -14451,6 +16323,18 @@
       {
        "c": "t-solar",
        "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
+       "t": "D"
+      },
+      {
+       "c": "g-welder",
+       "t": "D"
       }
      ],
      "activity": "Measure temperature of shade and sun surfaces."
@@ -14497,6 +16381,10 @@
       },
       {
        "c": "n-biomed-eng",
+       "t": "D"
+      },
+      {
+       "c": "g-ot-tech",
        "t": "D"
       }
      ],
@@ -14549,6 +16437,10 @@
       {
        "c": "t-agripreneur",
        "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
       }
      ],
      "activity": "Measure humidity with a wet-and-dry bulb setup."
@@ -14587,6 +16479,10 @@
       },
       {
        "c": "n-climate-risk",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -14631,6 +16527,14 @@
       {
        "c": "t-agripreneur",
        "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
       }
      ],
      "activity": "Label ocean floor features on a diagram."
@@ -14673,6 +16577,14 @@
       },
       {
        "c": "t-agripreneur",
+       "t": "D"
+      },
+      {
+       "c": "g-merchant",
+       "t": "D"
+      },
+      {
+       "c": "g-plumber",
        "t": "D"
       }
      ],
@@ -14721,6 +16633,10 @@
       {
        "c": "n-sericulture",
        "t": "D"
+      },
+      {
+       "c": "g-pet",
+       "t": "E"
       }
      ],
      "activity": "Do a school-ground biodiversity count."
@@ -14763,6 +16679,10 @@
       },
       {
        "c": "n-cartography-gis",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
        "t": "D"
       }
      ],
@@ -14838,6 +16758,10 @@
       {
        "c": "n-cartography-gis",
        "t": "D"
+      },
+      {
+       "c": "g-plumber",
+       "t": "D"
       }
      ],
      "activity": "Trace river systems on a map and mark dams."
@@ -14876,6 +16800,10 @@
       },
       {
        "c": "n-climate-risk",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -14955,6 +16883,10 @@
       {
        "c": "n-climate-risk",
        "t": "D"
+      },
+      {
+       "c": "g-fire",
+       "t": "D"
       }
      ],
      "activity": "Prepare a school evacuation map and drill plan."
@@ -15007,6 +16939,18 @@
       {
        "c": "t-influencer",
        "t": "D"
+      },
+      {
+       "c": "g-career-couns",
+       "t": "D"
+      },
+      {
+       "c": "g-tech-writer",
+       "t": "E"
+      },
+      {
+       "c": "g-rj",
+       "t": "E"
       }
      ],
      "activity": "List everyday behaviours and ask what psychology could explain."
@@ -15046,6 +16990,14 @@
       {
        "c": "n-org-psy",
        "t": "D"
+      },
+      {
+       "c": "g-career-couns",
+       "t": "D"
+      },
+      {
+       "c": "g-tech-writer",
+       "t": "E"
       }
      ],
      "activity": "Design a short observation and a questionnaire; compare findings."
@@ -15089,6 +17041,22 @@
       {
        "c": "n-org-psy",
        "t": "D"
+      },
+      {
+       "c": "g-ot",
+       "t": "D"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-career-couns",
+       "t": "D"
       }
      ],
      "activity": "Compare developmental milestones across ages with a chart."
@@ -15128,6 +17096,14 @@
       {
        "c": "n-sign-lang",
        "t": "F"
+      },
+      {
+       "c": "g-ot",
+       "t": "D"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
       }
      ],
      "activity": "Try optical illusions and note how perception differs."
@@ -15171,6 +17147,22 @@
       {
        "c": "n-sport-psy",
        "t": "D"
+      },
+      {
+       "c": "g-ot",
+       "t": "D"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-early-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
+       "t": "D"
       }
      ],
      "activity": "Practise a new skill and plot the learning curve over a week."
@@ -15213,6 +17205,14 @@
       },
       {
        "c": "n-sport-psy",
+       "t": "D"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
        "t": "D"
       }
      ],
@@ -15264,6 +17264,18 @@
       },
       {
        "c": "t-esports",
+       "t": "E"
+      },
+      {
+       "c": "g-special-ed",
+       "t": "D"
+      },
+      {
+       "c": "g-edtech",
+       "t": "D"
+      },
+      {
+       "c": "g-tech-writer",
        "t": "E"
       }
      ],
@@ -15323,6 +17335,22 @@
       },
       {
        "c": "t-drone",
+       "t": "D"
+      },
+      {
+       "c": "g-defence",
+       "t": "D"
+      },
+      {
+       "c": "g-rail",
+       "t": "D"
+      },
+      {
+       "c": "g-career-couns",
+       "t": "D"
+      },
+      {
+       "c": "g-iot",
        "t": "D"
       }
      ],
@@ -15485,6 +17513,10 @@
       {
        "c": "t-event",
        "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
       }
      ],
      "activity": "Document one local custom and what it means."
@@ -15520,6 +17552,10 @@
       {
        "c": "n-election-an",
        "t": "D"
+      },
+      {
+       "c": "g-tech-writer",
+       "t": "E"
       }
      ],
      "activity": "Run a small, anonymous survey and summarise it."
@@ -15606,6 +17642,10 @@
       {
        "c": "n-urban-eco",
        "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
       }
      ],
      "activity": "Compare a village and a city using a data table."
@@ -15652,6 +17692,10 @@
       },
       {
        "c": "n-waste",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
        "t": "D"
       }
      ],
@@ -15796,6 +17840,14 @@
       {
        "c": "t-event",
        "t": "D"
+      },
+      {
+       "c": "g-esg",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
+       "t": "D"
       }
      ],
      "activity": "Record a week of your own pocket money as simple accounts."
@@ -15842,6 +17894,14 @@
       },
       {
        "c": "t-event",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
+       "t": "D"
+      },
+      {
+       "c": "g-hotel",
        "t": "D"
       }
      ],
@@ -16038,6 +18098,18 @@
       {
        "c": "n-insolvency",
        "t": "D"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
+      },
+      {
+       "c": "g-valuer",
+       "t": "D"
+      },
+      {
+       "c": "g-esg",
+       "t": "D"
       }
      ],
      "activity": "Compute depreciation of a bicycle over 5 years."
@@ -16085,6 +18157,10 @@
       {
        "c": "n-tax",
        "t": "D"
+      },
+      {
+       "c": "g-wealth",
+       "t": "D"
       }
      ],
      "activity": "Prepare a simple income statement for a school stall."
@@ -16131,6 +18207,10 @@
       },
       {
        "c": "n-tax",
+       "t": "D"
+      },
+      {
+       "c": "g-wealth",
        "t": "D"
       }
      ],
@@ -16196,6 +18276,18 @@
       },
       {
        "c": "t-translator",
+       "t": "E"
+      },
+      {
+       "c": "g-librarian",
+       "t": "E"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
        "t": "E"
       }
      ],
@@ -16376,6 +18468,22 @@
       },
       {
        "c": "t-translator",
+       "t": "E"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-film",
+       "t": "E"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "g-dance",
        "t": "E"
       }
      ],
