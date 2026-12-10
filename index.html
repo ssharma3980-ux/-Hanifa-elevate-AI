@@ -444,6 +444,26 @@ body.dark .ccx-act,[data-theme=dark] .ccx-act{background:var(--sf2);color:var(--
 .ccx-sel{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.ccx-sel select,.ccx-sel input{font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--sf);color:var(--ink);max-width:100%;flex:1 1 180px}
 .ccx-box{background:var(--sf);border:1.5px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}
 .ccx table{border-collapse:collapse;width:100%;font-size:.88rem}.ccx td,.ccx th{border-bottom:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}
+
+@keyframes ccxUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes ccxFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(8deg)}}
+@keyframes ccxShine{0%{background-position:0 50%}100%{background-position:200% 50%}}
+@keyframes ccxPop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+.ccx-hero{position:relative;overflow:hidden;background-size:200% 200%;animation:ccxShine 12s linear infinite alternate}
+.ccx-fl{position:absolute;font-size:1.6rem;opacity:.28;animation:ccxFloat 5s ease-in-out infinite;pointer-events:none}
+.ccx-hero>*:not(.ccx-fl){position:relative}
+.ccx-stats b{animation:ccxPop .7s both}.ccx-stats div:nth-child(2) b{animation-delay:.12s}.ccx-stats div:nth-child(3) b{animation-delay:.24s}
+.ccx-ch,.ccx-card,.ccx-dh,.ccx-act{animation:ccxUp .45s both}
+.ccx-grid>*:nth-child(1),.ccx-cards>*:nth-child(1){animation-delay:.03s}.ccx-grid>*:nth-child(2),.ccx-cards>*:nth-child(2){animation-delay:.07s}.ccx-grid>*:nth-child(3),.ccx-cards>*:nth-child(3){animation-delay:.11s}.ccx-grid>*:nth-child(4),.ccx-cards>*:nth-child(4){animation-delay:.15s}.ccx-grid>*:nth-child(5),.ccx-cards>*:nth-child(5){animation-delay:.19s}.ccx-grid>*:nth-child(n+6),.ccx-cards>*:nth-child(n+6){animation-delay:.23s}
+.ccx-ch,.ccx-card,.ccx-chip{transition:transform .2s,box-shadow .2s,border-color .2s}
+.ccx-ch:hover,.ccx-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(156,53,135,.18)}.ccx-ch:active,.ccx-chip:active{transform:scale(.97)}
+.ccx-chip.on{animation:ccxPop .35s both;box-shadow:0 4px 12px rgba(156,53,135,.35)}
+.ccx-ic{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--sf2);font-size:1.15rem;margin-right:8px;vertical-align:middle;flex:0 0 auto}
+.ccx-card b{display:flex;align-items:center}
+.ccx-n{transition:transform .25s}.ccx-ch:hover .ccx-n{transform:rotate(-8deg) scale(1.1)}
+.ccx-bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}.ccx-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--teal));border-radius:99px}
+.ccx-sub{display:flex;gap:10px;flex-wrap:wrap}.ccx-sub .ccx-chip{display:inline-flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion:reduce){.ccx *,.ccx{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -1839,12 +1859,16 @@ function mountTV(){const dark=themeNow()==='dark',th=dark?'dark':'light';
 /* ===== Chapter → Career explorer ===== */
 let CCD=null,CCS={tab:'browse',book:null,ch:null,q:'',cat:''};
 const CC_T={D:'Direct',F:'Foundational',E:'Exploratory'};
+const CCSI={Science:'🔬',Mathematics:'📐',Physics:'⚛️',Chemistry:'🧪',Biology:'🧬','Social Science':'🌍',Geography:'🗺️',History:'🏛️','Political Science':'⚖️',Economics:'📈',Accountancy:'🧾','Business Studies':'💼',Psychology:'🧠',Sociology:'👥'};
+const ccSI=x=>CCSI[x]||'📘';
+const CCCI=[['AI','🤖'],['Engineer','⚙️'],['Health','🩺'],['Medic','💊'],['Life','🧬'],['Earth','🌋'],['Environ','🌱'],['Agri','🌾'],['Commerce','💰'],['Design','🎨'],['Media','🎬'],['Law','⚖️'],['Psych','🧠'],['Teach','📚'],['Sport','🏅'],['Hospital','🏨'],['Trade','🛠️'],['Transport','✈️'],['Research','🔭'],['Human','🏛️']];
+const ccCI=x=>{const f=CCCI.find(([k])=>x.includes(k));return f?f[1]:'💼'};
 const ccTag=x=>`<span class="ccx-t ${x}">${CC_T[x]}</span>`;
 function ccLoad(){if(CCD||CCD===false)return;fetch('dat/chapter-career.json').then(r=>r.json()).then(d=>{CCD=d;CCD.byId={};d.careers.forEach(c=>CCD.byId[c.id]=c);if(!CCS.book)CCS.book=d.books[0].key;CCS.cls=String(d.books.find(x=>x.key===CCS.book).cls);if(route()[0]==='chapters')render()}).catch(()=>{CCD=false;if(route()[0]==='chapters')render()})}
 function vChapters(){
  ccLoad();
  let chs=0,links=0;const set=new Set();if(CCD)CCD.books.forEach(b=>b.chapters.forEach(c=>{chs++;c.links.forEach(l=>{set.add(l.c);links++})}));
- const head=`<main class="wrap ccx"><section class="ccx-hero"><p class="eye">NCERT · Classes 6–11</p><h2>What can this chapter lead to?</h2><p>Pick a class, a subject and a chapter. See the careers where that chapter's ideas are used.</p>${CCD?`<div class="ccx-stats"><div><b>${chs}</b><span>chapters</span></div><div><b>${set.size}</b><span>careers</span></div><div><b>${links}</b><span>links</span></div></div>`:''}</section><div class="ccx-leg"><span>${ccTag('D')} used directly in the job</span><span>${ccTag('F')} base for the training</span><span>${ccTag('E')} loose, interest-based</span></div>`;
+ const head=`<main class="wrap ccx"><section class="ccx-hero"><span class="ccx-fl" style="right:10%;top:12%">🔬</span><span class="ccx-fl" style="right:26%;bottom:10%;animation-delay:1.2s">📐</span><span class="ccx-fl" style="right:4%;bottom:22%;animation-delay:2.4s">🚀</span><p class="eye">NCERT · Classes 6–11</p><h2>What can this chapter lead to? ✨</h2><p>Pick a class, a subject and a chapter. See the careers where that chapter's ideas are used.</p>${CCD?`<div class="ccx-stats"><div><b>${chs}</b><span>chapters</span></div><div><b>${set.size}</b><span>careers</span></div><div><b>${links}</b><span>links</span></div></div>`:''}</section><div class="ccx-leg"><span>${ccTag('D')} used directly in the job</span><span>${ccTag('F')} base for the training</span><span>${ccTag('E')} loose, interest-based</span></div>`;
  if(CCD===false)return head+'<div class="ccx-box">The chapter data could not be loaded. Please check your connection and refresh.</div></main>';
  if(!CCD)return head+'<div class="ccx-box">Loading…</div></main>';
  const tabs=[['browse','📚 Chapters'],['careers','💼 Careers'],['crafts','🎨 Arts & crafts'],['cover','📊 Coverage']];
@@ -1855,13 +1879,13 @@ function vChapters(){
   const classes=[...new Set(CCD.books.map(x=>String(x.cls)))];const cl=String(b.cls);
   if(CCS.ch==null){
    h+=`<div class="ccx-step"><i>1</i>Class</div><div class="ccx-row">${classes.map(c=>`<button class="ccx-chip ${c===cl?'on':''}" data-cc="cls" data-v="${c}">Class ${c}</button>`).join('')}</div>`;
-   h+=`<div class="ccx-step"><i>2</i>Subject</div><div class="ccx-row">${CCD.books.filter(x=>String(x.cls)===cl).map(x=>`<button class="ccx-chip ${x.key===b.key?'on':''}" data-cc="bk" data-v="${x.key}">${esc(x.subject)}</button>`).join('')}</div>`;
+   h+=`<div class="ccx-step"><i>2</i>Subject</div><div class="ccx-sub">${CCD.books.filter(x=>String(x.cls)===cl).map(x=>`<button class="ccx-chip ${x.key===b.key?'on':''}" data-cc="bk" data-v="${x.key}"><span>${ccSI(x.subject)}</span>${esc(x.subject)}</button>`).join('')}</div>`;
    h+=`<div class="ccx-status"><b>${esc(b.book)}</b> · ${b.chapters.length} chapters<br>${esc(b.status)}${b.note?' · '+esc(b.note):''}</div>`;
-   h+=`<div class="ccx-step"><i>3</i>Chapter</div><div class="ccx-grid">${b.chapters.map((c,i)=>`<button class="ccx-ch" data-cc="open" data-v="${i}"><span class="ccx-n">${c.n}</span><span><b>${esc(c.title)}</b><small>${c.links.length} careers</small></span></button>`).join('')}</div>`;
+   h+=`<div class="ccx-step"><i>3</i>Chapter</div><div class="ccx-grid">${b.chapters.map((c,i)=>`<button class="ccx-ch" data-cc="open" data-v="${i}"><span class="ccx-n">${c.n}</span><span style="flex:1"><b>${esc(c.title)}</b><small>${ccSI(b.subject)} ${c.links.length} careers</small><span class="ccx-bar"><i style="width:${Math.min(100,c.links.length*12)}%"></i></span></span></button>`).join('')}</div>`;
   }else{const c=b.chapters[CCS.ch];
-   h+=`<button class="ccx-back" data-cc="back" type="button">← All chapters</button><div class="ccx-dh"><span class="small dim">Class ${b.cls} · ${esc(b.subject)} · Chapter ${c.n}</span><h3>${esc(c.title)}</h3></div>`;
+   h+=`<button class="ccx-back" data-cc="back" type="button">← All chapters</button><div class="ccx-dh"><span class="small dim">Class ${b.cls} · ${esc(b.subject)} · Chapter ${c.n}</span><h3>${ccSI(b.subject)} ${esc(c.title)}</h3></div>`;
    [['D','Used directly','The ideas of the chapter are part of the daily work.'],['F','A base for the training','The ideas help you learn the skills later.'],['E','Explore if interested','A looser link, based on interest.']].forEach(([t,n,d])=>{const L=c.links.filter(l=>l.t===t);if(!L.length)return;
-    h+=`<div class="ccx-grp">${ccTag(t)} ${n} <small>${d}</small></div><div class="ccx-cards">${L.map(l=>{const k=CCD.byId[l.c];return `<div class="ccx-card ${t}"><b>${esc(k.name)}</b><div class="small dim">${esc(k.cat)}</div><p>${esc(k.desc)}</p></div>`}).join('')}</div>`});
+    h+=`<div class="ccx-grp">${ccTag(t)} ${n} <small>${d}</small></div><div class="ccx-cards">${L.map(l=>{const k=CCD.byId[l.c];return `<div class="ccx-card ${t}"><b><span class="ccx-ic">${ccCI(k.cat)}</span>${esc(k.name)}</b><div class="small dim">${esc(k.cat)}</div><p>${esc(k.desc)}</p></div>`}).join('')}</div>`});
    h+=`<div class="ccx-act"><h4>🧪 Safe classroom activity</h4><p style="margin:0">${esc(c.activity)} <span class="small dim">(Teacher supervision recommended.)</span></p></div>`;
    h+=`<details class="ccx-box"><summary><b>Sources</b></summary><ul>${b.sources.map(x=>`<li class="small dim">${esc(x)}</li>`).join('')}</ul></details>`;
    h+=`<p class="small dim">For exploration, not prediction. Titles are from secondary sites and not yet checked against ncert.nic.in.</p>`;
@@ -1870,7 +1894,7 @@ function vChapters(){
   const cats=[...new Set(CCD.careers.map(c=>c.cat))].sort();
   const q=CCS.q.toLowerCase();const list=CCD.careers.filter(c=>(!CCS.cat||c.cat===CCS.cat)&&(!q||(c.name+' '+c.desc).toLowerCase().includes(q)));
   h+=`<div class="ccx-sel"><input id="ccq" data-cc="q" placeholder="🔍 Search careers" aria-label="Search careers" value="${esc(CCS.q)}"><select data-cc="cat" aria-label="Category"><option value="">All categories</option>${cats.map(x=>`<option ${x===CCS.cat?'selected':''}>${esc(x)}</option>`).join('')}</select></div><p class="small dim">${list.length} careers</p><div class="ccx-cards">`;
-  h+=list.map(c=>{const u=used[c.id]||[];return `<div class="ccx-card"><b>${esc(c.name)}</b><div class="small dim">${esc(c.cat)}</div><p>${esc(c.desc)}</p><p class="small dim" style="margin-top:6px">In ${u.length} chapter${u.length==1?'':'s'}: ${u.slice(0,6).map(x=>`C${x.b.cls} Ch${x.ch.n}`).join(' · ')}${u.length>6?' · +'+(u.length-6)+' more':''}</p></div>`}).join('')+'</div>';
+  h+=list.map(c=>{const u=used[c.id]||[];return `<div class="ccx-card"><b><span class="ccx-ic">${ccCI(c.cat)}</span>${esc(c.name)}</b><div class="small dim">${esc(c.cat)}</div><p>${esc(c.desc)}</p><p class="small dim" style="margin-top:6px">In ${u.length} chapter${u.length==1?'':'s'}: ${u.slice(0,6).map(x=>`C${x.b.cls} Ch${x.ch.n}`).join(' · ')}${u.length>6?' · +'+(u.length-6)+' more':''}</p></div>`}).join('')+'</div>';
  }else if(CCS.tab==='crafts'){
   h+=`<div class="ccx-status">Starter list only. Links to NCERT ideas are loose and will be verified as the page grows.</div><div class="ccx-cards">`+CCD.crafts.map(c=>`<div class="ccx-card E"><b>${esc(c.name)}</b><p class="small dim">Related ideas: ${esc(c.link)}</p><p>Possible careers: ${esc(c.careers)}</p></div>`).join('')+'</div>';
  }else{
