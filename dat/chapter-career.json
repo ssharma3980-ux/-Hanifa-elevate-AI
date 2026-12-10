@@ -1,0 +1,2592 @@
+{
+ "careers": [
+  {
+   "id": "res-sci",
+   "name": "Research Scientist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Designs experiments and studies how nature works."
+  },
+  {
+   "id": "sci-teacher",
+   "name": "Science Teacher / Professor",
+   "cat": "Teaching & Education",
+   "desc": "Explains science and guides students in classrooms and labs."
+  },
+  {
+   "id": "sci-comm",
+   "name": "Science Communicator / Journalist",
+   "cat": "Media & Communication",
+   "desc": "Explains science to the public through writing, video and museums."
+  },
+  {
+   "id": "lab-tech",
+   "name": "Laboratory Technician",
+   "cat": "Health & Allied",
+   "desc": "Runs tests and maintains equipment in labs and hospitals."
+  },
+  {
+   "id": "data-an",
+   "name": "Data Analyst",
+   "cat": "AI & Data",
+   "desc": "Collects and interprets data to answer questions."
+  },
+  {
+   "id": "botanist",
+   "name": "Botanist / Plant Scientist",
+   "cat": "Life Sciences",
+   "desc": "Studies plants, their growth and uses."
+  },
+  {
+   "id": "zoologist",
+   "name": "Zoologist",
+   "cat": "Life Sciences",
+   "desc": "Studies animals, their behaviour and habitats."
+  },
+  {
+   "id": "ecologist",
+   "name": "Ecologist / Environmental Scientist",
+   "cat": "Environment",
+   "desc": "Studies how living things and surroundings interact."
+  },
+  {
+   "id": "wildlife",
+   "name": "Wildlife Biologist / Forest Officer",
+   "cat": "Environment",
+   "desc": "Protects wildlife and manages forests and reserves."
+  },
+  {
+   "id": "taxon",
+   "name": "Taxonomist",
+   "cat": "Life Sciences",
+   "desc": "Names and classifies living things."
+  },
+  {
+   "id": "dietitian",
+   "name": "Dietitian / Nutritionist",
+   "cat": "Health & Allied",
+   "desc": "Plans healthy food for people and patients."
+  },
+  {
+   "id": "food-tech",
+   "name": "Food Technologist",
+   "cat": "Engineering & Technology",
+   "desc": "Makes food safe, tasty and long-lasting at scale."
+  },
+  {
+   "id": "pub-health",
+   "name": "Public Health Professional",
+   "cat": "Health & Allied",
+   "desc": "Works on disease prevention and community health."
+  },
+  {
+   "id": "doctor",
+   "name": "Doctor (MBBS and specialities)",
+   "cat": "Medicine",
+   "desc": "Diagnoses and treats illness."
+  },
+  {
+   "id": "nurse",
+   "name": "Nurse",
+   "cat": "Health & Allied",
+   "desc": "Provides patient care in hospitals and communities."
+  },
+  {
+   "id": "pharmacist",
+   "name": "Pharmacist",
+   "cat": "Health & Allied",
+   "desc": "Dispenses medicines and advises on safe use."
+  },
+  {
+   "id": "physio",
+   "name": "Physiotherapist",
+   "cat": "Health & Allied",
+   "desc": "Helps people recover movement and strength."
+  },
+  {
+   "id": "geologist",
+   "name": "Geologist",
+   "cat": "Earth Sciences",
+   "desc": "Studies rocks, minerals and the Earth's structure."
+  },
+  {
+   "id": "meteo",
+   "name": "Meteorologist",
+   "cat": "Earth Sciences",
+   "desc": "Forecasts weather and studies climate."
+  },
+  {
+   "id": "astro",
+   "name": "Astronomer / Astrophysicist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Studies stars, planets and the universe."
+  },
+  {
+   "id": "space-eng",
+   "name": "Aerospace / Space Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs rockets, satellites and aircraft."
+  },
+  {
+   "id": "elec-eng",
+   "name": "Electrical Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs power systems and electrical machines."
+  },
+  {
+   "id": "ece-eng",
+   "name": "Electronics Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs circuits, sensors and communication devices."
+  },
+  {
+   "id": "electrician",
+   "name": "Electrician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Installs and repairs electrical wiring and equipment."
+  },
+  {
+   "id": "mech-eng",
+   "name": "Mechanical Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs machines, engines and tools."
+  },
+  {
+   "id": "civil-eng",
+   "name": "Civil Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Plans and builds roads, bridges and buildings."
+  },
+  {
+   "id": "chem-eng",
+   "name": "Chemical Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Scales up chemical processes for industry."
+  },
+  {
+   "id": "mat-sci",
+   "name": "Materials Scientist / Metallurgist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Develops metals, plastics and new materials."
+  },
+  {
+   "id": "chemist",
+   "name": "Chemist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Studies substances and their reactions."
+  },
+  {
+   "id": "forensic",
+   "name": "Forensic Scientist",
+   "cat": "Law & Public Service",
+   "desc": "Analyses evidence for investigations."
+  },
+  {
+   "id": "water-eng",
+   "name": "Water Treatment / Environmental Engineer",
+   "cat": "Environment",
+   "desc": "Cleans water and manages waste and pollution."
+  },
+  {
+   "id": "agri-sci",
+   "name": "Agricultural Scientist",
+   "cat": "Agriculture",
+   "desc": "Improves crops, soil and farming methods."
+  },
+  {
+   "id": "geneticist",
+   "name": "Geneticist",
+   "cat": "Life Sciences",
+   "desc": "Studies heredity and genes."
+  },
+  {
+   "id": "biotech",
+   "name": "Biotechnologist",
+   "cat": "Life Sciences",
+   "desc": "Uses living cells to make medicines, food and materials."
+  },
+  {
+   "id": "microbio",
+   "name": "Microbiologist",
+   "cat": "Life Sciences",
+   "desc": "Studies bacteria, viruses and other microbes."
+  },
+  {
+   "id": "patho",
+   "name": "Pathologist",
+   "cat": "Medicine",
+   "desc": "Diagnoses disease by examining tissues and fluids."
+  },
+  {
+   "id": "optom",
+   "name": "Optometrist",
+   "cat": "Health & Allied",
+   "desc": "Tests eyes and prescribes vision correction."
+  },
+  {
+   "id": "optic-eng",
+   "name": "Optical / Photonics Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs lenses, cameras, lasers and fibre optics."
+  },
+  {
+   "id": "audio-eng",
+   "name": "Sound / Acoustic Engineer",
+   "cat": "Design, Media & Communication",
+   "desc": "Designs how sound is recorded, heard and controlled."
+  },
+  {
+   "id": "physicist",
+   "name": "Physicist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Studies matter, energy, forces and motion."
+  },
+  {
+   "id": "nuclear",
+   "name": "Nuclear / Energy Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Works on power generation and radiation safety."
+  },
+  {
+   "id": "navigator",
+   "name": "Surveyor / Cartographer / GIS Analyst",
+   "cat": "Earth Sciences",
+   "desc": "Measures land and makes maps."
+  },
+  {
+   "id": "psychol",
+   "name": "Psychologist / Counsellor",
+   "cat": "Psychology & Social Work",
+   "desc": "Supports mental wellbeing and development."
+  },
+  {
+   "id": "paed",
+   "name": "Paediatrician",
+   "cat": "Medicine",
+   "desc": "Cares for the health of children and teenagers."
+  },
+  {
+   "id": "marine",
+   "name": "Marine Biologist / Oceanographer",
+   "cat": "Life Sciences",
+   "desc": "Studies oceans and sea life."
+  },
+  {
+   "id": "sports-sci",
+   "name": "Sports Scientist / Coach",
+   "cat": "Sports",
+   "desc": "Improves training, fitness and performance."
+  },
+  {
+   "id": "climate",
+   "name": "Climate Scientist",
+   "cat": "Environment",
+   "desc": "Studies climate change and its impact."
+  },
+  {
+   "id": "renew",
+   "name": "Renewable Energy Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs solar, wind and clean-energy systems."
+  },
+  {
+   "id": "hvac",
+   "name": "Refrigeration & HVAC Technician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Installs and services cooling and heating systems."
+  },
+  {
+   "id": "mining",
+   "name": "Mining Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Plans safe extraction of minerals."
+  },
+  {
+   "id": "pharma-chem",
+   "name": "Pharmaceutical Scientist",
+   "cat": "Medicine",
+   "desc": "Develops and tests medicines."
+  },
+  {
+   "id": "vet",
+   "name": "Veterinarian",
+   "cat": "Medicine",
+   "desc": "Treats animals and protects animal health."
+  },
+  {
+   "id": "hort",
+   "name": "Horticulturist / Farm Manager",
+   "cat": "Agriculture",
+   "desc": "Grows and manages gardens, orchards and farms."
+  },
+  {
+   "id": "soil",
+   "name": "Soil Scientist",
+   "cat": "Agriculture",
+   "desc": "Studies soil health and fertility."
+  },
+  {
+   "id": "metrol",
+   "name": "Metrologist / Quality Inspector",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Ensures measurements and products meet standards."
+  },
+  {
+   "id": "cell-bio",
+   "name": "Cell Biologist / Histologist",
+   "cat": "Life Sciences",
+   "desc": "Studies cells and tissues under the microscope."
+  },
+  {
+   "id": "embryo",
+   "name": "Embryologist / Reproductive Scientist",
+   "cat": "Medicine",
+   "desc": "Works in fertility science and reproductive biology."
+  },
+  {
+   "id": "pilot",
+   "name": "Pilot / Air Traffic Controller",
+   "cat": "Transport & Aviation",
+   "desc": "Flies aircraft or guides air traffic."
+  },
+  {
+   "id": "fisher",
+   "name": "Fisheries Scientist",
+   "cat": "Agriculture",
+   "desc": "Manages fish farming and aquatic resources."
+  },
+  {
+   "id": "robotics",
+   "name": "Robotics / Automation Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Builds machines that sense, decide and move."
+  },
+  {
+   "id": "planner",
+   "name": "Disaster Management Officer",
+   "cat": "Law & Public Service",
+   "desc": "Prepares for and responds to floods, storms and quakes."
+  },
+  {
+   "id": "clock",
+   "name": "Calendar / Timekeeping Scientist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Keeps national time standards and navigation signals."
+  },
+  {
+   "id": "energy-aud",
+   "name": "Energy Auditor",
+   "cat": "Environment",
+   "desc": "Finds ways to save energy in buildings and factories."
+  },
+  {
+   "id": "occ-health",
+   "name": "Occupational Health & Safety Officer",
+   "cat": "Law & Public Service",
+   "desc": "Keeps workplaces safe."
+  },
+  {
+   "id": "bio-chem",
+   "name": "Biochemist",
+   "cat": "Life Sciences",
+   "desc": "Studies chemical processes inside living things."
+  },
+  {
+   "id": "astro-nav",
+   "name": "Satellite & Navigation Specialist",
+   "cat": "Engineering & Technology",
+   "desc": "Works on GPS, remote sensing and satellite data."
+  },
+  {
+   "id": "plant-bio",
+   "name": "Plant Breeder",
+   "cat": "Agriculture",
+   "desc": "Develops improved crop varieties."
+  },
+  {
+   "id": "dermato",
+   "name": "Dermatologist / Cosmetic Scientist",
+   "cat": "Medicine",
+   "desc": "Cares for skin and develops safe skincare products."
+  },
+  {
+   "id": "sci-writer",
+   "name": "Textbook / Science Content Creator",
+   "cat": "Media & Communication",
+   "desc": "Creates learning material, games and videos."
+  }
+ ],
+ "books": [
+  {
+   "key": "6-sci",
+   "cls": 6,
+   "subject": "Science",
+   "book": "Curiosity (Class 6)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.teachoo.com/subjects/science/class-6 (retrieved 2026-11-04, stored copy)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "The Wonderful World of Science",
+     "links": [
+      {
+       "c": "res-sci",
+       "t": "D"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "D"
+      },
+      {
+       "c": "sci-comm",
+       "t": "D"
+      },
+      {
+       "c": "lab-tech",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "sci-writer",
+       "t": "E"
+      }
+     ],
+     "activity": "Ask 3 questions about your school yard, pick one, and plan a simple test to answer it."
+    },
+    {
+     "n": 2,
+     "title": "Diversity in the Living World",
+     "links": [
+      {
+       "c": "taxon",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "marine",
+       "t": "E"
+      }
+     ],
+     "activity": "Make a leaf and insect classification chart from a school-garden walk (no touching unknown plants or insects)."
+    },
+    {
+     "n": 3,
+     "title": "Mindful Eating: A Path to a Healthy Body",
+     "links": [
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "hort",
+       "t": "E"
+      }
+     ],
+     "activity": "Plan a balanced tiffin using a food-group chart."
+    },
+    {
+     "n": 4,
+     "title": "Exploring Magnets",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "E"
+      }
+     ],
+     "activity": "Sort classroom objects into magnetic and non-magnetic with a bar magnet."
+    },
+    {
+     "n": 5,
+     "title": "Measurement of Length and Motion",
+     "links": [
+      {
+       "c": "metrol",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure your classroom with a ruler and a string; compare results across groups."
+    },
+    {
+     "n": 6,
+     "title": "Materials Around Us",
+     "links": [
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Test everyday objects for float/sink and see-through/opaque."
+    },
+    {
+     "n": 7,
+     "title": "Temperature and its Measurement",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "nurse",
+       "t": "D"
+      },
+      {
+       "c": "hvac",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Record daily shade temperature for a week with a school thermometer under teacher supervision."
+    },
+    {
+     "n": 8,
+     "title": "A Journey through States of Water",
+     "links": [
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      },
+      {
+       "c": "geologist",
+       "t": "E"
+      },
+      {
+       "c": "fisher",
+       "t": "E"
+      }
+     ],
+     "activity": "Draw and label the water cycle; observe condensation on a cold glass."
+    },
+    {
+     "n": 9,
+     "title": "Methods of Separation in Everyday Life",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Separate sand, salt and iron filings using sieving, evaporation and a magnet."
+    },
+    {
+     "n": 10,
+     "title": "Living Creatures: Exploring Their Characteristics",
+     "links": [
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "microbio",
+       "t": "F"
+      },
+      {
+       "c": "vet",
+       "t": "F"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "cell-bio",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a table of characteristics of living things from observations of a plant and a classroom pet photo."
+    },
+    {
+     "n": 11,
+     "title": "Nature's Treasures",
+     "links": [
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "List natural resources used in one day at home and mark renewable ones."
+    },
+    {
+     "n": 12,
+     "title": "Beyond Earth",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "sci-comm",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "E"
+      }
+     ],
+     "activity": "Build a simple model of the Sun, Earth and Moon with fruit and a torch in a dark room."
+    }
+   ]
+  },
+  {
+   "key": "7-sci",
+   "cls": 7,
+   "subject": "Science",
+   "book": "Curiosity (Class 7)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.teachoo.com/subjects/science/class-7"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "The Ever-Evolving World of Science",
+     "links": [
+      {
+       "c": "res-sci",
+       "t": "D"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "D"
+      },
+      {
+       "c": "sci-comm",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "lab-tech",
+       "t": "F"
+      },
+      {
+       "c": "sci-writer",
+       "t": "E"
+      }
+     ],
+     "activity": "Trace one invention (e.g. the thermometer) back through history in a short timeline."
+    },
+    {
+     "n": 2,
+     "title": "Exploring Substances: Acidic, Basic and Neutral",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Use a natural indicator (red-cabbage or turmeric) to test safe household liquids; no tasting."
+    },
+    {
+     "n": 3,
+     "title": "Electricity: Circuits and Their Components",
+     "links": [
+      {
+       "c": "electrician",
+       "t": "D"
+      },
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "energy-aud",
+       "t": "E"
+      }
+     ],
+     "activity": "Light a bulb using a cell, wire and switch; draw the circuit with symbols."
+    },
+    {
+     "n": 4,
+     "title": "The World of Metals and Non-metals",
+     "links": [
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "E"
+      }
+     ],
+     "activity": "Compare shine, sound and conduction of a few safe samples."
+    },
+    {
+     "n": 5,
+     "title": "Changes Around Us: Physical and Chemical",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify 10 everyday changes (melting ice, rusting, cooking) as physical or chemical."
+    },
+    {
+     "n": 6,
+     "title": "Adolescence: A Stage of Growth and Change",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "paed",
+       "t": "D"
+      },
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss healthy routines (sleep, food, activity) and design a one-week healthy-habits poster."
+    },
+    {
+     "n": 7,
+     "title": "Heat Transfer in Nature",
+     "links": [
+      {
+       "c": "hvac",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare which spoon (metal, wood, plastic) feels warmer in a cup of warm water."
+    },
+    {
+     "n": 8,
+     "title": "Measurement of Time and Motion",
+     "links": [
+      {
+       "c": "clock",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a simple pendulum and time 20 swings with different lengths."
+    },
+    {
+     "n": 9,
+     "title": "Life Processes in Animals",
+     "links": [
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "vet",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "nurse",
+       "t": "F"
+      }
+     ],
+     "activity": "Count breathing and pulse rate before and after light exercise."
+    },
+    {
+     "n": 10,
+     "title": "Life Processes in Plants",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      }
+     ],
+     "activity": "Grow beans in two conditions (light and dark) and record growth for two weeks."
+    },
+    {
+     "n": 11,
+     "title": "Light: Shadows and Reflections",
+     "links": [
+      {
+       "c": "optic-eng",
+       "t": "D"
+      },
+      {
+       "c": "optom",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "audio-eng",
+       "t": "E"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a pinhole camera from a carton; observe an inverted image."
+    },
+    {
+     "n": 12,
+     "title": "Earth, Moon and the Sun",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Track the Moon's phase daily for a month on a chart."
+    }
+   ]
+  },
+  {
+   "key": "8-sci",
+   "cls": 8,
+   "subject": "Science",
+   "book": "Curiosity (Class 8)",
+   "status": "Partially verified: 13 titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.teachoo.com/subjects/science/class-8"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Exploring the Investigative World of Science",
+     "links": [
+      {
+       "c": "res-sci",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "lab-tech",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      },
+      {
+       "c": "sci-comm",
+       "t": "F"
+      }
+     ],
+     "activity": "Plan a fair test: change one variable, keep others same, record results in a table."
+    },
+    {
+     "n": 2,
+     "title": "The Invisible Living World: Beyond Our Naked Eye",
+     "links": [
+      {
+       "c": "microbio",
+       "t": "D"
+      },
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe prepared slides or digital-microscope images of cells under teacher guidance."
+    },
+    {
+     "n": 3,
+     "title": "Health: The Ultimate Treasure",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "nurse",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "D"
+      },
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "pharmacist",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a school hygiene and first-aid awareness poster."
+    },
+    {
+     "n": 4,
+     "title": "Electricity: Magnetic and Heating Effects",
+     "links": [
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "electrician",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a simple electromagnet with a battery and insulated wire; test how many pins it lifts."
+    },
+    {
+     "n": 5,
+     "title": "Exploring Forces",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      }
+     ],
+     "activity": "Test friction by sliding a block over different surfaces."
+    },
+    {
+     "n": 6,
+     "title": "Pressure, Winds, Storms and Cyclones",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Show air pressure with a card-over-glass demo; map a recent cyclone's path from public weather data."
+    },
+    {
+     "n": 7,
+     "title": "Particulate Nature of Matter",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "biotech",
+       "t": "E"
+      }
+     ],
+     "activity": "Show diffusion with a drop of ink in water at two temperatures."
+    },
+    {
+     "n": 8,
+     "title": "Nature of Matter: Elements, Compounds and Mixtures",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Sort samples into elements, compounds and mixtures with a card game."
+    },
+    {
+     "n": 9,
+     "title": "The Amazing World of Solutes, Solvents and Solutions",
+     "links": [
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "F"
+      },
+      {
+       "c": "chemist",
+       "t": "F"
+      }
+     ],
+     "activity": "Find how much salt dissolves in warm vs cool water."
+    },
+    {
+     "n": 10,
+     "title": "Light: Mirrors and Lenses",
+     "links": [
+      {
+       "c": "optic-eng",
+       "t": "D"
+      },
+      {
+       "c": "optom",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "sci-comm",
+       "t": "E"
+      },
+      {
+       "c": "cell-bio",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a simple periscope and locate image position with a plane mirror."
+    },
+    {
+     "n": 11,
+     "title": "Keeping Time with the Skies",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "clock",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a sundial and mark shadow lengths through the day."
+    },
+    {
+     "n": 12,
+     "title": "How Nature Works in Harmony",
+     "links": [
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "hort",
+       "t": "F"
+      },
+      {
+       "c": "zoologist",
+       "t": "F"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw a food web of a local pond or field."
+    },
+    {
+     "n": 13,
+     "title": "Our Home: Earth, a Unique Life-Sustaining Planet",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a layered model of the Earth with clay."
+    }
+   ]
+  },
+  {
+   "key": "9-sci",
+   "cls": 9,
+   "subject": "Science",
+   "book": "Exploration (Class 9)",
+   "status": "Verified against two secondary sources (13 titles agree); not checked against ncert.nic.in",
+   "sources": [
+    "https://www.studyrankers.com/2026/04/class-9-science-exploration-solutions.html (retrieved 2026-12-10)",
+    "https://schools.aglasem.com/ncert-books-class-9-science/"
+   ],
+   "note": "Chapter 11 title is spelt 'Reproduction: How Life Continue' on the source page; shown here as 'Continues' (likely typo) - confirm against NCERT.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Exploration: Entering the World of Secondary Science",
+     "links": [
+      {
+       "c": "res-sci",
+       "t": "D"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "D"
+      },
+      {
+       "c": "lab-tech",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "sci-comm",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a lab safety checklist and measure a length with vernier-style repeated readings (teacher-led)."
+    },
+    {
+     "n": 2,
+     "title": "Cell: The Building Block of Life",
+     "links": [
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "D"
+      },
+      {
+       "c": "microbio",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "embryo",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe onion-peel cells under the microscope and draw them."
+    },
+    {
+     "n": 3,
+     "title": "Tissues in Action",
+     "links": [
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a chart comparing plant and animal tissues."
+    },
+    {
+     "n": 4,
+     "title": "Describing Motion Around Us",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot distance-time for a walking friend using a stopwatch and tape."
+    },
+    {
+     "n": 5,
+     "title": "Exploring Mixtures and their Separation",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Separate ink colours by paper chromatography."
+    },
+    {
+     "n": 6,
+     "title": "How Forces Affect Motion",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      }
+     ],
+     "activity": "Test how a trolley's mass changes its acceleration with a rubber band pull."
+    },
+    {
+     "n": 7,
+     "title": "Work, Energy, and Simple Machines",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "elec-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare effort needed with a lever, ramp and pulley model."
+    },
+    {
+     "n": 8,
+     "title": "Journey Inside the Atom",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "nuclear",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "F"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "E"
+      }
+     ],
+     "activity": "Build a model of atoms using clay balls."
+    },
+    {
+     "n": 9,
+     "title": "Atomic Foundations of Matter",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "mining",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a periodic-table card game of first 20 elements."
+    },
+    {
+     "n": 10,
+     "title": "Sound Waves: Characteristics and Applications",
+     "links": [
+      {
+       "c": "audio-eng",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "marine",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "E"
+      }
+     ],
+     "activity": "Make a string-and-cup telephone and a tuning-fork water ripple demo (teacher-led)."
+    },
+    {
+     "n": 11,
+     "title": "Reproduction: How Life Continues",
+     "links": [
+      {
+       "c": "embryo",
+       "t": "D"
+      },
+      {
+       "c": "geneticist",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "vet",
+       "t": "F"
+      },
+      {
+       "c": "hort",
+       "t": "F"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare reproduction in plants and animals using a chart."
+    },
+    {
+     "n": 12,
+     "title": "Patterns in Life: Diversity and Classification",
+     "links": [
+      {
+       "c": "taxon",
+       "t": "D"
+      },
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "wildlife",
+       "t": "F"
+      },
+      {
+       "c": "geneticist",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a classification key for 10 leaves."
+    },
+    {
+     "n": 13,
+     "title": "Earth as a System: Energy, Matter, and Life",
+     "links": [
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw a diagram of the carbon cycle with arrows for human and natural flows."
+    }
+   ]
+  },
+  {
+   "key": "10-sci",
+   "cls": 10,
+   "subject": "Science",
+   "book": "Science (Class 10, current book 2026-27)",
+   "status": "Verified against two secondary sources (13 chapters); not checked against ncert.nic.in. New Class 10 books are expected from 2027-28.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-10-science-syllabus/ (retrieved 2026-12-09)",
+    "https://schools.aglasem.com/ncert-books-class-10-science/"
+   ],
+   "note": "Class 10 science chapters are the current (rationalised) NCERT book.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Chemical Reactions and Equations",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe a safe reaction (baking soda + vinegar) and write the word equation."
+    },
+    {
+     "n": 2,
+     "title": "Acids, Bases and Salts",
+     "links": [
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "dermato",
+       "t": "F"
+      }
+     ],
+     "activity": "Test pH of safe household items with a natural indicator or pH paper."
+    },
+    {
+     "n": 3,
+     "title": "Metals and Non-metals",
+     "links": [
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "elec-eng",
+       "t": "F"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare corrosion of nails in different conditions over a week."
+    },
+    {
+     "n": 4,
+     "title": "Carbon and its Compounds",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "bio-chem",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Build ball-and-stick models of simple hydrocarbons."
+    },
+    {
+     "n": 5,
+     "title": "Life Processes",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "nurse",
+       "t": "D"
+      },
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "F"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Test for starch in a leaf kept in light vs dark (teacher-led)."
+    },
+    {
+     "n": 6,
+     "title": "Control and Coordination",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "E"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure reaction time using a falling ruler test."
+    },
+    {
+     "n": 7,
+     "title": "How do Organisms Reproduce?",
+     "links": [
+      {
+       "c": "embryo",
+       "t": "D"
+      },
+      {
+       "c": "geneticist",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "vet",
+       "t": "F"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      }
+     ],
+     "activity": "Grow a potato or money-plant cutting and record roots."
+    },
+    {
+     "n": 8,
+     "title": "Heredity",
+     "links": [
+      {
+       "c": "geneticist",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Survey simple traits (e.g. attached earlobes) in the class and tabulate."
+    },
+    {
+     "n": 9,
+     "title": "Light – Reflection and Refraction",
+     "links": [
+      {
+       "c": "optic-eng",
+       "t": "D"
+      },
+      {
+       "c": "optom",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace rays through a glass slab and measure lateral shift."
+    },
+    {
+     "n": 10,
+     "title": "The Human Eye and the Colourful World",
+     "links": [
+      {
+       "c": "optom",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "optic-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "sci-comm",
+       "t": "E"
+      }
+     ],
+     "activity": "Make a paper-disc spectrum or a glass-of-water rainbow with sunlight."
+    },
+    {
+     "n": 11,
+     "title": "Electricity",
+     "links": [
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "electrician",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      }
+     ],
+     "activity": "Verify Ohm's law with a low-voltage cell, ammeter and voltmeter."
+    },
+    {
+     "n": 12,
+     "title": "Magnetic Effects of Electric Current",
+     "links": [
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "doctor",
+       "t": "E"
+      }
+     ],
+     "activity": "Show deflection of a compass needle near a current-carrying wire."
+    },
+    {
+     "n": 13,
+     "title": "Our Environment",
+     "links": [
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Audit waste in your class for a week and propose a reduction plan."
+    }
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "cls": 6,
+   "subject": "Mathematics (Ganita Prakash)",
+   "status": "Pending",
+   "note": "10 chapters reported by two secondary sources; only titles 1-6 seen so far."
+  },
+  {
+   "cls": 7,
+   "subject": "Mathematics (Ganita Prakash Part 1 & 2)",
+   "status": "Pending",
+   "note": "Chapter list not yet captured."
+  },
+  {
+   "cls": 8,
+   "subject": "Mathematics (Ganita Prakash Part 1 & 2)",
+   "status": "Pending",
+   "note": "Chapter list not yet captured."
+  },
+  {
+   "cls": 9,
+   "subject": "Mathematics (Ganita Manjari Part 1)",
+   "status": "Pending",
+   "note": "Only Part 1 reported published; Part 2 and Social Science Part 2 pending as of the sources found."
+  },
+  {
+   "cls": 10,
+   "subject": "Mathematics",
+   "status": "Pending",
+   "note": "Existing book; chapter list not yet captured."
+  },
+  {
+   "cls": "6-10",
+   "subject": "Social Science",
+   "status": "Pending",
+   "note": "New books phased; not yet captured."
+  },
+  {
+   "cls": 11,
+   "subject": "Physics, Chemistry, Biology, Maths",
+   "status": "Pending",
+   "note": "Current books (19 chapters in Biology per aglasem); new books expected 2027-28."
+  },
+  {
+   "cls": 11,
+   "subject": "Commerce (Accountancy, Business Studies, Economics)",
+   "status": "Pending",
+   "note": "Current books; not yet captured."
+  },
+  {
+   "cls": 11,
+   "subject": "Humanities (History, Political Science, Geography, Sociology, Psychology)",
+   "status": "Pending",
+   "note": "Current books; Political Science revision in progress."
+  },
+  {
+   "cls": "6-11",
+   "subject": "English, Hindi, Arts, Vocational, Computer subjects",
+   "status": "Pending",
+   "note": "Not yet captured."
+  }
+ ],
+ "crafts": [
+  {
+   "name": "Pottery & Ceramics",
+   "link": "Class 6-8 Materials, Changes (heat, clay)",
+   "careers": "Ceramic artist, studio potter, ceramic engineer"
+  },
+  {
+   "name": "Textile & Handloom Design",
+   "link": "Fibres, dyes, acids/bases",
+   "careers": "Textile designer, dyer, handloom entrepreneur"
+  },
+  {
+   "name": "Metal Craft & Jewellery",
+   "link": "Metals and non-metals",
+   "careers": "Jewellery designer, metalsmith, hallmark assayer"
+  },
+  {
+   "name": "Paper Craft & Packaging",
+   "link": "Materials, separation",
+   "careers": "Packaging designer, paper technologist"
+  },
+  {
+   "name": "Model Making & Prototyping",
+   "link": "Forces, motion, electricity",
+   "careers": "Prototype maker, product designer, architectural modeller"
+  },
+  {
+   "name": "Natural Dyes & Printing",
+   "link": "Acids, bases, indicators",
+   "careers": "Natural-dye entrepreneur, textile printer"
+  },
+  {
+   "name": "Candle & Soap Making (supervised)",
+   "link": "Chemical changes, solutions",
+   "careers": "Small-scale chemical entrepreneur, cosmetic formulator"
+  },
+  {
+   "name": "Herbarium & Botanical Illustration",
+   "link": "Plant diversity",
+   "careers": "Botanical illustrator, herbarium curator"
+  }
+ ]
+}

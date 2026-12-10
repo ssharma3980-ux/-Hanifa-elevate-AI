@@ -417,6 +417,13 @@ dl.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}d
 .soc a:hover{transform:translateY(-3px) scale(1.08);filter:drop-shadow(0 6px 8px #0004)}.soc a:focus-visible{outline:3px solid var(--tp);outline-offset:3px;transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){.soc a{transition:none}.soc a:hover{transform:none}}
 .mot{padding:20px 0 40px}.mot-hero{display:flex;gap:18px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#1e3a6e,#5b3d9a 60%,#1f7f7a);color:#fff;border-radius:18px;padding:24px;margin-bottom:22px}.mot-hero h2{color:#fff;margin:4px 0 8px}.mot-hero img{width:150px;height:auto;border-radius:12px;background:rgba(255,255,255,.08)}.mot-h{font-size:1.35rem;margin:26px 0 12px;color:#1e3a6e}.mq-grid,.mh-grid,.mp-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.mq,.mh,.mp{background:#fff;border:1px solid #e3e6f0;border-radius:14px;padding:16px;box-shadow:0 2px 8px rgba(30,58,110,.06)}.mq-ar{font-size:1.5rem;line-height:1.9;color:#1e3a6e;margin:0 0 6px}.mq-hi,.mq-en{margin:4px 0;font-size:.95rem}.mq-ref,.mh-ref,.mp-f,.mp-src{font-size:.8rem;color:#5b3d9a;font-weight:600}.mh-t{font-size:1rem;margin:0 0 8px}.mot-books{display:flex;gap:10px;margin-bottom:12px}.mot-books img{border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.2)}.mp{display:flex;gap:12px}.mp h3{margin:0;font-size:1.05rem}.mp p{margin:4px 0;font-size:.92rem}.mp blockquote{margin:6px 0;padding-left:10px;border-left:3px solid #1f7f7a;color:#24445e;font-style:italic;font-size:.9rem}.mp-av{flex:0 0 52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#5b3d9a,#1f7f7a);color:#fff;font-weight:700;display:grid;place-items:center;font-size:1.1rem}.mot-note{font-size:.82rem;color:#55607a;margin:10px 0}
+.cc-note{border-left:4px solid var(--to);background:var(--sf2);padding:10px 14px;border-radius:10px;font-size:.9rem;margin:10px 0}
+.cc-sel{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.cc-sel select,.cc-sel input{font:inherit;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--sf);color:var(--ink);max-width:100%}
+.cc-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}.cc-ch{text-align:left;cursor:pointer;font:inherit;color:var(--ink);background:var(--sf);border:1.5px solid var(--line);border-radius:14px;padding:12px}.cc-ch:hover{border-color:var(--purple)}
+.cc-t{display:inline-block;font:700 .72rem var(--b);padding:2px 9px;border-radius:999px;color:#fff}.cc-t.D{background:#1C7A4C}.cc-t.F{background:#3E6FB0}.cc-t.E{background:#7A2E6C}
+.cc-tab{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.cc-tab button{font:700 .88rem var(--b);border:1.5px solid var(--line);background:var(--sf);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}.cc-tab button.on{background:var(--purple);border-color:var(--purple);color:#fff}
+.cc table{border-collapse:collapse;width:100%;font-size:.9rem}.cc td,.cc th{border-bottom:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}
+.cc-stat{display:inline-block;margin:4px 18px 4px 0}.cc-stat b{display:block;font-size:1.5rem;color:var(--purple)}
 </style>
 </head>
 <body>
@@ -1808,13 +1815,53 @@ function mountTV(){const dark=themeNow()==='dark',th=dark?'dark':'light';
  put('tvbox2','embed-widget-mini-symbol-overview.js',{symbol:'NSE:NIFTY',width:'100%',height:220,locale:'en',dateRange:'12M',colorTheme:th,isTransparent:true,autosize:false,largeChartUrl:''},220)}
 
 /* ---------- ROUTER ---------- */
-const NAV=[['home','home'],['path','path'],['achievers','achievers'],['quest','quest'],['quest12','quest12'],['nav','nav'],['apt','apt'],['assess','assess'],['jobs','jobs'],['scholar','scholar'],['gujreg','gujreg'],['books','books'],['motivation','motivation'],['sports','sports'],['streams','streams'],['careers','careers'],['colleges','colleges'],['abroad','abroad'],['courses','courses'],['mentor','mentor'],['dash','dash'],['session','session']];
+
+/* ===== Chapter → Career explorer ===== */
+let CCD=null,CCS={tab:'browse',book:null,ch:null,q:'',cat:''};
+const CC_T={D:'Direct',F:'Foundational',E:'Exploratory'};
+const ccTag=x=>`<span class="cc-t ${x}">${CC_T[x]}</span>`;
+function ccLoad(){if(CCD||CCD===false)return;fetch('dat/chapter-career.json').then(r=>r.json()).then(d=>{CCD=d;CCD.byId={};d.careers.forEach(c=>CCD.byId[c.id]=c);CCS.book=CCS.book||d.books[0].key;if(route()[0]==='chapters')render()}).catch(()=>{CCD=false;if(route()[0]==='chapters')render()})}
+function vChapters(){
+ ccLoad();
+ const head=`<main class="wrap cc"><p class="eye">Chapter → Career · NCERT Science, Classes 6–10 (growing)</p><h2>What can this chapter lead to?</h2><div class="cc-note"><b>For exploration, not prediction.</b> ${ccTag('D')} the chapter's ideas are used in the job · ${ccTag('F')} the ideas are a base for the training · ${ccTag('E')} a looser, interest-based link. Chapter titles come from secondary websites and are <b>not yet checked against ncert.nic.in</b>. No salaries, fees or exam details are shown.</div>`;
+ if(CCD===false)return head+card('<p>The chapter data could not be loaded. Please check your connection and refresh.</p>')+'</main>';
+ if(!CCD)return head+card('<p>Loading…</p>')+'</main>';
+ const tabs=[['browse','Browse by chapter'],['careers','Career index'],['crafts','Arts & crafts'],['cover','Coverage']];
+ let h=head+`<div class="cc-tab" role="tablist">${tabs.map(([k,n])=>`<button role="tab" aria-selected="${CCS.tab===k}" class="${CCS.tab===k?'on':''}" data-cc="tab" data-v="${k}">${n}</button>`).join('')}</div>`;
+ const used={};CCD.books.forEach(b=>b.chapters.forEach(ch=>ch.links.forEach(l=>(used[l.c]=used[l.c]||[]).push({b,ch,t:l.t}))));
+ if(CCS.tab==='browse'){
+  const b=CCD.books.find(x=>x.key===CCS.book)||CCD.books[0];
+  h+=`<div class="cc-sel"><label>Class &amp; subject <select data-cc="book">${CCD.books.map(x=>`<option value="${x.key}" ${x.key===b.key?'selected':''}>Class ${x.cls} ${esc(x.subject)} — ${esc(x.book)}</option>`).join('')}</select></label></div><p class="small dim"><b>Status:</b> ${esc(b.status)}${b.note?' · '+esc(b.note):''}</p>`;
+  if(CCS.ch==null)h+=`<div class="cc-grid">${b.chapters.map((c,i)=>`<button class="cc-ch" data-cc="open" data-v="${i}"><b>${c.n}. ${esc(c.title)}</b><br><span class="small dim">${c.links.length} career links</span></button>`).join('')}</div>`;
+  else{const c=b.chapters[CCS.ch];
+   h+=card(`<button class="pill" data-cc="back" type="button">← All chapters</button><h3>Class ${b.cls} · Ch ${c.n}: ${esc(c.title)}</h3><table><tr><th>Career</th><th>Link</th><th>What they do</th></tr>${c.links.map(l=>{const k=CCD.byId[l.c];return `<tr><td><b>${esc(k.name)}</b><br><span class="small dim">${esc(k.cat)}</span></td><td>${ccTag(l.t)}</td><td>${esc(k.desc)}</td></tr>`}).join('')}</table><h3>Safe classroom activity</h3><p>${esc(c.activity)} <span class="small dim">(Teacher supervision recommended.)</span></p><h3>Sources</h3><ul>${b.sources.map(x=>`<li class="small dim">${esc(x)}</li>`).join('')}</ul>`)}
+ }else if(CCS.tab==='careers'){
+  const cats=[...new Set(CCD.careers.map(c=>c.cat))].sort();
+  const q=CCS.q.toLowerCase();const list=CCD.careers.filter(c=>(!CCS.cat||c.cat===CCS.cat)&&(!q||(c.name+' '+c.desc).toLowerCase().includes(q)));
+  h+=`<div class="cc-sel"><input id="ccq" data-cc="q" placeholder="Search careers" aria-label="Search careers" value="${esc(CCS.q)}"><select data-cc="cat" aria-label="Category"><option value="">All categories</option>${cats.map(x=>`<option ${x===CCS.cat?'selected':''}>${esc(x)}</option>`).join('')}</select><span class="small dim">${list.length} careers</span></div>`;
+  h+=list.map(c=>{const u=used[c.id]||[];return card(`<b>${esc(c.name)}</b> <span class="pill">${esc(c.cat)}</span><p>${esc(c.desc)}</p><p class="small dim">In ${u.length} chapter${u.length==1?'':'s'}: ${u.slice(0,10).map(x=>`C${x.b.cls} Ch${x.ch.n} ${ccTag(x.t)}`).join(' · ')}${u.length>10?' · +'+(u.length-10)+' more':''}</p>`)}).join('');
+ }else if(CCS.tab==='crafts'){
+  h+=`<div class="cc-note">Starter list only. Links to NCERT ideas are loose (mostly Exploratory) and will be verified as the page grows.</div>`+CCD.crafts.map(c=>card(`<b>${esc(c.name)}</b><p class="small dim">Related ideas: ${esc(c.link)}</p><p>Possible careers: ${esc(c.careers)}</p>`)).join('');
+ }else{
+  const set=new Set();let links=0,chs=0;CCD.books.forEach(b=>b.chapters.forEach(c=>{chs++;c.links.forEach(l=>{set.add(l.c);links++})}));
+  h+=card(`<span class="cc-stat"><b>${chs}</b>chapters mapped</span><span class="cc-stat"><b>${set.size}</b>distinct careers</span><span class="cc-stat"><b>${links}</b>chapter→career links</span><p class="small dim">Distinct careers and links are counted separately: one career can link to many chapters.</p>`)
+   +card(`<h3>Done (partially verified)</h3><table>${CCD.books.map(b=>`<tr><td>Class ${b.cls} ${esc(b.subject)}</td><td>${b.chapters.length} chapters</td><td class="small dim">${esc(b.status)}</td></tr>`).join('')}</table>`)
+   +card(`<h3>Not yet done</h3><table>${CCD.pending.map(p=>`<tr><td>Class ${esc(p.cls)} ${esc(p.subject)}</td><td class="small dim">${esc(p.note)}</td></tr>`).join('')}</table><p class="small dim">Simple Hindi explanations of hard terms are planned.</p>`);
+ }
+ return h+'</main>';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(!b||b.tagName==='SELECT'||b.tagName==='INPUT')return;const a=b.dataset.cc,v=b.dataset.v;
+ if(a==='tab'){CCS.tab=v;CCS.ch=null}else if(a==='open'){CCS.ch=+v}else if(a==='back'){CCS.ch=null}else return;render();scrollTo(0,0)});
+document.addEventListener('change',e=>{const b=e.target.closest('[data-cc]');if(!b)return;if(b.dataset.cc==='book'){CCS.book=b.value;CCS.ch=null}else if(b.dataset.cc==='cat'){CCS.cat=b.value}else return;render()});
+document.addEventListener('input',e=>{const b=e.target.closest('[data-cc="q"]');if(!b)return;CCS.q=b.value;const p=b.selectionStart;render();const n=document.getElementById('ccq');if(n){n.focus();n.setSelectionRange(p,p)}});
+Object.assign(T.en,{chapters:"Chapter → Career"});Object.assign(T.hi,{chapters:"अध्याय → करियर"});Object.assign(T.gu,{chapters:"પ્રકરણ → કારકિર્દી"});
+const NAV=[['home','home'],['path','path'],['achievers','achievers'],['quest','quest'],['quest12','quest12'],['nav','nav'],['apt','apt'],['assess','assess'],['jobs','jobs'],['scholar','scholar'],['gujreg','gujreg'],['books','books'],['motivation','motivation'],['sports','sports'],['streams','streams'],['careers','careers'],['chapters','chapters'],['colleges','colleges'],['abroad','abroad'],['courses','courses'],['mentor','mentor'],['dash','dash'],['session','session']];
 function route(){return (location.hash||'#home').slice(1).split('/')}
 function render(){evSync();const [r,arg]=route();document.documentElement.lang=LANG;
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
  const ls=document.getElementById('langsel');if(!ls.options.length)ls.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');ls.value=LANG;
  document.getElementById('nav').innerHTML=NAV.map(([h,k])=>`<a href="#${h}" class="${r===h||(h==='jobs'&&r==='market')?'on':''}">${t(k)}</a>`).join('');
- const V={home:vHome,books:vBooks,motivation:vMotivation,session:vSession,achievers:vAch,jobs:vJobs,scholar:vScholar,gujreg:vGujreg,market:vMarket,sports:vSports,report:vReport,path:vPath,nav:vNav,cert:vCert,quest:vQuest,quest12:vQuest12,apt:vApt,assess:vAssess,streams:vStreams,careers:vCareers,career:vCareer,colleges:vColleges,abroad:vAbroad,courses:vCourses,mentor:vMentor,support:vSupport,dash:vDash,login:vLogin,admin:vAdmin,privacy:vPrivacy}[r]||vHome;
+ const V={home:vHome,books:vBooks,motivation:vMotivation,session:vSession,achievers:vAch,jobs:vJobs,scholar:vScholar,gujreg:vGujreg,market:vMarket,sports:vSports,report:vReport,path:vPath,nav:vNav,cert:vCert,quest:vQuest,quest12:vQuest12,apt:vApt,assess:vAssess,streams:vStreams,careers:vCareers,chapters:vChapters,career:vCareer,colleges:vColleges,abroad:vAbroad,courses:vCourses,mentor:vMentor,support:vSupport,dash:vDash,login:vLogin,admin:vAdmin,privacy:vPrivacy}[r]||vHome;
  document.getElementById('app').innerHTML=V(arg);
  const on=document.querySelector('nav.main a.on');if(on)on.scrollIntoView({block:'nearest',inline:'center'});
  document.getElementById('bnav').innerHTML=[['home','🏠','Home'],['path','🧭','My Path'],['jobs','💼','Jobs'],['scholar','🎓','Scholar'],['colleges','🏛️','Colleges'],['dash','📌','My Space']].map(([h,i,lb])=>`<a href="#${h}" class="${(r||'home')===h||(h==='careers'&&r==='career')||(h==='jobs'&&r==='market')?'on':''}"><span>${i}</span>${lb}</a>`).join('');
