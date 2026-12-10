@@ -2039,6 +2039,10 @@
        "t": "D"
       },
       {
+       "c": "g-lineman",
+       "t": "D"
+      },
+      {
        "c": "g-rail",
        "t": "D"
       },
@@ -2048,10 +2052,6 @@
       },
       {
        "c": "g-semi",
-       "t": "D"
-      },
-      {
-       "c": "g-iot",
        "t": "D"
       }
      ],
@@ -2605,6 +2605,10 @@
        "t": "D"
       },
       {
+       "c": "g-lineman",
+       "t": "D"
+      },
+      {
        "c": "g-rail",
        "t": "D"
       },
@@ -2615,10 +2619,6 @@
       {
        "c": "g-ip",
        "t": "E"
-      },
-      {
-       "c": "g-semi",
-       "t": "D"
       }
      ],
      "activity": "Light a bulb using a cell, wire and switch; draw the circuit with symbols."
@@ -3289,6 +3289,10 @@
        "t": "D"
       },
       {
+       "c": "g-lineman",
+       "t": "D"
+      },
+      {
        "c": "g-fire",
        "t": "D"
       },
@@ -3299,10 +3303,6 @@
       {
        "c": "g-radiographer",
        "t": "D"
-      },
-      {
-       "c": "g-ip",
-       "t": "E"
       }
      ],
      "activity": "Make a simple electromagnet with a battery and insulated wire; test how many pins it lifts."
@@ -5040,6 +5040,10 @@
        "t": "D"
       },
       {
+       "c": "g-lineman",
+       "t": "D"
+      },
+      {
        "c": "g-rail",
        "t": "D"
       },
@@ -5050,10 +5054,6 @@
       {
        "c": "g-ip",
        "t": "E"
-      },
-      {
-       "c": "g-semi",
-       "t": "D"
       }
      ],
      "activity": "Verify Ohm's law with a low-voltage cell, ammeter and voltmeter."
@@ -5099,6 +5099,10 @@
        "t": "D"
       },
       {
+       "c": "g-lineman",
+       "t": "D"
+      },
+      {
        "c": "g-rail",
        "t": "D"
       },
@@ -5108,10 +5112,6 @@
       },
       {
        "c": "g-semi",
-       "t": "D"
-      },
-      {
-       "c": "g-iot",
        "t": "D"
       }
      ],
