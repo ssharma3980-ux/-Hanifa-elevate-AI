@@ -462,6 +462,7 @@ body.dark .ccx-act,[data-theme=dark] .ccx-act{background:var(--sf2);color:var(--
 .ccx-card b{display:flex;align-items:center}
 .ccx-n{transition:transform .25s}.ccx-ch:hover .ccx-n{transform:rotate(-8deg) scale(1.1)}
 .ccx-hid{display:inline-block;margin:4px 0 0;font:700 .68rem var(--b);padding:2px 9px;border-radius:999px;background:linear-gradient(90deg,#D4915A,#9C3587);color:#fff}
+.ccx-tr{background:linear-gradient(90deg,#3E8E8A,#3E6FB0)}
 .ccx-bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}.ccx-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--teal));border-radius:99px}
 .ccx-sub{display:flex;gap:10px;flex-wrap:wrap}.ccx-sub .ccx-chip{display:inline-flex;align-items:center;gap:6px}
 @media (prefers-reduced-motion:reduce){.ccx *,.ccx{animation:none!important;transition:none!important}}
@@ -1858,7 +1859,7 @@ function mountTV(){const dark=themeNow()==='dark',th=dark?'dark':'light';
 /* ---------- ROUTER ---------- */
 
 /* ===== Chapter → Career explorer ===== */
-let CCD=null,CCS={tab:'browse',book:null,ch:null,q:'',cat:'',hid:false};
+let CCD=null,CCS={tab:'browse',book:null,ch:null,q:'',cat:'',hid:false,trd:false};
 const CC_T={D:'Direct',F:'Foundational',E:'Exploratory'};
 const CCSI={Science:'🔬',Mathematics:'📐',Physics:'⚛️',Chemistry:'🧪',Biology:'🧬','Social Science':'🌍',Geography:'🗺️',History:'🏛️','Political Science':'⚖️',Economics:'📈',Accountancy:'🧾','Business Studies':'💼',Psychology:'🧠',Sociology:'👥'};
 const ccSI=x=>CCSI[x]||'📘';
@@ -1886,16 +1887,16 @@ function vChapters(){
   }else{const c=b.chapters[CCS.ch];
    h+=`<button class="ccx-back" data-cc="back" type="button">← All chapters</button><div class="ccx-dh"><span class="small dim">Class ${b.cls} · ${esc(b.subject)} · Chapter ${c.n}</span><h3>${ccSI(b.subject)} ${esc(c.title)}</h3></div>`;
    [['D','Used directly','The ideas of the chapter are part of the daily work.'],['F','A base for the training','The ideas help you learn the skills later.'],['E','Explore if interested','A looser link, based on interest.']].forEach(([t,n,d])=>{const L=c.links.filter(l=>l.t===t);if(!L.length)return;
-    h+=`<div class="ccx-grp">${ccTag(t)} ${n} <small>${d}</small></div><div class="ccx-cards">${L.map(l=>{const k=CCD.byId[l.c];return `<div class="ccx-card ${t}"><b><span class="ccx-ic">${ccCI(k.cat)}</span>${esc(k.name)}</b>${k.niche?'<span class="ccx-hid">🔎 Hidden career</span>':''}<div class="small dim">${esc(k.cat)}</div><p>${esc(k.desc)}</p></div>`}).join('')}</div>`});
+    h+=`<div class="ccx-grp">${ccTag(t)} ${n} <small>${d}</small></div><div class="ccx-cards">${L.map(l=>{const k=CCD.byId[l.c];return `<div class="ccx-card ${t}"><b><span class="ccx-ic">${ccCI(k.cat)}</span>${esc(k.name)}</b>${k.niche?'<span class="ccx-hid">🔎 Hidden career</span>':''}${k.trend?'<span class="ccx-hid ccx-tr">🚀 New-age career</span>':''}<div class="small dim">${esc(k.cat)}</div><p>${esc(k.desc)}</p>${k.start?`<p class="small dim" style="margin-top:6px"><b>How to start:</b> ${esc(k.start)}</p>`:''}</div>`}).join('')}</div>`});
    h+=`<div class="ccx-act"><h4>🧪 Safe classroom activity</h4><p style="margin:0">${esc(c.activity)} <span class="small dim">(Teacher supervision recommended.)</span></p></div>`;
    h+=`<details class="ccx-box"><summary><b>Sources</b></summary><ul>${b.sources.map(x=>`<li class="small dim">${esc(x)}</li>`).join('')}</ul></details>`;
    h+=`<p class="small dim">For exploration, not prediction. Titles are from secondary sites and not yet checked against ncert.nic.in.</p>`;
   }
  }else if(CCS.tab==='careers'){
   const cats=[...new Set(CCD.careers.map(c=>c.cat))].sort();
-  const q=CCS.q.toLowerCase();const list=CCD.careers.filter(c=>(!CCS.hid||c.niche)&&(!CCS.cat||c.cat===CCS.cat)&&(!q||(c.name+' '+c.desc).toLowerCase().includes(q)));
-  h+=`<div class="ccx-sel"><input id="ccq" data-cc="q" placeholder="🔍 Search careers" aria-label="Search careers" value="${esc(CCS.q)}"><select data-cc="cat" aria-label="Category"><option value="">All categories</option>${cats.map(x=>`<option ${x===CCS.cat?'selected':''}>${esc(x)}</option>`).join('')}</select></div><div class="ccx-row"><button class="ccx-chip ${CCS.hid?'on':''}" data-cc="hid" type="button">🔎 Hidden careers only (${CCD.careers.filter(c=>c.niche).length})</button></div><p class="small dim">${list.length} careers</p><div class="ccx-cards">`;
-  h+=list.map(c=>{const u=used[c.id]||[];return `<div class="ccx-card"><b><span class="ccx-ic">${ccCI(c.cat)}</span>${esc(c.name)}</b>${c.niche?'<span class="ccx-hid">🔎 Hidden career</span>':''}<div class="small dim">${esc(c.cat)}</div><p>${esc(c.desc)}</p><p class="small dim" style="margin-top:6px">In ${u.length} chapter${u.length==1?'':'s'}: ${u.slice(0,6).map(x=>`C${x.b.cls} Ch${x.ch.n}`).join(' · ')}${u.length>6?' · +'+(u.length-6)+' more':''}</p></div>`}).join('')+'</div>';
+  const q=CCS.q.toLowerCase();const list=CCD.careers.filter(c=>(!CCS.hid||c.niche)&&(!CCS.trd||c.trend)&&(!CCS.cat||c.cat===CCS.cat)&&(!q||(c.name+' '+c.desc).toLowerCase().includes(q)));
+  h+=`<div class="ccx-sel"><input id="ccq" data-cc="q" placeholder="🔍 Search careers" aria-label="Search careers" value="${esc(CCS.q)}"><select data-cc="cat" aria-label="Category"><option value="">All categories</option>${cats.map(x=>`<option ${x===CCS.cat?'selected':''}>${esc(x)}</option>`).join('')}</select></div><div class="ccx-row"><button class="ccx-chip ${CCS.trd?'on':''}" data-cc="trd" type="button">🚀 New-age &amp; creative (${CCD.careers.filter(c=>c.trend).length})</button><button class="ccx-chip ${CCS.hid?'on':''}" data-cc="hid" type="button">🔎 Hidden careers only (${CCD.careers.filter(c=>c.niche).length})</button></div><p class="small dim">${list.length} careers. Income in new-age and creative careers varies a lot with skill, work and luck. No salary figures are shown because they cannot be verified here.</p><div class="ccx-cards">`;
+  h+=list.map(c=>{const u=used[c.id]||[];return `<div class="ccx-card"><b><span class="ccx-ic">${ccCI(c.cat)}</span>${esc(c.name)}</b>${c.niche?'<span class="ccx-hid">🔎 Hidden career</span>':''}${c.trend?'<span class="ccx-hid ccx-tr">🚀 New-age career</span>':''}<div class="small dim">${esc(c.cat)}</div><p>${esc(c.desc)}</p>${c.start?`<p class="small dim" style="margin-top:6px"><b>How to start:</b> ${esc(c.start)}</p>`:''}<p class="small dim" style="margin-top:6px">In ${u.length} chapter${u.length==1?'':'s'}: ${u.slice(0,6).map(x=>`C${x.b.cls} Ch${x.ch.n}`).join(' · ')}${u.length>6?' · +'+(u.length-6)+' more':''}</p></div>`}).join('')+'</div>';
  }else if(CCS.tab==='crafts'){
   h+=`<div class="ccx-status">Starter list only. Links to NCERT ideas are loose and will be verified as the page grows.</div><div class="ccx-cards">`+CCD.crafts.map(c=>`<div class="ccx-card E"><b>${esc(c.name)}</b><p class="small dim">Related ideas: ${esc(c.link)}</p><p>Possible careers: ${esc(c.careers)}</p></div>`).join('')+'</div>';
  }else{
@@ -1905,7 +1906,7 @@ function vChapters(){
  return h+'</main>';
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(!b||b.tagName==='SELECT'||b.tagName==='INPUT')return;const a=b.dataset.cc,v=b.dataset.v;
- if(a==='tab'){CCS.tab=v;CCS.ch=null}else if(a==='cls'){CCS.book=CCD.books.find(x=>String(x.cls)===v).key;CCS.ch=null}else if(a==='bk'){CCS.book=v;CCS.ch=null}else if(a==='hid'){CCS.hid=!CCS.hid}else if(a==='open'){CCS.ch=+v}else if(a==='back'){CCS.ch=null}else return;render();scrollTo(0,0)});
+ if(a==='tab'){CCS.tab=v;CCS.ch=null}else if(a==='cls'){CCS.book=CCD.books.find(x=>String(x.cls)===v).key;CCS.ch=null}else if(a==='bk'){CCS.book=v;CCS.ch=null}else if(a==='hid'){CCS.hid=!CCS.hid}else if(a==='trd'){CCS.trd=!CCS.trd}else if(a==='open'){CCS.ch=+v}else if(a==='back'){CCS.ch=null}else return;render();scrollTo(0,0)});
 document.addEventListener('change',e=>{const b=e.target.closest('[data-cc]');if(!b)return;if(b.dataset.cc==='book'){CCS.book=b.value;CCS.ch=null}else if(b.dataset.cc==='cat'){CCS.cat=b.value}else return;render()});
 document.addEventListener('input',e=>{const b=e.target.closest('[data-cc="q"]');if(!b)return;CCS.q=b.value;const p=b.selectionStart;render();const n=document.getElementById('ccq');if(n){n.focus();n.setSelectionRange(p,p)}});
 Object.assign(T.en,{chapters:"Chapter → Career"});Object.assign(T.hi,{chapters:"अध्याय → करियर"});Object.assign(T.gu,{chapters:"પ્રકરણ → કારકિર્દી"});
