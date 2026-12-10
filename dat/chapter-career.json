@@ -779,6 +779,454 @@
    "name": "Biostatistician / Epidemiologist",
    "cat": "Health & Allied",
    "desc": "Uses data to study disease spread and treatment results."
+  },
+  {
+   "id": "n-ndt",
+   "name": "Non-Destructive Testing (NDT) Technician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Tests pipes, bridges and aircraft parts for hidden cracks without breaking them.",
+   "niche": true
+  },
+  {
+   "id": "n-rso",
+   "name": "Radiation Safety Officer",
+   "cat": "Health & Allied",
+   "desc": "Protects people at hospitals, labs and plants where radiation is used.",
+   "niche": true
+  },
+  {
+   "id": "n-hydrologist",
+   "name": "Hydrologist",
+   "cat": "Earth Sciences",
+   "desc": "Studies how water moves through rivers, soil and rock, and how much is available.",
+   "niche": true
+  },
+  {
+   "id": "n-glaciologist",
+   "name": "Glaciologist",
+   "cat": "Earth Sciences",
+   "desc": "Studies glaciers and ice sheets and what they tell about climate.",
+   "niche": true
+  },
+  {
+   "id": "n-volcano",
+   "name": "Volcanologist",
+   "cat": "Earth Sciences",
+   "desc": "Studies volcanoes and helps predict and manage eruption risk.",
+   "niche": true
+  },
+  {
+   "id": "n-paleo",
+   "name": "Palaeontologist",
+   "cat": "Earth Sciences",
+   "desc": "Studies fossils to understand ancient life and how it changed.",
+   "niche": true
+  },
+  {
+   "id": "n-astrobio",
+   "name": "Astrobiologist",
+   "cat": "Research & Basic Sciences",
+   "desc": "Studies how life could begin and survive beyond Earth.",
+   "niche": true
+  },
+  {
+   "id": "n-satellite",
+   "name": "Remote Sensing / Satellite Image Analyst",
+   "cat": "Earth Sciences",
+   "desc": "Reads satellite pictures to track crops, forests, floods and city growth.",
+   "niche": true
+  },
+  {
+   "id": "n-climate-risk",
+   "name": "Climate Risk Analyst",
+   "cat": "Environment",
+   "desc": "Estimates how floods, heat or storms could affect businesses and cities.",
+   "niche": true
+  },
+  {
+   "id": "n-ergonomist",
+   "name": "Ergonomist / Human Factors Specialist",
+   "cat": "Design & Architecture",
+   "desc": "Designs tools, seats and workplaces so that they fit the human body.",
+   "niche": true
+  },
+  {
+   "id": "n-instrument",
+   "name": "Instrumentation Technician",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Installs and repairs gauges and sensors used in factories and power plants.",
+   "niche": true
+  },
+  {
+   "id": "n-energy-storage",
+   "name": "Battery / Energy Storage Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs batteries and storage for electric vehicles and solar power.",
+   "niche": true
+  },
+  {
+   "id": "n-flavour",
+   "name": "Flavourist (Flavour Chemist)",
+   "cat": "Research & Basic Sciences",
+   "desc": "Creates and tests flavours for food and drinks.",
+   "niche": true
+  },
+  {
+   "id": "n-perfumer",
+   "name": "Fragrance Chemist / Perfumer",
+   "cat": "Research & Basic Sciences",
+   "desc": "Blends and tests scent molecules for perfumes and soaps.",
+   "niche": true
+  },
+  {
+   "id": "n-corrosion",
+   "name": "Corrosion Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Finds ways to stop rust and decay of bridges, ships and pipes.",
+   "niche": true
+  },
+  {
+   "id": "n-analytical",
+   "name": "Analytical Chemist (Quality Control)",
+   "cat": "Research & Basic Sciences",
+   "desc": "Tests samples of food, water and medicines to check purity and safety.",
+   "niche": true
+  },
+  {
+   "id": "n-textile-chem",
+   "name": "Textile / Dye Technologist",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Works on fibres, dyes and finishing of cloth.",
+   "niche": true
+  },
+  {
+   "id": "n-paint",
+   "name": "Paint and Coatings Technologist",
+   "cat": "Engineering & Technology",
+   "desc": "Develops paints and coatings that last, resist weather and protect surfaces.",
+   "niche": true
+  },
+  {
+   "id": "n-water-treat",
+   "name": "Water Treatment Plant Operator",
+   "cat": "Skilled Trades & Vocational",
+   "desc": "Runs plants that clean drinking water and treat sewage.",
+   "niche": true
+  },
+  {
+   "id": "n-ceramic",
+   "name": "Ceramics / Glass Technologist",
+   "cat": "Engineering & Technology",
+   "desc": "Designs ceramics and glass for tiles, bottles, electronics and implants.",
+   "niche": true
+  },
+  {
+   "id": "n-pharmacovig",
+   "name": "Pharmacovigilance Associate",
+   "cat": "Health & Allied",
+   "desc": "Tracks side effects of medicines after they reach the market.",
+   "niche": true
+  },
+  {
+   "id": "n-bioinfo",
+   "name": "Bioinformatician",
+   "cat": "AI & Data",
+   "desc": "Uses computers and statistics to study DNA, proteins and disease data.",
+   "niche": true
+  },
+  {
+   "id": "n-genetic-couns",
+   "name": "Genetic Counsellor",
+   "cat": "Health & Allied",
+   "desc": "Explains inherited health risks to families and helps them decide what to do.",
+   "niche": true
+  },
+  {
+   "id": "n-entomologist",
+   "name": "Entomologist (Insect Scientist)",
+   "cat": "Life Sciences",
+   "desc": "Studies insects, from crop pests to silk and honey bees.",
+   "niche": true
+  },
+  {
+   "id": "n-mycologist",
+   "name": "Mycologist (Fungi Scientist)",
+   "cat": "Life Sciences",
+   "desc": "Studies fungi used in medicines and food, and those that cause disease.",
+   "niche": true
+  },
+  {
+   "id": "n-bee",
+   "name": "Apiculturist (Bee Farmer)",
+   "cat": "Agriculture",
+   "desc": "Keeps bees for honey and for pollination of crops.",
+   "niche": true
+  },
+  {
+   "id": "n-sericulture",
+   "name": "Sericulturist (Silk Farming Specialist)",
+   "cat": "Agriculture",
+   "desc": "Raises silkworms and mulberry plants for silk production.",
+   "niche": true
+  },
+  {
+   "id": "n-ethnobot",
+   "name": "Ethnobotanist",
+   "cat": "Life Sciences",
+   "desc": "Studies how communities use plants for food, medicine and rituals.",
+   "niche": true
+  },
+  {
+   "id": "n-perfusionist",
+   "name": "Perfusionist",
+   "cat": "Health & Allied",
+   "desc": "Runs the heart-lung machine during heart surgery.",
+   "niche": true
+  },
+  {
+   "id": "n-cytotech",
+   "name": "Cytotechnologist / Histotechnologist",
+   "cat": "Health & Allied",
+   "desc": "Prepares and examines cell and tissue slides to help find disease.",
+   "niche": true
+  },
+  {
+   "id": "n-bloodbank",
+   "name": "Blood Bank Technologist",
+   "cat": "Health & Allied",
+   "desc": "Tests, stores and matches donated blood for patients.",
+   "niche": true
+  },
+  {
+   "id": "n-biomed-eng",
+   "name": "Biomedical Equipment Technician",
+   "cat": "Health & Allied",
+   "desc": "Maintains and repairs hospital machines such as ECG, ventilators and scanners.",
+   "niche": true
+  },
+  {
+   "id": "n-ecotox",
+   "name": "Ecotoxicologist",
+   "cat": "Environment",
+   "desc": "Studies how pollutants and chemicals harm living things and ecosystems.",
+   "niche": true
+  },
+  {
+   "id": "n-conservation-gen",
+   "name": "Conservation Geneticist",
+   "cat": "Life Sciences",
+   "desc": "Uses DNA to protect endangered species and plan breeding.",
+   "niche": true
+  },
+  {
+   "id": "n-opsres",
+   "name": "Operations Research Analyst",
+   "cat": "AI & Data",
+   "desc": "Uses maths models to plan routes, schedules and stock for firms.",
+   "niche": true
+  },
+  {
+   "id": "n-geodesist",
+   "name": "Geodesist",
+   "cat": "Earth Sciences",
+   "desc": "Measures the size and shape of the Earth very precisely.",
+   "niche": true
+  },
+  {
+   "id": "n-math-model",
+   "name": "Mathematical Modeller",
+   "cat": "AI & Data",
+   "desc": "Builds models of traffic, disease spread or weather using equations.",
+   "niche": true
+  },
+  {
+   "id": "n-game-theory",
+   "name": "Game Theory / Decision Analyst",
+   "cat": "AI & Data",
+   "desc": "Studies strategic choices in markets, auctions and negotiations.",
+   "niche": true
+  },
+  {
+   "id": "n-forensic-acc",
+   "name": "Forensic Accountant",
+   "cat": "Commerce & Finance",
+   "desc": "Traces fraud and hidden money using accounting records.",
+   "niche": true
+  },
+  {
+   "id": "n-cma",
+   "name": "Cost and Management Accountant",
+   "cat": "Commerce & Finance",
+   "desc": "Works out what products and services really cost to make and sell.",
+   "niche": true
+  },
+  {
+   "id": "n-insolvency",
+   "name": "Insolvency Professional",
+   "cat": "Law & Public Service",
+   "desc": "Manages the process when a business cannot pay its debts.",
+   "niche": true
+  },
+  {
+   "id": "n-customs",
+   "name": "Customs and Excise Officer",
+   "cat": "Law & Public Service",
+   "desc": "Checks goods crossing borders and collects duties.",
+   "niche": true
+  },
+  {
+   "id": "n-agri-econ",
+   "name": "Agricultural Economist",
+   "cat": "Agriculture",
+   "desc": "Studies crop prices, farm incomes and policies.",
+   "niche": true
+  },
+  {
+   "id": "n-microfinance",
+   "name": "Microfinance / Financial Inclusion Officer",
+   "cat": "Commerce & Finance",
+   "desc": "Helps small borrowers and women's groups get loans and savings services.",
+   "niche": true
+  },
+  {
+   "id": "n-social-ent",
+   "name": "Social Entrepreneur",
+   "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
+   "desc": "Starts ventures that solve community problems and still run sustainably.",
+   "niche": true
+  },
+  {
+   "id": "n-tax",
+   "name": "Tax Consultant / Goods and Services Tax Practitioner",
+   "cat": "Commerce & Finance",
+   "desc": "Helps people and firms file taxes correctly.",
+   "niche": true
+  },
+  {
+   "id": "n-epigraph",
+   "name": "Epigraphist",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Reads and interprets ancient inscriptions on stone and metal.",
+   "niche": true
+  },
+  {
+   "id": "n-numismatist",
+   "name": "Numismatist",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Studies old coins and what they show about trade and rulers.",
+   "niche": true
+  },
+  {
+   "id": "n-conservator",
+   "name": "Art / Heritage Conservator",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Cleans and repairs paintings, manuscripts and monuments.",
+   "niche": true
+  },
+  {
+   "id": "n-archivist",
+   "name": "Archivist / Records Manager",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Preserves and organises old records, maps and papers.",
+   "niche": true
+  },
+  {
+   "id": "n-museologist",
+   "name": "Museologist",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Plans exhibitions and cares for collections in museums.",
+   "niche": true
+  },
+  {
+   "id": "n-linguist",
+   "name": "Computational Linguist",
+   "cat": "AI & Data",
+   "desc": "Teaches computers to understand languages and speech.",
+   "niche": true
+  },
+  {
+   "id": "n-forensic-psy",
+   "name": "Forensic Psychologist",
+   "cat": "Psychology & Social Work",
+   "desc": "Applies psychology to legal cases and court work.",
+   "niche": true
+  },
+  {
+   "id": "n-neuropsy",
+   "name": "Neuropsychologist",
+   "cat": "Psychology & Social Work",
+   "desc": "Tests thinking and memory problems linked to brain injury or illness.",
+   "niche": true
+  },
+  {
+   "id": "n-org-psy",
+   "name": "Industrial-Organisational Psychologist",
+   "cat": "Psychology & Social Work",
+   "desc": "Improves hiring, training and teamwork in companies.",
+   "niche": true
+  },
+  {
+   "id": "n-sport-psy",
+   "name": "Sport Psychologist",
+   "cat": "Sports",
+   "desc": "Helps athletes with focus, confidence and handling pressure.",
+   "niche": true
+  },
+  {
+   "id": "n-policy-an",
+   "name": "Public Policy Analyst",
+   "cat": "Law & Public Service",
+   "desc": "Studies how laws and schemes work and what they should change.",
+   "niche": true
+  },
+  {
+   "id": "n-election-an",
+   "name": "Election and Survey Analyst",
+   "cat": "Law & Public Service",
+   "desc": "Designs surveys and studies voting data.",
+   "niche": true
+  },
+  {
+   "id": "n-legal-aid",
+   "name": "Legal Aid / Paralegal Professional",
+   "cat": "Law & Public Service",
+   "desc": "Helps people understand their rights and prepare legal papers.",
+   "niche": true
+  },
+  {
+   "id": "n-consumer",
+   "name": "Consumer Rights Counsellor",
+   "cat": "Law & Public Service",
+   "desc": "Guides consumers on complaints and fair dealing.",
+   "niche": true
+  },
+  {
+   "id": "n-urban-eco",
+   "name": "Urban Ecologist / Green Infrastructure Planner",
+   "cat": "Environment",
+   "desc": "Plans parks, wetlands and tree cover inside cities.",
+   "niche": true
+  },
+  {
+   "id": "n-cartography-gis",
+   "name": "GIS Developer",
+   "cat": "AI & Data",
+   "desc": "Builds map-based software for cities, farms and emergency services.",
+   "niche": true
+  },
+  {
+   "id": "n-waste",
+   "name": "Waste Management / Circular Economy Specialist",
+   "cat": "Environment",
+   "desc": "Designs ways to cut, reuse and recycle waste.",
+   "niche": true
+  },
+  {
+   "id": "n-sign-lang",
+   "name": "Sign Language Interpreter",
+   "cat": "Teaching & Education",
+   "desc": "Interprets between deaf and hearing people.",
+   "niche": true
   }
  ],
  "books": [
@@ -851,6 +1299,22 @@
       {
        "c": "marine",
        "t": "E"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-astrobio",
+       "t": "E"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
       }
      ],
      "activity": "Make a leaf and insect classification chart from a school-garden walk (no touching unknown plants or insects)."
@@ -882,6 +1346,14 @@
       {
        "c": "hort",
        "t": "E"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
+       "t": "F"
       }
      ],
      "activity": "Plan a balanced tiffin using a food-group chart."
@@ -913,6 +1385,14 @@
       {
        "c": "navigator",
        "t": "E"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Sort classroom objects into magnetic and non-magnetic with a bar magnet."
@@ -944,6 +1424,14 @@
       {
        "c": "mech-eng",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Measure your classroom with a ruler and a string; compare results across groups."
@@ -971,6 +1459,22 @@
       {
        "c": "chem-eng",
        "t": "F"
+      },
+      {
+       "c": "n-textile-chem",
+       "t": "F"
+      },
+      {
+       "c": "n-paint",
+       "t": "F"
+      },
+      {
+       "c": "n-ceramic",
+       "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Test everyday objects for float/sink and see-through/opaque."
@@ -1002,6 +1506,14 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Record daily shade temperature for a week with a school thermometer under teacher supervision."
@@ -1033,6 +1545,18 @@
       {
        "c": "fisher",
        "t": "E"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Draw and label the water cycle; observe condensation on a cold glass."
@@ -1064,6 +1588,22 @@
       {
        "c": "agri-sci",
        "t": "F"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Separate sand, salt and iron filings using sieving, evaporation and a magnet."
@@ -1095,6 +1635,18 @@
       {
        "c": "cell-bio",
        "t": "F"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-bee",
+       "t": "D"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
       }
      ],
      "activity": "Make a table of characteristics of living things from observations of a plant and a classroom pet photo."
@@ -1126,6 +1678,10 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-ethnobot",
+       "t": "D"
       }
      ],
      "activity": "List natural resources used in one day at home and mark renewable ones."
@@ -1156,6 +1712,10 @@
       },
       {
        "c": "pilot",
+       "t": "E"
+      },
+      {
+       "c": "n-astrobio",
        "t": "E"
       }
      ],
@@ -1232,6 +1792,10 @@
       {
        "c": "agri-sci",
        "t": "F"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
       }
      ],
      "activity": "Use a natural indicator (red-cabbage or turmeric) to test safe household liquids; no tasting."
@@ -1263,6 +1827,18 @@
       {
        "c": "energy-aud",
        "t": "E"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Light a bulb using a cell, wire and switch; draw the circuit with symbols."
@@ -1294,6 +1870,18 @@
       {
        "c": "forensic",
        "t": "E"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-corrosion",
+       "t": "D"
+      },
+      {
+       "c": "n-paint",
+       "t": "F"
       }
      ],
      "activity": "Compare shine, sound and conduction of a few safe samples."
@@ -1325,6 +1913,18 @@
       {
        "c": "mat-sci",
        "t": "F"
+      },
+      {
+       "c": "n-textile-chem",
+       "t": "F"
+      },
+      {
+       "c": "n-ceramic",
+       "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Classify 10 everyday changes (melting ice, rusting, cooking) as physical or chemical."
@@ -1422,6 +2022,14 @@
       {
        "c": "navigator",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Build a simple pendulum and time 20 swings with different lengths."
@@ -1453,6 +2061,18 @@
       {
        "c": "nurse",
        "t": "F"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
+      },
+      {
+       "c": "n-bloodbank",
+       "t": "D"
       }
      ],
      "activity": "Count breathing and pulse rate before and after light exercise."
@@ -1484,6 +2104,10 @@
       {
        "c": "food-tech",
        "t": "F"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
       }
      ],
      "activity": "Grow beans in two conditions (light and dark) and record growth for two weeks."
@@ -1546,6 +2170,10 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-astrobio",
+       "t": "E"
       }
      ],
      "activity": "Track the Moon's phase daily for a month on a chart."
@@ -1625,6 +2253,10 @@
       {
        "c": "pharma-chem",
        "t": "F"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
       }
      ],
      "activity": "Observe prepared slides or digital-microscope images of cells under teacher guidance."
@@ -1660,6 +2292,10 @@
       {
        "c": "pharmacist",
        "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
+       "t": "F"
       }
      ],
      "activity": "Make a school hygiene and first-aid awareness poster."
@@ -1691,6 +2327,22 @@
       {
        "c": "mech-eng",
        "t": "F"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Make a simple electromagnet with a battery and insulated wire; test how many pins it lifts."
@@ -1721,6 +2373,10 @@
       },
       {
        "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
        "t": "F"
       }
      ],
@@ -1753,6 +2409,14 @@
       {
        "c": "mech-eng",
        "t": "F"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Show air pressure with a card-over-glass demo; map a recent cyclone's path from public weather data."
@@ -1784,6 +2448,10 @@
       {
        "c": "biotech",
        "t": "E"
+      },
+      {
+       "c": "n-ceramic",
+       "t": "F"
       }
      ],
      "activity": "Show diffusion with a drop of ink in water at two temperatures."
@@ -1815,6 +2483,22 @@
       {
        "c": "pharma-chem",
        "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
+      },
+      {
+       "c": "n-paint",
+       "t": "F"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Sort samples into elements, compounds and mixtures with a card game."
@@ -1846,6 +2530,18 @@
       {
        "c": "chemist",
        "t": "F"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Find how much salt dissolves in warm vs cool water."
@@ -1943,6 +2639,14 @@
       {
        "c": "botanist",
        "t": "F"
+      },
+      {
+       "c": "n-ecotox",
+       "t": "D"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
       }
      ],
      "activity": "Draw a food web of a local pond or field."
@@ -1978,6 +2682,14 @@
       {
        "c": "renew",
        "t": "F"
+      },
+      {
+       "c": "n-astrobio",
+       "t": "E"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
       }
      ],
      "activity": "Make a layered model of the Earth with clay."
@@ -2054,6 +2766,14 @@
       {
        "c": "embryo",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-cytotech",
+       "t": "D"
       }
      ],
      "activity": "Observe onion-peel cells under the microscope and draw them."
@@ -2085,6 +2805,14 @@
       {
        "c": "sports-sci",
        "t": "F"
+      },
+      {
+       "c": "n-cytotech",
+       "t": "D"
+      },
+      {
+       "c": "n-bloodbank",
+       "t": "D"
       }
      ],
      "activity": "Make a chart comparing plant and animal tissues."
@@ -2120,6 +2848,14 @@
       {
        "c": "forensic",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Plot distance-time for a walking friend using a stopwatch and tape."
@@ -2150,6 +2886,22 @@
       },
       {
        "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
+      },
+      {
+       "c": "n-paint",
        "t": "F"
       }
      ],
@@ -2182,6 +2934,10 @@
       {
        "c": "physicist",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
       }
      ],
      "activity": "Test how a trolley's mass changes its acceleration with a rubber band pull."
@@ -2213,6 +2969,14 @@
       {
        "c": "elec-eng",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
       }
      ],
      "activity": "Compare effort needed with a lever, ramp and pulley model."
@@ -2244,6 +3008,10 @@
       {
        "c": "pharma-chem",
        "t": "E"
+      },
+      {
+       "c": "n-rso",
+       "t": "D"
       }
      ],
      "activity": "Build a model of atoms using clay balls."
@@ -2274,6 +3042,14 @@
       },
       {
        "c": "mining",
+       "t": "F"
+      },
+      {
+       "c": "n-rso",
+       "t": "D"
+      },
+      {
+       "c": "n-ceramic",
        "t": "F"
       }
      ],
@@ -2306,6 +3082,18 @@
       {
        "c": "civil-eng",
        "t": "E"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
+      },
+      {
+       "c": "n-sign-lang",
+       "t": "F"
       }
      ],
      "activity": "Make a string-and-cup telephone and a tuning-fork water ripple demo (teacher-led)."
@@ -2341,6 +3129,18 @@
       {
        "c": "biotech",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-genetic-couns",
+       "t": "D"
+      },
+      {
+       "c": "n-bee",
+       "t": "D"
       }
      ],
      "activity": "Compare reproduction in plants and animals using a chart."
@@ -2372,6 +3172,22 @@
       {
        "c": "geneticist",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
       }
      ],
      "activity": "Build a classification key for 10 leaves."
@@ -2406,6 +3222,14 @@
       },
       {
        "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "n-volcano",
+       "t": "D"
+      },
+      {
+       "c": "n-ceramic",
        "t": "F"
       }
      ],
@@ -2452,6 +3276,22 @@
       {
        "c": "mat-sci",
        "t": "F"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
+      },
+      {
+       "c": "n-corrosion",
+       "t": "D"
+      },
+      {
+       "c": "n-paint",
+       "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
+       "t": "F"
       }
      ],
      "activity": "Observe a safe reaction (baking soda + vinegar) and write the word equation."
@@ -2487,6 +3327,22 @@
       {
        "c": "dermato",
        "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-corrosion",
+       "t": "D"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
+      },
+      {
+       "c": "n-textile-chem",
+       "t": "F"
       }
      ],
      "activity": "Test pH of safe household items with a natural indicator or pH paper."
@@ -2517,6 +3373,18 @@
       },
       {
        "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-corrosion",
+       "t": "D"
+      },
+      {
+       "c": "n-paint",
        "t": "F"
       }
      ],
@@ -2553,6 +3421,18 @@
       {
        "c": "mat-sci",
        "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
+      },
+      {
+       "c": "n-textile-chem",
+       "t": "F"
       }
      ],
      "activity": "Build ball-and-stick models of simple hydrocarbons."
@@ -2588,6 +3468,10 @@
       {
        "c": "bio-chem",
        "t": "F"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
       }
      ],
      "activity": "Test for starch in a leaf kept in light vs dark (teacher-led)."
@@ -2650,6 +3534,18 @@
       {
        "c": "biotech",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-genetic-couns",
+       "t": "D"
+      },
+      {
+       "c": "n-bee",
+       "t": "D"
       }
      ],
      "activity": "Grow a potato or money-plant cutting and record roots."
@@ -2685,6 +3581,18 @@
       {
        "c": "res-sci",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-genetic-couns",
+       "t": "D"
+      },
+      {
+       "c": "n-conservation-gen",
+       "t": "D"
       }
      ],
      "activity": "Survey simple traits (e.g. attached earlobes) in the class and tabulate."
@@ -2778,6 +3686,18 @@
       {
        "c": "robotics",
        "t": "F"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Verify Ohm's law with a low-voltage cell, ammeter and voltmeter."
@@ -2809,6 +3729,14 @@
       {
        "c": "doctor",
        "t": "E"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Show deflection of a compass needle near a current-carrying wire."
@@ -2844,6 +3772,18 @@
       {
        "c": "agri-sci",
        "t": "F"
+      },
+      {
+       "c": "n-ecotox",
+       "t": "D"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Audit waste in your class for a week and propose a reduction plan."
@@ -2888,6 +3828,10 @@
       {
        "c": "graphic",
        "t": "E"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Find and extend 5 patterns from tiles, rangoli or calendars."
@@ -2919,6 +3863,10 @@
       {
        "c": "graphic",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Measure angles of a door, a book corner and a clock at different times."
@@ -3043,6 +3991,10 @@
       {
        "c": "surveyor",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Compute the perimeter and area of your classroom floor with tape and graph paper."
@@ -3074,6 +4026,14 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Use a recipe to double and halve ingredient fractions."
@@ -3211,6 +4171,10 @@
       {
        "c": "economist",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Write the populations of 5 cities in Indian and international place-value systems."
@@ -3242,6 +4206,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Write expressions for a shopping bill and check with brackets."
@@ -3335,6 +4303,10 @@
       {
        "c": "game-dev",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Find parallel and crossing lines on a school map."
@@ -3397,6 +4369,10 @@
       {
        "c": "navigator",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Build triangles from straws and test which side lengths work."
@@ -3428,6 +4404,14 @@
       {
        "c": "nurse",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Scale a simple recipe up and down."
@@ -3459,6 +4443,10 @@
       {
        "c": "graphic",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Test which triangles are the same size and shape by cutting paper copies."
@@ -3490,6 +4478,10 @@
       {
        "c": "software",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Model gain/loss with a points game of cards."
@@ -3521,6 +4513,14 @@
       {
        "c": "hr",
        "t": "E"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Schedule two repeating events and find when they coincide."
@@ -3552,6 +4552,14 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Calculate unit prices of two products and compare."
@@ -3583,6 +4591,14 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Plot class-height data as a dot plot and read the middle value."
@@ -3645,6 +4661,14 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Solve simple balance-scale puzzles to find an unknown weight."
@@ -3689,6 +4713,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Build squares and cubes from unit blocks and count."
@@ -3720,6 +4748,10 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Write very large and very small quantities (planet distances, cell sizes) using powers."
@@ -3751,6 +4783,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
       }
      ],
      "activity": "Compare ancient number systems (e.g. Roman, Indian) on a chart."
@@ -3782,6 +4818,10 @@
       {
        "c": "surveyor",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Make a quadrilateral linkage with strips and observe how its shape changes."
@@ -3844,6 +4884,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Expand and factorise short expressions using area models."
@@ -3875,6 +4919,10 @@
       {
        "c": "navigator",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Scale a map or recipe using ratios."
@@ -3906,6 +4954,14 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Convert fractions, decimals and percentages in a class survey."
@@ -3937,6 +4993,10 @@
       {
        "c": "game-dev",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Check a right angle in the classroom corner with a 3-4-5 rope."
@@ -3968,6 +5028,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Compare simple and compound interest on a toy example."
@@ -3999,6 +5063,10 @@
       {
        "c": "graphic",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Fold paper to discover geometric properties."
@@ -4030,6 +5098,14 @@
       {
        "c": "mathematician",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Draw a route network of your neighbourhood as dots and lines."
@@ -4061,6 +5137,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Make a number-trick that works for any starting number and explain it in letters."
@@ -4092,6 +5172,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Estimate the area of an irregular playground shape on grid paper."
@@ -4141,6 +5225,18 @@
       {
        "c": "graphic",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Make a coordinate map of the classroom and give 'treasure hunt' directions."
@@ -4172,6 +5268,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Model a taxi fare as a linear rule and graph it."
@@ -4234,6 +5334,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Prove (a+b)² using area tiles."
@@ -4265,6 +5369,10 @@
       {
        "c": "mech-eng",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Plot the height of a swing or Ferris wheel seat over time."
@@ -4296,6 +5404,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Plan a fence and floor covering for a school-garden plot."
@@ -4331,6 +5443,14 @@
       {
        "c": "biostat",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
       }
      ],
      "activity": "Run coin and dice experiments and compare results with predictions."
@@ -4362,6 +5482,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Model savings growth month by month as a sequence."
@@ -4468,6 +5592,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Solve a mixture or ticket-price problem with two equations."
@@ -4499,6 +5627,10 @@
       {
        "c": "space-eng",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Find the time a thrown ball takes to land using a quadratic."
@@ -4530,6 +5662,14 @@
       {
        "c": "insurance",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Calculate a recurring-deposit plan as an AP."
@@ -4561,6 +5701,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Use a shadow and similar triangles to measure a tree height."
@@ -4592,6 +5736,18 @@
       {
        "c": "software",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Plot school landmarks and compute distances."
@@ -4623,6 +5779,10 @@
       {
        "c": "navigator",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Make a clinometer from a protractor and measure a building angle."
@@ -4658,6 +5818,10 @@
       {
        "c": "space-eng",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Find the height of the flagpole using a clinometer and distance."
@@ -4689,6 +5853,10 @@
       {
        "c": "optic-eng",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Draw tangents on a circle and verify they are equal."
@@ -4720,6 +5888,10 @@
       {
        "c": "mech-eng",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Find the area watered by a rotating sprinkler sector."
@@ -4751,6 +5923,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Compare packaging for a cylinder and cuboid holding the same volume."
@@ -4782,6 +5958,14 @@
       {
        "c": "biostat",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Collect data of class marks and find mean, median and mode."
@@ -4817,6 +6001,14 @@
       {
        "c": "biostat",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
       }
      ],
      "activity": "Do a repeated-trial experiment and compare experimental and theoretical probability."
@@ -4861,6 +6053,18 @@
       {
        "c": "urban",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Locate your school using a globe, latitude and longitude."
@@ -4923,6 +6127,18 @@
       {
        "c": "wildlife",
        "t": "F"
+      },
+      {
+       "c": "n-volcano",
+       "t": "D"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Make a clay model of mountain, plateau and plain."
@@ -4954,6 +6170,18 @@
       {
        "c": "translator",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Build a timeline of your own life using documents and photos."
@@ -5016,6 +6244,18 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Study pictures of Indus-valley town planning and sketch a drain layout."
@@ -5047,6 +6287,18 @@
       {
        "c": "archaeo",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Make a class cultural-heritage chart of festivals and crafts."
@@ -5078,6 +6330,22 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
       }
      ],
      "activity": "Map the languages and foods represented by your class."
@@ -5109,6 +6377,10 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Draw a family and community support map."
@@ -5140,6 +6412,18 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Role-play a gram sabha meeting on a village problem."
@@ -5171,6 +6455,22 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
       }
      ],
      "activity": "List the functions of a Panchayat and match to a local need."
@@ -5202,6 +6502,22 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Map who is responsible for waste, water and roads in your town."
@@ -5233,6 +6549,10 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
       }
      ],
      "activity": "Interview an adult about their work and what it contributes to society."
@@ -5264,6 +6584,22 @@
       {
        "c": "marketing",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
       }
      ],
      "activity": "Classify local jobs as farming, industry or services."
@@ -5308,6 +6644,22 @@
       {
        "c": "agri-sci",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
       }
      ],
      "activity": "Label India's physical regions on a blank map."
@@ -5339,6 +6691,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Keep a weather diary for two weeks."
@@ -5370,6 +6726,14 @@
       {
        "c": "hort",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Match crops and clothing to regional climates."
@@ -5401,6 +6765,14 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Compare two ancient cities from sketch maps."
@@ -5432,6 +6804,22 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Place empires on a timeline and map."
@@ -5463,6 +6851,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
       }
      ],
      "activity": "Compare how rulers organised their territory."
@@ -5494,6 +6886,14 @@
       {
        "c": "translator",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
       }
      ],
      "activity": "Research Gupta-era contributions in maths, astronomy and arts and present one."
@@ -5525,6 +6925,10 @@
       {
        "c": "urban",
        "t": "F"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
       }
      ],
      "activity": "Map pilgrimage sites and note their natural features."
@@ -5556,6 +6960,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Debate monarchy vs democracy with examples."
@@ -5587,6 +6995,10 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Read and illustrate the Preamble in groups."
@@ -5618,6 +7030,14 @@
       {
        "c": "curator",
        "t": "E"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
       }
      ],
      "activity": "Run a barter game, then add money and compare."
@@ -5649,6 +7069,14 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
+      },
+      {
+       "c": "n-consumer",
+       "t": "D"
       }
      ],
      "activity": "Set up a mock class market with prices and demand."
@@ -5680,6 +7108,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
       }
      ],
      "activity": "Interview a farmer or read a local-crop calendar."
@@ -5711,6 +7143,10 @@
       {
        "c": "translator",
        "t": "F"
+      },
+      {
+       "c": "n-customs",
+       "t": "D"
       }
      ],
      "activity": "Mark neighbours, borders and shared rivers on a map."
@@ -5742,6 +7178,22 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
       }
      ],
      "activity": "Make a chart of kingdoms, capitals and trade."
@@ -5773,6 +7225,18 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare two source accounts of one event."
@@ -5804,6 +7268,10 @@
       {
        "c": "diplomat",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
       }
      ],
      "activity": "Create a class chart of regional cultures and languages."
@@ -5835,6 +7303,10 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Trace how a school rule is made, applied and changed."
@@ -5866,6 +7338,10 @@
       {
        "c": "renew",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "List infrastructure in your town and what is missing."
@@ -5897,6 +7373,14 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
       }
      ],
      "activity": "Role-play a school savings bank (no real money)."
@@ -5942,6 +7426,14 @@
       {
        "c": "renew",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Classify local resources as renewable or non-renewable."
@@ -5973,6 +7465,14 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Compare two maps of India from different periods."
@@ -6004,6 +7504,14 @@
       {
        "c": "translator",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Plot Maratha forts and routes on a map."
@@ -6035,6 +7543,10 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Study a colonial-era source and write who made it and why."
@@ -6066,6 +7578,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Run a mock class election with a voter list and booth."
@@ -6097,6 +7613,18 @@
       {
        "c": "election",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Hold a mock Parliament session on a school issue."
@@ -6128,6 +7656,10 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
       }
      ],
      "activity": "Identify land, labour, capital and enterprise in a local bakery."
@@ -6159,6 +7691,14 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Match countries to climate zones and landforms."
@@ -6190,6 +7730,10 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Create a timeline of the freedom movement."
@@ -6221,6 +7765,14 @@
       {
        "c": "historian",
        "t": "F"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Sketch features of a local heritage building."
@@ -6252,6 +7804,14 @@
       {
        "c": "hr-law",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Conduct a mock court on a simple school dispute."
@@ -6283,6 +7843,10 @@
       {
        "c": "consumer",
        "t": "F"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "List rights and matching duties for a student."
@@ -6349,6 +7913,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
       }
      ],
      "activity": "Map services (water, transport, waste) in your town."
@@ -6380,6 +7948,14 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare art, music or language traditions of two regions."
@@ -6455,6 +8031,10 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
       }
      ],
      "activity": "Make a model of volcano or fold mountains."
@@ -6486,6 +8066,14 @@
       {
        "c": "env-law",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Read a weather map and explain pressure and winds."
@@ -6517,6 +8105,22 @@
       {
        "c": "geneticist",
        "t": "E"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare early tools using pictures."
@@ -6548,6 +8152,10 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
       }
      ],
      "activity": "Study an inscription and list what it records."
@@ -6579,6 +8187,10 @@
       {
        "c": "diplomat",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Compare features of democratic and non-democratic systems."
@@ -6610,6 +8222,10 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Analyse a past constituency result from the Election Commission website."
@@ -6641,6 +8257,14 @@
       {
        "c": "banker",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
       }
      ],
      "activity": "Make a budget with limited money and explain trade-offs."
@@ -6672,6 +8296,18 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
+      },
+      {
+       "c": "n-consumer",
+       "t": "D"
       }
      ],
      "activity": "Track the price of one vegetable for two weeks and explain changes."
@@ -6716,6 +8352,10 @@
       {
        "c": "curator",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Compare symbols of nationalism in three countries."
@@ -6747,6 +8387,10 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Prepare a timeline of one movement with sources."
@@ -6778,6 +8422,14 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Trace the route of one traded good across continents."
@@ -6809,6 +8461,10 @@
       {
        "c": "env-law",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Classify local resources and discuss sustainable use."
@@ -6840,6 +8496,10 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-conservation-gen",
+       "t": "D"
       }
      ],
      "activity": "Survey trees in school and list uses."
@@ -6871,6 +8531,14 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Audit water use in school and plan rainwater harvesting."
@@ -6902,6 +8570,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
       }
      ],
      "activity": "Map major crops by region and climate."
@@ -6933,6 +8605,10 @@
       {
        "c": "energy-aud",
        "t": "F"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Chart energy sources used in India."
@@ -6964,6 +8640,10 @@
       {
        "c": "env-law",
        "t": "F"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Trace a product from raw material to market."
@@ -6995,6 +8675,10 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Map road, rail, air and ports for one journey."
@@ -7026,6 +8710,10 @@
       {
        "c": "election",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Role-play a power-sharing negotiation."
@@ -7057,6 +8745,10 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "List Union, State and Concurrent subjects with examples."
@@ -7088,6 +8780,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
       }
      ],
      "activity": "Discuss equality laws with real case studies (respectfully)."
@@ -7119,6 +8815,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Compare manifestos of two parties from official sources."
@@ -7150,6 +8850,10 @@
       {
        "c": "statistician",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Evaluate one democratic outcome using data."
@@ -7181,6 +8885,10 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Compare two states using literacy and income data."
@@ -7212,6 +8920,10 @@
       {
        "c": "statistician",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Classify local jobs into primary, secondary, tertiary."
@@ -7243,6 +8955,18 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-consumer",
+       "t": "D"
       }
      ],
      "activity": "Compare loan options in a case study."
@@ -7274,6 +8998,14 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-customs",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Trace the origins of items in your school bag."
@@ -7305,6 +9037,18 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
+      },
+      {
+       "c": "n-consumer",
+       "t": "D"
       }
      ],
      "activity": "Examine a product label and a sample complaint letter."
@@ -7349,6 +9093,10 @@
       {
        "c": "forensic",
        "t": "F"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Measure a coin's diameter with vernier calipers or screw gauge and give error."
@@ -7379,6 +9127,10 @@
       },
       {
        "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
        "t": "F"
       }
      ],
@@ -7411,6 +9163,10 @@
       {
        "c": "game-dev",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
       }
      ],
      "activity": "Study projectile range by launching a safe ball at different angles."
@@ -7441,6 +9197,10 @@
       },
       {
        "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
        "t": "F"
       }
      ],
@@ -7473,6 +9233,10 @@
       {
        "c": "sports-sci",
        "t": "F"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
       }
      ],
      "activity": "Compare power needed to climb stairs fast vs slow."
@@ -7503,6 +9267,10 @@
       },
       {
        "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
        "t": "F"
       }
      ],
@@ -7566,6 +9334,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
       }
      ],
      "activity": "Stretch rubber bands and plot load vs extension."
@@ -7597,6 +9369,14 @@
       {
        "c": "hvac",
        "t": "F"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
       }
      ],
      "activity": "Compare drop times of liquids of different viscosity down a slope."
@@ -7627,6 +9407,10 @@
       },
       {
        "c": "mat-sci",
+       "t": "F"
+      },
+      {
+       "c": "n-ceramic",
        "t": "F"
       }
      ],
@@ -7752,6 +9536,14 @@
       {
        "c": "acoustic-doc",
        "t": "F"
+      },
+      {
+       "c": "n-ndt",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Create waves on a slinky or rope and measure wavelength."
@@ -7796,6 +9588,10 @@
       {
        "c": "food-tech",
        "t": "F"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
       }
      ],
      "activity": "Prepare a solution of known molarity (dilute, safe) using school glassware under supervision."
@@ -7827,6 +9623,10 @@
       {
        "c": "res-sci",
        "t": "F"
+      },
+      {
+       "c": "n-rso",
+       "t": "D"
       }
      ],
      "activity": "Build models of atoms and compare with spectra pictures."
@@ -7858,6 +9658,18 @@
       {
        "c": "res-sci",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-conservation-gen",
+       "t": "D"
       }
      ],
      "activity": "Plot an atomic-size trend from a data table."
@@ -7888,6 +9700,10 @@
       },
       {
        "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "n-ceramic",
        "t": "F"
       }
      ],
@@ -7951,6 +9767,10 @@
       {
        "c": "env-law",
        "t": "F"
+      },
+      {
+       "c": "n-analytical",
+       "t": "D"
       }
      ],
      "activity": "Observe colour shifts in a safe equilibrium demo (teacher-led)."
@@ -7981,6 +9801,18 @@
       },
       {
        "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "n-energy-storage",
+       "t": "D"
+      },
+      {
+       "c": "n-corrosion",
+       "t": "D"
+      },
+      {
+       "c": "n-pharmacovig",
        "t": "F"
       }
      ],
@@ -8013,6 +9845,14 @@
       {
        "c": "bio-chem",
        "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
       }
      ],
      "activity": "Separate plant pigments by chromatography."
@@ -8043,6 +9883,18 @@
       },
       {
        "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "n-flavour",
+       "t": "D"
+      },
+      {
+       "c": "n-perfumer",
+       "t": "D"
+      },
+      {
+       "c": "n-textile-chem",
        "t": "F"
       }
      ],
@@ -8088,6 +9940,10 @@
       {
        "c": "sci-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-astrobio",
+       "t": "E"
       }
      ],
      "activity": "List defining features of life with examples."
@@ -8119,6 +9975,22 @@
       {
        "c": "ecologist",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-conservation-gen",
+       "t": "D"
       }
      ],
      "activity": "Classify specimens or pictures using a key."
@@ -8150,6 +10022,22 @@
       {
        "c": "pharma-chem",
        "t": "F"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-bee",
+       "t": "D"
+      },
+      {
+       "c": "n-ethnobot",
+       "t": "D"
       }
      ],
      "activity": "Make a herbarium sheet of algae, mosses or ferns from pictures."
@@ -8181,6 +10069,22 @@
       {
        "c": "ecologist",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
       }
      ],
      "activity": "Build a classification chart of animal phyla."
@@ -8212,6 +10116,14 @@
       {
        "c": "forensic",
        "t": "F"
+      },
+      {
+       "c": "n-bee",
+       "t": "D"
+      },
+      {
+       "c": "n-ethnobot",
+       "t": "D"
       }
      ],
      "activity": "Dissect a flower (hibiscus) and label parts."
@@ -8243,6 +10155,14 @@
       {
        "c": "biotech",
        "t": "F"
+      },
+      {
+       "c": "n-rso",
+       "t": "D"
+      },
+      {
+       "c": "n-cytotech",
+       "t": "D"
       }
      ],
      "activity": "Prepare a stem cross-section and view under microscope."
@@ -8305,6 +10225,14 @@
       {
        "c": "res-sci",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-cytotech",
+       "t": "D"
       }
      ],
      "activity": "Compare onion and cheek cells (safe, teacher-led) under microscope."
@@ -8336,6 +10264,14 @@
       {
        "c": "food-tech",
        "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
+       "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
       }
      ],
      "activity": "Test foods for starch and protein with safe indicators."
@@ -8367,6 +10303,18 @@
       {
        "c": "doctor",
        "t": "F"
+      },
+      {
+       "c": "n-bioinfo",
+       "t": "D"
+      },
+      {
+       "c": "n-genetic-couns",
+       "t": "D"
+      },
+      {
+       "c": "n-cytotech",
+       "t": "D"
       }
      ],
      "activity": "Observe root-tip mitosis slide."
@@ -8398,6 +10346,10 @@
       {
        "c": "biotech",
        "t": "F"
+      },
+      {
+       "c": "n-ecotox",
+       "t": "D"
       }
      ],
      "activity": "Test leaves for starch after light/dark."
@@ -8460,6 +10412,10 @@
       {
        "c": "forensic",
        "t": "E"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Measure bean-seedling growth under different light."
@@ -8491,6 +10447,14 @@
       {
        "c": "pilot",
        "t": "E"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Measure breathing rate before and after light exercise."
@@ -8522,6 +10486,22 @@
       {
        "c": "biomed-eng",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
+       "t": "F"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
       }
      ],
      "activity": "Measure pulse rate and read a sample ECG picture."
@@ -8584,6 +10564,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
       }
      ],
      "activity": "Map muscle-bone pairs in an arm model."
@@ -8615,6 +10599,10 @@
       {
        "c": "ece-eng",
        "t": "E"
+      },
+      {
+       "c": "n-neuropsy",
+       "t": "D"
       }
      ],
      "activity": "Test reflex and reaction time safely."
@@ -8645,6 +10633,10 @@
       },
       {
        "c": "bio-chem",
+       "t": "F"
+      },
+      {
+       "c": "n-pharmacovig",
        "t": "F"
       }
      ],
@@ -8691,6 +10683,10 @@
       {
        "c": "crypto",
        "t": "F"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
       }
      ],
      "activity": "Draw Venn diagrams of class club memberships."
@@ -8722,6 +10718,14 @@
       {
        "c": "economist",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
       }
      ],
      "activity": "Model the relation between hours studied and marks as a function."
@@ -8752,6 +10756,10 @@
       },
       {
        "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
        "t": "D"
       }
      ],
@@ -8784,6 +10792,10 @@
       {
        "c": "quant",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Plot complex numbers in the plane."
@@ -8815,6 +10827,10 @@
       {
        "c": "quant",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
       }
      ],
      "activity": "Find feasible choices under a budget and time limit."
@@ -8877,6 +10893,10 @@
       {
        "c": "math-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Expand (a+b)^n and check with Pascal's triangle."
@@ -8908,6 +10928,10 @@
       {
        "c": "software",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Model loan EMI or population growth as a sequence."
@@ -8939,6 +10963,10 @@
       {
        "c": "software",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Fit a trend line through class data."
@@ -8970,6 +10998,14 @@
       {
        "c": "ece-eng",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Trace ellipse with pins and string."
@@ -9001,6 +11037,10 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
       }
      ],
      "activity": "Locate points in the classroom using x, y, z."
@@ -9032,6 +11072,10 @@
       {
        "c": "mathematician",
        "t": "F"
+      },
+      {
+       "c": "n-math-model",
+       "t": "D"
       }
      ],
      "activity": "Estimate speed from position-time table."
@@ -9063,6 +11107,14 @@
       {
        "c": "pub-health",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Compute mean deviation and variance of class marks."
@@ -9094,6 +11146,14 @@
       {
        "c": "ai-eng",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-game-theory",
+       "t": "E"
       }
      ],
      "activity": "Run a dice experiment and compare with theory."
@@ -9139,6 +11199,10 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Trace a family or local business from past to present."
@@ -9170,6 +11234,10 @@
       {
        "c": "hr",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Compare sole proprietorship, partnership and company with local examples."
@@ -9201,6 +11269,10 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Sort well-known organisations into public, private or global."
@@ -9232,6 +11304,10 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "List services used in one day and who provides them."
@@ -9263,6 +11339,10 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Compare e-commerce and outsourcing with an example order."
@@ -9294,6 +11374,14 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Discuss one company's CSR report."
@@ -9325,6 +11413,14 @@
       {
        "c": "insurance",
        "t": "F"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Make a funding plan for a small tuck-shop."
@@ -9356,6 +11452,18 @@
       {
        "c": "mech-design",
        "t": "F"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Draft a one-page plan for a school-fair stall."
@@ -9387,6 +11495,14 @@
       {
        "c": "economist",
        "t": "F"
+      },
+      {
+       "c": "n-customs",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Map the journey of a product from wholesaler to retailer."
@@ -9418,6 +11534,14 @@
       {
        "c": "marketing",
        "t": "F"
+      },
+      {
+       "c": "n-customs",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Compare imports and exports of one commodity using public data."
@@ -9462,6 +11586,14 @@
       {
        "c": "pub-health",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Find real examples of statistics in a newspaper."
@@ -9493,6 +11625,14 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Design a short questionnaire and test on 10 classmates."
@@ -9524,6 +11664,14 @@
       {
        "c": "software",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Build a frequency table from your survey."
@@ -9555,6 +11703,14 @@
       {
        "c": "pub-health",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Present the same data as bar, pie and line charts."
@@ -9586,6 +11742,14 @@
       {
        "c": "fin-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Compute mean, median and mode of class marks."
@@ -9617,6 +11781,14 @@
       {
        "c": "quant",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Plot height vs shoe size and judge correlation."
@@ -9648,6 +11820,14 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Build a mini price index from 5 household items."
@@ -9679,6 +11859,14 @@
       {
        "c": "biostat",
        "t": "F"
+      },
+      {
+       "c": "n-opsres",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Critique a news chart for misleading scales."
@@ -9710,6 +11898,14 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Compare pre-1947 and present data on one sector."
@@ -9741,6 +11937,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Make a timeline of five-year plans."
@@ -9772,6 +11972,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-customs",
+       "t": "D"
       }
      ],
      "activity": "Debate effects of LPG reforms with data."
@@ -9803,6 +12007,18 @@
       {
        "c": "pub-health",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Compare literacy and health spending across states."
@@ -9834,6 +12050,18 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-agri-econ",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Study a self-help group case and its credit use."
@@ -9865,6 +12093,18 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-microfinance",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Classify local workers as formal or informal."
@@ -9896,6 +12136,22 @@
       {
        "c": "energy-aud",
        "t": "F"
+      },
+      {
+       "c": "n-ecotox",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Calculate a household carbon-saving plan."
@@ -9927,6 +12183,10 @@
       {
        "c": "statistician",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
       }
      ],
      "activity": "Compare India with two neighbours on three indicators."
@@ -9971,6 +12231,10 @@
       {
        "c": "historian",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Hold a mock constituent assembly to make class rules."
@@ -10002,6 +12266,14 @@
       {
        "c": "consumer",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Match fundamental rights to real-life cases."
@@ -10033,6 +12305,10 @@
       {
        "c": "statistician",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Compare FPTP and proportional representation with a toy election."
@@ -10064,6 +12340,18 @@
       {
        "c": "election",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Chart the structure of the Union and State executive."
@@ -10095,6 +12383,18 @@
       {
        "c": "diplomat",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Follow one bill's passage through Parliament using official records."
@@ -10126,6 +12426,14 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Read a summary of a landmark judgment."
@@ -10157,6 +12465,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Map Centre-State powers using the three lists."
@@ -10188,6 +12500,14 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Study the budget of your local body."
@@ -10219,6 +12539,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Trace three amendments and why they were made."
@@ -10250,6 +12574,10 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Compare Preamble values with school rules."
@@ -10281,6 +12609,14 @@
       {
        "c": "diplomat",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Discuss a classroom dilemma using political ideas."
@@ -10312,6 +12648,14 @@
       {
        "c": "diplomat",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Debate limits to freedom of speech with examples."
@@ -10343,6 +12687,10 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Audit equal access in your school or neighbourhood."
@@ -10374,6 +12722,10 @@
       {
        "c": "judge",
        "t": "F"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Discuss how welfare schemes are targeted."
@@ -10405,6 +12757,10 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Classify rights as civil, political, economic and social."
@@ -10436,6 +12792,10 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Compare citizenship rules of two countries from official sites."
@@ -10467,6 +12827,10 @@
       {
        "c": "translator",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
       }
      ],
      "activity": "Discuss nationalism through one freedom-movement symbol."
@@ -10498,6 +12862,14 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-legal-aid",
+       "t": "D"
       }
      ],
      "activity": "Compare how two countries treat religion in public life."
@@ -10542,6 +12914,14 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Map one local problem using geographic questions: where, why, how."
@@ -10573,6 +12953,14 @@
       {
        "c": "space-eng",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-astrobio",
+       "t": "E"
       }
      ],
      "activity": "Make a timeline of Earth's history on a rope."
@@ -10604,6 +12992,10 @@
       {
        "c": "civil-eng",
        "t": "F"
+      },
+      {
+       "c": "n-volcano",
+       "t": "D"
       }
      ],
      "activity": "Model Earth's layers with clay."
@@ -10666,6 +13058,10 @@
       {
        "c": "soil",
        "t": "F"
+      },
+      {
+       "c": "n-volcano",
+       "t": "D"
       }
      ],
      "activity": "Observe erosion on a model slope with water."
@@ -10697,6 +13093,18 @@
       {
        "c": "wildlife",
        "t": "F"
+      },
+      {
+       "c": "n-volcano",
+       "t": "D"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Identify landforms on a topographic map."
@@ -10728,6 +13136,10 @@
       {
        "c": "hvac",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
       }
      ],
      "activity": "Draw the layers of the atmosphere to scale."
@@ -10759,6 +13171,18 @@
       {
        "c": "agri-sci",
        "t": "F"
+      },
+      {
+       "c": "n-rso",
+       "t": "D"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-instrument",
+       "t": "D"
       }
      ],
      "activity": "Measure temperature of shade and sun surfaces."
@@ -10790,6 +13214,22 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
+      },
+      {
+       "c": "n-perfusionist",
+       "t": "D"
+      },
+      {
+       "c": "n-bloodbank",
+       "t": "D"
+      },
+      {
+       "c": "n-biomed-eng",
+       "t": "D"
       }
      ],
      "activity": "Plot pressure and wind on a weather map."
@@ -10821,6 +13261,18 @@
       {
        "c": "hvac",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Measure humidity with a wet-and-dry bulb setup."
@@ -10852,6 +13304,14 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Compare climate graphs of two cities."
@@ -10883,6 +13343,14 @@
       {
        "c": "pilot",
        "t": "E"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Label ocean floor features on a diagram."
@@ -10914,6 +13382,14 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-water-treat",
+       "t": "D"
       }
      ],
      "activity": "Show wave motion in a tray and tidal effect with diagrams."
@@ -10945,6 +13421,22 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-paleo",
+       "t": "D"
+      },
+      {
+       "c": "n-entomologist",
+       "t": "D"
+      },
+      {
+       "c": "n-mycologist",
+       "t": "D"
+      },
+      {
+       "c": "n-sericulture",
+       "t": "D"
       }
      ],
      "activity": "Do a school-ground biodiversity count."
@@ -10976,6 +13468,18 @@
       {
        "c": "astro-nav",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-geodesist",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Mark India's latitudes, longitudes and standard time on a map."
@@ -11038,6 +13542,18 @@
       {
        "c": "fisher",
        "t": "F"
+      },
+      {
+       "c": "n-hydrologist",
+       "t": "D"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-cartography-gis",
+       "t": "D"
       }
      ],
      "activity": "Trace river systems on a map and mark dams."
@@ -11069,6 +13585,14 @@
       {
        "c": "hvac",
        "t": "F"
+      },
+      {
+       "c": "n-glaciologist",
+       "t": "D"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Compare monsoon rainfall data for two stations."
@@ -11100,6 +13624,14 @@
       {
        "c": "climate",
        "t": "F"
+      },
+      {
+       "c": "n-satellite",
+       "t": "D"
+      },
+      {
+       "c": "n-ethnobot",
+       "t": "D"
       }
      ],
      "activity": "Match vegetation types to rainfall zones."
@@ -11131,6 +13663,10 @@
       {
        "c": "civil-serv",
        "t": "F"
+      },
+      {
+       "c": "n-climate-risk",
+       "t": "D"
       }
      ],
      "activity": "Prepare a school evacuation map and drill plan."
@@ -11175,6 +13711,10 @@
       {
        "c": "res-sci",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
       }
      ],
      "activity": "List everyday behaviours and ask what psychology could explain."
@@ -11206,6 +13746,14 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
       }
      ],
      "activity": "Design a short observation and a questionnaire; compare findings."
@@ -11237,6 +13785,18 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-genetic-couns",
+       "t": "D"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
       }
      ],
      "activity": "Compare developmental milestones across ages with a chart."
@@ -11267,6 +13827,14 @@
       },
       {
        "c": "graphic",
+       "t": "F"
+      },
+      {
+       "c": "n-neuropsy",
+       "t": "D"
+      },
+      {
+       "c": "n-sign-lang",
        "t": "F"
       }
      ],
@@ -11299,6 +13867,18 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-neuropsy",
+       "t": "D"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-sport-psy",
+       "t": "D"
       }
      ],
      "activity": "Practise a new skill and plot the learning curve over a week."
@@ -11330,6 +13910,18 @@
       {
        "c": "forensic",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-neuropsy",
+       "t": "D"
+      },
+      {
+       "c": "n-sport-psy",
+       "t": "D"
       }
      ],
      "activity": "Test short-term memory span with a word list."
@@ -11361,6 +13953,22 @@
       {
        "c": "lawyer",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-neuropsy",
+       "t": "D"
+      },
+      {
+       "c": "n-sport-psy",
+       "t": "D"
       }
      ],
      "activity": "Solve a creative-thinking puzzle in groups."
@@ -11392,6 +14000,22 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-ergonomist",
+       "t": "F"
+      },
+      {
+       "c": "n-forensic-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-sport-psy",
+       "t": "D"
       }
      ],
      "activity": "Map what motivates you using a simple chart."
@@ -11467,6 +14091,14 @@
       {
        "c": "sst-teacher",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Match everyday examples to concepts like group, status and role."
@@ -11498,6 +14130,10 @@
       {
        "c": "hr-law",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Compare family, school and market as institutions."
@@ -11528,6 +14164,10 @@
       },
       {
        "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "n-sign-lang",
        "t": "F"
       }
      ],
@@ -11560,6 +14200,10 @@
       {
        "c": "pol-analyst",
        "t": "F"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Run a small, anonymous survey and summarise it."
@@ -11591,6 +14235,18 @@
       {
        "c": "lawyer",
        "t": "F"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-election-an",
+       "t": "D"
       }
      ],
      "activity": "Discuss mobility and fairness using case studies, respectfully."
@@ -11622,6 +14278,18 @@
       {
        "c": "demog",
        "t": "F"
+      },
+      {
+       "c": "n-social-ent",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
       }
      ],
      "activity": "Compare a village and a city using a data table."
@@ -11653,6 +14321,22 @@
       {
        "c": "planner",
        "t": "F"
+      },
+      {
+       "c": "n-ecotox",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
+      },
+      {
+       "c": "n-urban-eco",
+       "t": "D"
+      },
+      {
+       "c": "n-waste",
+       "t": "D"
       }
      ],
      "activity": "Map local resource use and conflicts."
@@ -11684,6 +14368,14 @@
       {
        "c": "lawyer",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Make a one-page profile of one thinker and an idea."
@@ -11715,6 +14407,18 @@
       {
        "c": "socialwork",
        "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      },
+      {
+       "c": "n-org-psy",
+       "t": "D"
+      },
+      {
+       "c": "n-policy-an",
+       "t": "D"
       }
      ],
      "activity": "Make a one-page profile of one Indian sociologist and an idea."
@@ -11760,6 +14464,18 @@
       {
        "c": "insurance",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Record a week of your own pocket money as simple accounts."
@@ -11791,6 +14507,18 @@
       {
        "c": "hr",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Match accounting principles to everyday examples."
@@ -11822,6 +14550,18 @@
       {
        "c": "supply",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Journalise 10 sample transactions of a tuck-shop."
@@ -11853,6 +14593,18 @@
       {
        "c": "insurance",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Post journal entries to a ledger for the tuck-shop."
@@ -11884,6 +14636,10 @@
       {
        "c": "consumer",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
       }
      ],
      "activity": "Compare a sample passbook and cash book."
@@ -11915,6 +14671,10 @@
       {
        "c": "data-an",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
       }
      ],
      "activity": "Find the errors in a sample trial balance."
@@ -11946,6 +14706,14 @@
       {
        "c": "entrepreneur",
        "t": "F"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
       }
      ],
      "activity": "Compute depreciation of a bicycle over 5 years."
@@ -11977,6 +14745,22 @@
       {
        "c": "economist",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Prepare a simple income statement for a school stall."
@@ -12008,6 +14792,22 @@
       {
        "c": "economist",
        "t": "F"
+      },
+      {
+       "c": "n-forensic-acc",
+       "t": "D"
+      },
+      {
+       "c": "n-cma",
+       "t": "D"
+      },
+      {
+       "c": "n-insolvency",
+       "t": "D"
+      },
+      {
+       "c": "n-tax",
+       "t": "D"
       }
      ],
      "activity": "Prepare a simple balance sheet for the same stall."
@@ -12053,6 +14853,22 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      },
+      {
+       "c": "n-sign-lang",
+       "t": "F"
       }
      ],
      "activity": "Look at pictures of cuneiform and invent a simple writing system."
@@ -12084,6 +14900,18 @@
       {
        "c": "tourism",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Plot the extent of the Roman Empire on a map."
@@ -12115,6 +14943,22 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-epigraph",
+       "t": "D"
+      },
+      {
+       "c": "n-numismatist",
+       "t": "D"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare nomadic and settled ways of life."
@@ -12146,6 +14990,14 @@
       {
        "c": "lawyer",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Draw a social pyramid of medieval Europe and a modern comparison."
@@ -12177,6 +15029,14 @@
       {
        "c": "sociol",
        "t": "F"
+      },
+      {
+       "c": "n-conservator",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare a medieval and Renaissance artwork (pictures)."
@@ -12208,6 +15068,10 @@
       {
        "c": "journalist",
        "t": "F"
+      },
+      {
+       "c": "n-ethnobot",
+       "t": "D"
       }
      ],
      "activity": "Discuss rights of indigenous peoples using a case study."
@@ -12239,6 +15103,14 @@
       {
        "c": "dev-econ",
        "t": "F"
+      },
+      {
+       "c": "n-archivist",
+       "t": "D"
+      },
+      {
+       "c": "n-museologist",
+       "t": "D"
       }
      ],
      "activity": "Compare the modernisation of China and Japan on a timeline."
@@ -12270,12 +15142,6 @@
    "subject": "English, Hindi, Computer subjects, Arts, Physical Education, Vocational",
    "status": "Pending",
    "note": "Not yet captured."
-  },
-  {
-   "cls": "All",
-   "subject": "Simple Hindi explanations of hard terms",
-   "status": "Pending",
-   "note": "Planned."
   },
   {
    "cls": 11,
