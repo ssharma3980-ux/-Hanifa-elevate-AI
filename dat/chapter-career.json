@@ -10503,6 +10503,1747 @@
      "activity": "Compare how two countries treat religion in public life."
     }
    ]
+  },
+  {
+   "key": "11-geo",
+   "cls": 11,
+   "subject": "Geography",
+   "book": "Fundamentals of Physical Geography; India Physical Environment (Class 11)",
+   "status": "Verified from one secondary source (14 + 6 chapters; the Practical Work book is not included); not checked against ncert.nic.in.",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-11-geography/"
+   ],
+   "note": "Practical Work in Geography is a separate book and is not included.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Geography as a Discipline",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Map one local problem using geographic questions: where, why, how."
+    },
+    {
+     "n": 2,
+     "title": "The Origin and Evolution of the Earth",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "geo-astro",
+       "t": "D"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      },
+      {
+       "c": "sci-comm",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a timeline of Earth's history on a rope."
+    },
+    {
+     "n": 3,
+     "title": "Interior of the Earth",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "geo-astro",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "petro",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Model Earth's layers with clay."
+    },
+    {
+     "n": 4,
+     "title": "Distribution of Oceans and Continents",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "marine",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "geo-astro",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Cut out continents and fit them together."
+    },
+    {
+     "n": 5,
+     "title": "Geomorphic Processes",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "soil",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe erosion on a model slope with water."
+    },
+    {
+     "n": 6,
+     "title": "Landforms and their Evolution",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "wildlife",
+       "t": "F"
+      }
+     ],
+     "activity": "Identify landforms on a topographic map."
+    },
+    {
+     "n": 7,
+     "title": "Composition and Structure of Atmosphere",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw the layers of the atmosphere to scale."
+    },
+    {
+     "n": 8,
+     "title": "Solar Radiation, Heat Balance and Temperature",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure temperature of shade and sun surfaces."
+    },
+    {
+     "n": 9,
+     "title": "Atmospheric Circulation and Weather Systems",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot pressure and wind on a weather map."
+    },
+    {
+     "n": 10,
+     "title": "Water in the Atmosphere",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure humidity with a wet-and-dry bulb setup."
+    },
+    {
+     "n": 11,
+     "title": "World Climate and Climate Change",
+     "links": [
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare climate graphs of two cities."
+    },
+    {
+     "n": 12,
+     "title": "Water (Oceans)",
+     "links": [
+      {
+       "c": "marine",
+       "t": "D"
+      },
+      {
+       "c": "fisher",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "E"
+      }
+     ],
+     "activity": "Label ocean floor features on a diagram."
+    },
+    {
+     "n": 13,
+     "title": "Movements of Ocean Water",
+     "links": [
+      {
+       "c": "marine",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "fisher",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Show wave motion in a tray and tidal effect with diagrams."
+    },
+    {
+     "n": 14,
+     "title": "Biodiversity and Conservation",
+     "links": [
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      },
+      {
+       "c": "zoologist",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Do a school-ground biodiversity count."
+    },
+    {
+     "n": 15,
+     "title": "India: Location",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "astro-nav",
+       "t": "F"
+      }
+     ],
+     "activity": "Mark India's latitudes, longitudes and standard time on a map."
+    },
+    {
+     "n": 16,
+     "title": "India: Structure and Physiography",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "mining",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a relief model of India."
+    },
+    {
+     "n": 17,
+     "title": "India: Drainage System",
+     "links": [
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "fisher",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace river systems on a map and mark dams."
+    },
+    {
+     "n": 18,
+     "title": "India: Climate",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare monsoon rainfall data for two stations."
+    },
+    {
+     "n": 19,
+     "title": "India: Natural Vegetation",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Match vegetation types to rainfall zones."
+    },
+    {
+     "n": 20,
+     "title": "India: Natural Hazards and Disasters",
+     "links": [
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a school evacuation map and drill plan."
+    }
+   ]
+  },
+  {
+   "key": "11-psy",
+   "cls": 11,
+   "subject": "Psychology",
+   "book": "Psychology (Class 11)",
+   "status": "Verified from one secondary source (8 chapters; aglasem count also 8); not checked against ncert.nic.in.",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-11-psychology/"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "What is Psychology?",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      },
+      {
+       "c": "neuro",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "List everyday behaviours and ask what psychology could explain."
+    },
+    {
+     "n": 2,
+     "title": "Methods of Enquiry in Psychology",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "res-sci",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "neuro",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Design a short observation and a questionnaire; compare findings."
+    },
+    {
+     "n": 3,
+     "title": "Human Development",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "paed",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare developmental milestones across ages with a chart."
+    },
+    {
+     "n": 4,
+     "title": "Sensory, Attentional and Perceptual Processes",
+     "links": [
+      {
+       "c": "neuro",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "optom",
+       "t": "D"
+      },
+      {
+       "c": "acoustic-doc",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      }
+     ],
+     "activity": "Try optical illusions and note how perception differs."
+    },
+    {
+     "n": 5,
+     "title": "Learning",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "ai-eng",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Practise a new skill and plot the learning curve over a week."
+    },
+    {
+     "n": 6,
+     "title": "Human Memory",
+     "links": [
+      {
+       "c": "neuro",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "ai-eng",
+       "t": "F"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Test short-term memory span with a word list."
+    },
+    {
+     "n": 7,
+     "title": "Thinking",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "ai-eng",
+       "t": "D"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      }
+     ],
+     "activity": "Solve a creative-thinking puzzle in groups."
+    },
+    {
+     "n": 8,
+     "title": "Motivation and Emotion",
+     "links": [
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "hr",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Map what motivates you using a simple chart."
+    }
+   ]
+  },
+  {
+   "key": "11-soc",
+   "cls": 11,
+   "subject": "Sociology",
+   "book": "Introducing Sociology; Understanding Society (Class 11)",
+   "status": "Verified from one secondary source (5 + 5 chapters; aglasem count also 10); not checked against ncert.nic.in.",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-11-sociology/"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Introducing Sociology: Sociology and Society",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe a public place and describe the social groups present."
+    },
+    {
+     "n": 2,
+     "title": "Introducing Sociology: Terms, Concepts and Their Use in Sociology",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Match everyday examples to concepts like group, status and role."
+    },
+    {
+     "n": 3,
+     "title": "Introducing Sociology: Understanding Social Institutions",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "hr-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare family, school and market as institutions."
+    },
+    {
+     "n": 4,
+     "title": "Introducing Sociology: Culture and Socialisation",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Document one local custom and what it means."
+    },
+    {
+     "n": 5,
+     "title": "Introducing Sociology: Doing Sociology: Research Methods",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "demog",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Run a small, anonymous survey and summarise it."
+    },
+    {
+     "n": 6,
+     "title": "Understanding Society: Social Structure, Stratification and Social Processes",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "hr-law",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss mobility and fairness using case studies, respectfully."
+    },
+    {
+     "n": 7,
+     "title": "Understanding Society: Social Change and Social Order in Rural and Urban Society",
+     "links": [
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare a village and a city using a data table."
+    },
+    {
+     "n": 8,
+     "title": "Understanding Society: Environment and Society",
+     "links": [
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      }
+     ],
+     "activity": "Map local resource use and conflicts."
+    },
+    {
+     "n": 9,
+     "title": "Understanding Society: Introducing Western Sociologists",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a one-page profile of one thinker and an idea."
+    },
+    {
+     "n": 10,
+     "title": "Understanding Society: Indian Sociologists",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a one-page profile of one Indian sociologist and an idea."
+    }
+   ]
+  },
+  {
+   "key": "11-acc",
+   "cls": 11,
+   "subject": "Accountancy",
+   "book": "Financial Accounting (Class 11)",
+   "status": "Partially verified: 9 chapters (count from aglasem; titles from several secondary sites; the old Bill of Exchange chapter is reported as removed); not checked against ncert.nic.in.",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-11-accountancy/",
+    "https://www.cbseguess.com/cbse-ncert-free-books/ncert-books-class-11/accountancy"
+   ],
+   "note": "Chapter numbers 8-9 are shown here for Financial Statements I and II; some sites number them 9-10 because they count the removed Bill of Exchange chapter.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Introduction to Accounting",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      }
+     ],
+     "activity": "Record a week of your own pocket money as simple accounts."
+    },
+    {
+     "n": 2,
+     "title": "Theory Base of Accounting",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      }
+     ],
+     "activity": "Match accounting principles to everyday examples."
+    },
+    {
+     "n": 3,
+     "title": "Recording of Transactions - I",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Journalise 10 sample transactions of a tuck-shop."
+    },
+    {
+     "n": 4,
+     "title": "Recording of Transactions - II",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      }
+     ],
+     "activity": "Post journal entries to a ledger for the tuck-shop."
+    },
+    {
+     "n": 5,
+     "title": "Bank Reconciliation Statement",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      },
+      {
+       "c": "consumer",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare a sample passbook and cash book."
+    },
+    {
+     "n": 6,
+     "title": "Trial Balance and Rectification of Errors",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Find the errors in a sample trial balance."
+    },
+    {
+     "n": 7,
+     "title": "Depreciation, Provisions and Reserves",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "Compute depreciation of a bicycle over 5 years."
+    },
+    {
+     "n": 8,
+     "title": "Financial Statements - I",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a simple income statement for a school stall."
+    },
+    {
+     "n": 9,
+     "title": "Financial Statements - II",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a simple balance sheet for the same stall."
+    }
+   ]
+  },
+  {
+   "key": "11-his",
+   "cls": 11,
+   "subject": "History",
+   "book": "Themes in World History (Class 11, current rationalised book)",
+   "status": "Partially verified: 7 chapters per aglasem; six titles confirmed by search results; 'The Three Orders' is inferred from the book's described content and not confirmed here; not checked against ncert.nic.in.",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-11-history/",
+    "https://www.vedantu.com/ncert-books/ncert-books-class-11-history-themes-in-world-history"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Writing and City Life",
+     "links": [
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Look at pictures of cuneiform and invent a simple writing system."
+    },
+    {
+     "n": 2,
+     "title": "An Empire Across Three Continents",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot the extent of the Roman Empire on a map."
+    },
+    {
+     "n": 3,
+     "title": "Nomadic Empires",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare nomadic and settled ways of life."
+    },
+    {
+     "n": 4,
+     "title": "The Three Orders",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw a social pyramid of medieval Europe and a modern comparison."
+    },
+    {
+     "n": 5,
+     "title": "Changing Cultural Traditions",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare a medieval and Renaissance artwork (pictures)."
+    },
+    {
+     "n": 6,
+     "title": "Displacing Indigenous Peoples",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss rights of indigenous peoples using a case study."
+    },
+    {
+     "n": 7,
+     "title": "Paths to Modernisation",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare the modernisation of China and Japan on a timeline."
+    }
+   ]
   }
  ],
  "pending": [
@@ -10517,12 +12258,6 @@
    "subject": "Mathematics Part II and Social Science Part II",
    "status": "Pending",
    "note": "Reported as not yet published/seen in sources."
-  },
-  {
-   "cls": 11,
-   "subject": "Accountancy, History, Geography, Psychology, Sociology",
-   "status": "Pending",
-   "note": "Per-chapter titles could not be retrieved in this session."
   },
   {
    "cls": 11,
@@ -10541,6 +12276,12 @@
    "subject": "Simple Hindi explanations of hard terms",
    "status": "Pending",
    "note": "Planned."
+  },
+  {
+   "cls": 11,
+   "subject": "Practical Work in Geography; English, Hindi, Computer, Arts, Vocational",
+   "status": "Pending",
+   "note": "Not yet captured."
   },
   {
    "cls": "All",
