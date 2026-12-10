@@ -1823,7 +1823,7 @@ const ccTag=x=>`<span class="cc-t ${x}">${CC_T[x]}</span>`;
 function ccLoad(){if(CCD||CCD===false)return;fetch('dat/chapter-career.json').then(r=>r.json()).then(d=>{CCD=d;CCD.byId={};d.careers.forEach(c=>CCD.byId[c.id]=c);CCS.book=CCS.book||d.books[0].key;if(route()[0]==='chapters')render()}).catch(()=>{CCD=false;if(route()[0]==='chapters')render()})}
 function vChapters(){
  ccLoad();
- const head=`<main class="wrap cc"><p class="eye">Chapter → Career · NCERT Science, Classes 6–10 (growing)</p><h2>What can this chapter lead to?</h2><div class="cc-note"><b>For exploration, not prediction.</b> ${ccTag('D')} the chapter's ideas are used in the job · ${ccTag('F')} the ideas are a base for the training · ${ccTag('E')} a looser, interest-based link. Chapter titles come from secondary websites and are <b>not yet checked against ncert.nic.in</b>. No salaries, fees or exam details are shown.</div>`;
+ const head=`<main class="wrap cc"><p class="eye">Chapter → Career · NCERT chapters, Classes 6–11 (growing)</p><h2>What can this chapter lead to?</h2><div class="cc-note"><b>For exploration, not prediction.</b> ${ccTag('D')} the chapter's ideas are used in the job · ${ccTag('F')} the ideas are a base for the training · ${ccTag('E')} a looser, interest-based link. Chapter titles come from secondary websites and are <b>not yet checked against ncert.nic.in</b>. No salaries, fees or exam details are shown.</div>`;
  if(CCD===false)return head+card('<p>The chapter data could not be loaded. Please check your connection and refresh.</p>')+'</main>';
  if(!CCD)return head+card('<p>Loading…</p>')+'</main>';
  const tabs=[['browse','Browse by chapter'],['careers','Career index'],['crafts','Arts & crafts'],['cover','Coverage']];
@@ -1831,7 +1831,7 @@ function vChapters(){
  const used={};CCD.books.forEach(b=>b.chapters.forEach(ch=>ch.links.forEach(l=>(used[l.c]=used[l.c]||[]).push({b,ch,t:l.t}))));
  if(CCS.tab==='browse'){
   const b=CCD.books.find(x=>x.key===CCS.book)||CCD.books[0];
-  h+=`<div class="cc-sel"><label>Class &amp; subject <select data-cc="book">${CCD.books.map(x=>`<option value="${x.key}" ${x.key===b.key?'selected':''}>Class ${x.cls} ${esc(x.subject)} — ${esc(x.book)}</option>`).join('')}</select></label></div><p class="small dim"><b>Status:</b> ${esc(b.status)}${b.note?' · '+esc(b.note):''}</p>`;
+  h+=`<div class="cc-sel"><label>Class &amp; subject <select data-cc="book">${[...new Set(CCD.books.map(x=>x.cls))].map(cl=>`<optgroup label="Class ${cl}">${CCD.books.filter(x=>x.cls===cl).map(x=>`<option value="${x.key}" ${x.key===b.key?'selected':''}>${esc(x.subject)} — ${esc(x.book)}</option>`).join('')}</optgroup>`).join('')}</select></label></div><p class="small dim"><b>Status:</b> ${esc(b.status)}${b.note?' · '+esc(b.note):''}</p>`;
   if(CCS.ch==null)h+=`<div class="cc-grid">${b.chapters.map((c,i)=>`<button class="cc-ch" data-cc="open" data-v="${i}"><b>${c.n}. ${esc(c.title)}</b><br><span class="small dim">${c.links.length} career links</span></button>`).join('')}</div>`;
   else{const c=b.chapters[CCS.ch];
    h+=card(`<button class="pill" data-cc="back" type="button">← All chapters</button><h3>Class ${b.cls} · Ch ${c.n}: ${esc(c.title)}</h3><table><tr><th>Career</th><th>Link</th><th>What they do</th></tr>${c.links.map(l=>{const k=CCD.byId[l.c];return `<tr><td><b>${esc(k.name)}</b><br><span class="small dim">${esc(k.cat)}</span></td><td>${ccTag(l.t)}</td><td>${esc(k.desc)}</td></tr>`}).join('')}</table><h3>Safe classroom activity</h3><p>${esc(c.activity)} <span class="small dim">(Teacher supervision recommended.)</span></p><h3>Sources</h3><ul>${b.sources.map(x=>`<li class="small dim">${esc(x)}</li>`).join('')}</ul>`)}
@@ -1846,7 +1846,7 @@ function vChapters(){
   const set=new Set();let links=0,chs=0;CCD.books.forEach(b=>b.chapters.forEach(c=>{chs++;c.links.forEach(l=>{set.add(l.c);links++})}));
   h+=card(`<span class="cc-stat"><b>${chs}</b>chapters mapped</span><span class="cc-stat"><b>${set.size}</b>distinct careers</span><span class="cc-stat"><b>${links}</b>chapter→career links</span><p class="small dim">Distinct careers and links are counted separately: one career can link to many chapters.</p>`)
    +card(`<h3>Done (partially verified)</h3><table>${CCD.books.map(b=>`<tr><td>Class ${b.cls} ${esc(b.subject)}</td><td>${b.chapters.length} chapters</td><td class="small dim">${esc(b.status)}</td></tr>`).join('')}</table>`)
-   +card(`<h3>Not yet done</h3><table>${CCD.pending.map(p=>`<tr><td>Class ${esc(p.cls)} ${esc(p.subject)}</td><td class="small dim">${esc(p.note)}</td></tr>`).join('')}</table><p class="small dim">Simple Hindi explanations of hard terms are planned.</p>`);
+   +card(`<h3>Not yet done / partly done</h3><table>${CCD.pending.map(p=>`<tr><td>${/^\d+$/.test(String(p.cls))?'Class '+esc(p.cls):'Classes '+esc(p.cls)} · ${esc(p.subject)}</td><td class="small dim">${esc(p.note)}</td></tr>`).join('')}</table><p class="small dim">Simple Hindi explanations of hard terms are planned.</p>`);
  }
  return h+'</main>';
 }

@@ -413,6 +413,372 @@
    "name": "Textbook / Science Content Creator",
    "cat": "Media & Communication",
    "desc": "Creates learning material, games and videos."
+  },
+  {
+   "id": "surveyor",
+   "name": "Land Surveyor / Geomatics Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Measures land and builds accurate maps for construction and planning."
+  },
+  {
+   "id": "mathematician",
+   "name": "Mathematician / Math Researcher",
+   "cat": "Research & Basic Sciences",
+   "desc": "Solves abstract and applied problems using proofs and models."
+  },
+  {
+   "id": "math-teacher",
+   "name": "Mathematics Teacher / Professor",
+   "cat": "Teaching & Education",
+   "desc": "Teaches maths and builds problem-solving skills."
+  },
+  {
+   "id": "statistician",
+   "name": "Statistician",
+   "cat": "AI & Data",
+   "desc": "Designs surveys and draws conclusions from data."
+  },
+  {
+   "id": "actuary",
+   "name": "Actuary",
+   "cat": "Commerce & Finance",
+   "desc": "Uses probability to price insurance and pensions."
+  },
+  {
+   "id": "software",
+   "name": "Software Engineer",
+   "cat": "AI & Data",
+   "desc": "Builds apps, websites and systems."
+  },
+  {
+   "id": "ai-eng",
+   "name": "AI / Machine Learning Engineer",
+   "cat": "AI & Data",
+   "desc": "Builds systems that learn from data."
+  },
+  {
+   "id": "crypto",
+   "name": "Cryptographer / Cybersecurity Analyst",
+   "cat": "AI & Data",
+   "desc": "Protects data and communications with codes and secure systems."
+  },
+  {
+   "id": "architect",
+   "name": "Architect",
+   "cat": "Design & Architecture",
+   "desc": "Designs buildings and spaces."
+  },
+  {
+   "id": "game-dev",
+   "name": "Game / Graphics Developer",
+   "cat": "AI & Data",
+   "desc": "Builds games and visual effects using geometry and code."
+  },
+  {
+   "id": "quant",
+   "name": "Quantitative Analyst",
+   "cat": "Commerce & Finance",
+   "desc": "Builds mathematical models for finance and risk."
+  },
+  {
+   "id": "accountant",
+   "name": "Accountant / Chartered Accountant",
+   "cat": "Commerce & Finance",
+   "desc": "Keeps financial records, audits and files taxes."
+  },
+  {
+   "id": "fin-analyst",
+   "name": "Financial Analyst",
+   "cat": "Commerce & Finance",
+   "desc": "Studies companies and markets to guide money decisions."
+  },
+  {
+   "id": "economist",
+   "name": "Economist",
+   "cat": "Commerce & Finance",
+   "desc": "Studies how people, firms and governments use resources."
+  },
+  {
+   "id": "banker",
+   "name": "Banker / Credit Officer",
+   "cat": "Commerce & Finance",
+   "desc": "Works in banks on savings, loans and payments."
+  },
+  {
+   "id": "supply",
+   "name": "Supply Chain / Logistics Manager",
+   "cat": "Commerce & Finance",
+   "desc": "Plans movement of goods from makers to buyers."
+  },
+  {
+   "id": "entrepreneur",
+   "name": "Entrepreneur / Business Owner",
+   "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
+   "desc": "Starts and runs a business."
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing & Brand Manager",
+   "cat": "Commerce & Finance",
+   "desc": "Understands customers and promotes products."
+  },
+  {
+   "id": "hr",
+   "name": "Human Resources Manager",
+   "cat": "Commerce & Finance",
+   "desc": "Hires, trains and supports people at work."
+  },
+  {
+   "id": "co-sec",
+   "name": "Company Secretary",
+   "cat": "Commerce & Finance",
+   "desc": "Handles company law compliance and governance."
+  },
+  {
+   "id": "insurance",
+   "name": "Insurance Professional",
+   "cat": "Commerce & Finance",
+   "desc": "Assesses risk and helps people protect their finances."
+  },
+  {
+   "id": "historian",
+   "name": "Historian",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Studies the past from records, objects and sources."
+  },
+  {
+   "id": "archaeo",
+   "name": "Archaeologist",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Digs and studies remains of past societies."
+  },
+  {
+   "id": "curator",
+   "name": "Museum Curator / Heritage Manager",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Preserves and explains cultural collections and sites."
+  },
+  {
+   "id": "journalist",
+   "name": "Journalist",
+   "cat": "Media & Communication",
+   "desc": "Researches and reports news and stories."
+  },
+  {
+   "id": "lawyer",
+   "name": "Lawyer / Advocate",
+   "cat": "Law & Public Service",
+   "desc": "Advises and represents people in legal matters."
+  },
+  {
+   "id": "judge",
+   "name": "Judge / Judicial Officer",
+   "cat": "Law & Public Service",
+   "desc": "Hears cases and delivers judgments."
+  },
+  {
+   "id": "civil-serv",
+   "name": "Civil Servant (IAS / state services)",
+   "cat": "Law & Public Service",
+   "desc": "Implements government policy and administers districts and departments."
+  },
+  {
+   "id": "diplomat",
+   "name": "Diplomat",
+   "cat": "Law & Public Service",
+   "desc": "Represents the country and works with other nations."
+  },
+  {
+   "id": "pol-analyst",
+   "name": "Political Analyst / Policy Researcher",
+   "cat": "Law & Public Service",
+   "desc": "Studies governments, elections and public policy."
+  },
+  {
+   "id": "election",
+   "name": "Election / Public Administration Officer",
+   "cat": "Law & Public Service",
+   "desc": "Helps run elections and local government."
+  },
+  {
+   "id": "urban",
+   "name": "Urban & Regional Planner",
+   "cat": "Design & Architecture",
+   "desc": "Plans cities, transport and land use."
+  },
+  {
+   "id": "demog",
+   "name": "Demographer / Population Researcher",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Studies population, migration and social trends."
+  },
+  {
+   "id": "socialwork",
+   "name": "Social Worker / NGO Manager",
+   "cat": "Psychology & Social Work",
+   "desc": "Supports communities and runs welfare programmes."
+  },
+  {
+   "id": "sociol",
+   "name": "Sociologist / Anthropologist",
+   "cat": "Humanities & Social Sciences",
+   "desc": "Studies societies, cultures and groups."
+  },
+  {
+   "id": "sst-teacher",
+   "name": "Social Science Teacher / Professor",
+   "cat": "Teaching & Education",
+   "desc": "Teaches history, geography, civics and economics."
+  },
+  {
+   "id": "tourism",
+   "name": "Tourism & Heritage Guide",
+   "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
+   "desc": "Guides visitors and promotes places and culture."
+  },
+  {
+   "id": "consumer",
+   "name": "Consumer Protection / Quality Officer",
+   "cat": "Law & Public Service",
+   "desc": "Protects buyers' rights and checks standards."
+  },
+  {
+   "id": "dev-econ",
+   "name": "Development Economist / Rural Development Officer",
+   "cat": "Commerce & Finance",
+   "desc": "Works on poverty, livelihoods and rural growth."
+  },
+  {
+   "id": "translator",
+   "name": "Linguist / Translator",
+   "cat": "Media & Communication",
+   "desc": "Works across languages and records them."
+  },
+  {
+   "id": "graphic",
+   "name": "Graphic / Data-visualisation Designer",
+   "cat": "Design & Architecture",
+   "desc": "Turns information into clear visuals."
+  },
+  {
+   "id": "hr-law",
+   "name": "Labour / Employment Law Specialist",
+   "cat": "Law & Public Service",
+   "desc": "Works on workers' rights and workplace rules."
+  },
+  {
+   "id": "chem-teacher",
+   "name": "Chemistry / Physics Teacher",
+   "cat": "Teaching & Education",
+   "desc": "Teaches senior-school science."
+  },
+  {
+   "id": "env-law",
+   "name": "Environmental Lawyer / Policy Officer",
+   "cat": "Law & Public Service",
+   "desc": "Works on laws and policies that protect the environment."
+  },
+  {
+   "id": "biomed-eng",
+   "name": "Biomedical Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs medical devices and imaging systems."
+  },
+  {
+   "id": "neuro",
+   "name": "Neuroscientist",
+   "cat": "Life Sciences",
+   "desc": "Studies the brain and nervous system."
+  },
+  {
+   "id": "endocrin",
+   "name": "Endocrinologist",
+   "cat": "Medicine",
+   "desc": "Treats hormone-related conditions."
+  },
+  {
+   "id": "cardio",
+   "name": "Cardiologist / Cardiac Technologist",
+   "cat": "Medicine",
+   "desc": "Cares for heart and blood-vessel health."
+  },
+  {
+   "id": "pulmo",
+   "name": "Respiratory Therapist / Pulmonologist",
+   "cat": "Medicine",
+   "desc": "Cares for lungs and breathing."
+  },
+  {
+   "id": "nephro",
+   "name": "Nephrologist / Dialysis Technician",
+   "cat": "Medicine",
+   "desc": "Cares for kidney health."
+  },
+  {
+   "id": "orthopaed",
+   "name": "Orthopaedic Surgeon / Prosthetist",
+   "cat": "Medicine",
+   "desc": "Treats bones, joints and movement problems."
+  },
+  {
+   "id": "plant-path",
+   "name": "Plant Pathologist",
+   "cat": "Agriculture",
+   "desc": "Studies and treats crop diseases."
+  },
+  {
+   "id": "brewing",
+   "name": "Fermentation / Brewing Technologist",
+   "cat": "Engineering & Technology",
+   "desc": "Uses microbes to make food, drinks and medicines."
+  },
+  {
+   "id": "petro",
+   "name": "Petroleum / Fuel Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Works on fuels and hydrocarbons."
+  },
+  {
+   "id": "polymer",
+   "name": "Polymer / Plastics Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Designs plastics and synthetic materials."
+  },
+  {
+   "id": "seismo",
+   "name": "Seismologist / Structural Engineer",
+   "cat": "Earth Sciences",
+   "desc": "Studies earthquakes and designs safe structures."
+  },
+  {
+   "id": "acoustic-doc",
+   "name": "Audiologist / Speech Therapist",
+   "cat": "Health & Allied",
+   "desc": "Tests hearing and treats speech problems."
+  },
+  {
+   "id": "thermo-eng",
+   "name": "Power Plant / Thermal Engineer",
+   "cat": "Engineering & Technology",
+   "desc": "Runs engines, turbines and power plants."
+  },
+  {
+   "id": "mech-design",
+   "name": "Product / Industrial Designer",
+   "cat": "Design & Architecture",
+   "desc": "Designs everyday products and machines."
+  },
+  {
+   "id": "geo-astro",
+   "name": "Geophysicist",
+   "cat": "Earth Sciences",
+   "desc": "Studies Earth's interior, gravity and magnetism."
+  },
+  {
+   "id": "biostat",
+   "name": "Biostatistician / Epidemiologist",
+   "cat": "Health & Allied",
+   "desc": "Uses data to study disease spread and treatment results."
   }
  ],
  "books": [
@@ -2483,68 +2849,7704 @@
      "activity": "Audit waste in your class for a week and propose a reduction plan."
     }
    ]
+  },
+  {
+   "key": "6-math",
+   "cls": 6,
+   "subject": "Mathematics",
+   "book": "Ganita Prakash (Class 6)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-6-maths-syllabus (retrieved 2026-12-10)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Patterns in Mathematics",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "math-teacher",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "E"
+      }
+     ],
+     "activity": "Find and extend 5 patterns from tiles, rangoli or calendars."
+    },
+    {
+     "n": 2,
+     "title": "Lines and Angles",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure angles of a door, a book corner and a clock at different times."
+    },
+    {
+     "n": 3,
+     "title": "Number Play",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "E"
+      }
+     ],
+     "activity": "Play a number-puzzle game: make every number 1-20 using four 4s."
+    },
+    {
+     "n": 4,
+     "title": "Data Handling and Presentation",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "graphic",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Survey classmates' favourite fruit and draw a pictograph and bar graph."
+    },
+    {
+     "n": 5,
+     "title": "Prime Time",
+     "links": [
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "E"
+      },
+      {
+       "c": "data-an",
+       "t": "E"
+      }
+     ],
+     "activity": "Find primes up to 100 using the Sieve of Eratosthenes."
+    },
+    {
+     "n": 6,
+     "title": "Perimeter and Area",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "surveyor",
+       "t": "F"
+      }
+     ],
+     "activity": "Compute the perimeter and area of your classroom floor with tape and graph paper."
+    },
+    {
+     "n": 7,
+     "title": "Fractions",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Use a recipe to double and halve ingredient fractions."
+    },
+    {
+     "n": 8,
+     "title": "Playing with Constructions",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Construct circles and angle copies with a compass and ruler."
+    },
+    {
+     "n": 9,
+     "title": "Symmetry",
+     "links": [
+      {
+       "c": "graphic",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "E"
+      }
+     ],
+     "activity": "Find lines of symmetry in leaves, letters and rangoli."
+    },
+    {
+     "n": 10,
+     "title": "The Other Side of Zero",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "E"
+      }
+     ],
+     "activity": "Use a thermometer and a bank-statement example to place negative numbers on a number line."
+    }
+   ]
+  },
+  {
+   "key": "7-math",
+   "cls": 7,
+   "subject": "Mathematics",
+   "book": "Ganita Prakash Part 1 & 2 (Class 7)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-7-maths-syllabus (retrieved 2026-12-09)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Large Numbers Around Us",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Write the populations of 5 cities in Indian and international place-value systems."
+    },
+    {
+     "n": 2,
+     "title": "Arithmetic Expressions",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Write expressions for a shopping bill and check with brackets."
+    },
+    {
+     "n": 3,
+     "title": "A Peek Beyond the Point",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "metrol",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure with a ruler to millimetres and add decimals."
+    },
+    {
+     "n": 4,
+     "title": "Expressions using Letter-Numbers",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write formulas such as perimeter in letters and test with numbers."
+    },
+    {
+     "n": 5,
+     "title": "Parallel and Intersecting Lines",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      }
+     ],
+     "activity": "Find parallel and crossing lines on a school map."
+    },
+    {
+     "n": 6,
+     "title": "Number Play",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "E"
+      },
+      {
+       "c": "data-an",
+       "t": "E"
+      }
+     ],
+     "activity": "Explore digit patterns and divisibility puzzles."
+    },
+    {
+     "n": 7,
+     "title": "A Tale of Three Intersecting Lines",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      }
+     ],
+     "activity": "Build triangles from straws and test which side lengths work."
+    },
+    {
+     "n": 8,
+     "title": "Working with Fractions",
+     "links": [
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "nurse",
+       "t": "F"
+      }
+     ],
+     "activity": "Scale a simple recipe up and down."
+    },
+    {
+     "n": 9,
+     "title": "Geometric Twins",
+     "links": [
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      }
+     ],
+     "activity": "Test which triangles are the same size and shape by cutting paper copies."
+    },
+    {
+     "n": 10,
+     "title": "Integers - Multiplication and Division",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      }
+     ],
+     "activity": "Model gain/loss with a points game of cards."
+    },
+    {
+     "n": 11,
+     "title": "Finding Common Ground",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "E"
+      }
+     ],
+     "activity": "Schedule two repeating events and find when they coincide."
+    },
+    {
+     "n": 12,
+     "title": "Decimals - Multiplication and Division",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "metrol",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Calculate unit prices of two products and compare."
+    },
+    {
+     "n": 13,
+     "title": "Connecting the Dots",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot class-height data as a dot plot and read the middle value."
+    },
+    {
+     "n": 14,
+     "title": "Constructions and Tilings",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "graphic",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "E"
+      }
+     ],
+     "activity": "Tile a page with a repeating shape and note what tiles without gaps."
+    },
+    {
+     "n": 15,
+     "title": "Finding the Unknown",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Solve simple balance-scale puzzles to find an unknown weight."
+    }
+   ]
+  },
+  {
+   "key": "8-math",
+   "cls": 8,
+   "subject": "Mathematics",
+   "book": "Ganita Prakash Part 1 & 2 (Class 8)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-8-maths-syllabus (retrieved 2026-12-09)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "A Square and A Cube",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Build squares and cubes from unit blocks and count."
+    },
+    {
+     "n": 2,
+     "title": "Power Play",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "microbio",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Write very large and very small quantities (planet distances, cell sizes) using powers."
+    },
+    {
+     "n": 3,
+     "title": "A Story of Numbers",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare ancient number systems (e.g. Roman, Indian) on a chart."
+    },
+    {
+     "n": 4,
+     "title": "Quadrilaterals",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      },
+      {
+       "c": "surveyor",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a quadrilateral linkage with strips and observe how its shape changes."
+    },
+    {
+     "n": 5,
+     "title": "Number Play",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "E"
+      },
+      {
+       "c": "data-an",
+       "t": "E"
+      }
+     ],
+     "activity": "Solve digit puzzles and test divisibility rules."
+    },
+    {
+     "n": 6,
+     "title": "We Distribute, Yet Things Multiply",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Expand and factorise short expressions using area models."
+    },
+    {
+     "n": 7,
+     "title": "Proportional Reasoning-1",
+     "links": [
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      }
+     ],
+     "activity": "Scale a map or recipe using ratios."
+    },
+    {
+     "n": 8,
+     "title": "Fractions in Disguise",
+     "links": [
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "pharmacist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Convert fractions, decimals and percentages in a class survey."
+    },
+    {
+     "n": 9,
+     "title": "The Baudhayana-Pythagoras Theorem",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      }
+     ],
+     "activity": "Check a right angle in the classroom corner with a 3-4-5 rope."
+    },
+    {
+     "n": 10,
+     "title": "Proportional Reasoning-2",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare simple and compound interest on a toy example."
+    },
+    {
+     "n": 11,
+     "title": "Exploring Some Geometrical Themes",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      }
+     ],
+     "activity": "Fold paper to discover geometric properties."
+    },
+    {
+     "n": 12,
+     "title": "Tales by Dots and Lines",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw a route network of your neighbourhood as dots and lines."
+    },
+    {
+     "n": 13,
+     "title": "Algebra Play",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a number-trick that works for any starting number and explain it in letters."
+    },
+    {
+     "n": 14,
+     "title": "Area",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Estimate the area of an irregular playground shape on grid paper."
+    }
+   ]
+  },
+  {
+   "key": "9-math",
+   "cls": 9,
+   "subject": "Mathematics",
+   "book": "Ganita Manjari Part I (Class 9)",
+   "status": "Verified against several secondary sources (8 chapters in Part I agree); not checked against ncert.nic.in. Part II not yet seen.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/ncert-solutions/ncert-solutions-class-9-maths-ganita-manjari-part-1/ (retrieved 2026-12-10)",
+    "https://www.extramarks.com/studymaterials/cbse/ncert-class-9-maths-ganita-manjari-2026/"
+   ],
+   "note": "Part II (if/when published) not yet added.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Orienting Yourself: The Use of Coordinates",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a coordinate map of the classroom and give 'treasure hunt' directions."
+    },
+    {
+     "n": 2,
+     "title": "Introduction to Linear Polynomials",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Model a taxi fare as a linear rule and graph it."
+    },
+    {
+     "n": 3,
+     "title": "The World of Numbers",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Place rational and irrational numbers on a number line."
+    },
+    {
+     "n": 4,
+     "title": "Exploring Algebraic Identities",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Prove (a+b)² using area tiles."
+    },
+    {
+     "n": 5,
+     "title": "I'm Up and Down, and Round and Round",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "audio-eng",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot the height of a swing or Ferris wheel seat over time."
+    },
+    {
+     "n": 6,
+     "title": "Measuring Space: Perimeter and Area",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Plan a fence and floor covering for a school-garden plot."
+    },
+    {
+     "n": 7,
+     "title": "The Mathematics of Maybe: Introduction to Probability",
+     "links": [
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      }
+     ],
+     "activity": "Run coin and dice experiments and compare results with predictions."
+    },
+    {
+     "n": 8,
+     "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+     "links": [
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Model savings growth month by month as a sequence."
+    }
+   ]
+  },
+  {
+   "key": "10-math",
+   "cls": 10,
+   "subject": "Mathematics",
+   "book": "Mathematics (Class 10, current book 2026-27)",
+   "status": "Verified from one secondary source (14 chapters); not checked against ncert.nic.in. New Class 10 books are expected from 2027-28.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-10-maths-syllabus (retrieved 2026-12-10)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Real Numbers",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "F"
+      }
+     ],
+     "activity": "Use prime factorisation to find HCF and LCM of two numbers."
+    },
+    {
+     "n": 2,
+     "title": "Polynomials",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      }
+     ],
+     "activity": "Graph a quadratic and find where it crosses the axis."
+    },
+    {
+     "n": 3,
+     "title": "Pair of Linear Equations in Two Variables",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Solve a mixture or ticket-price problem with two equations."
+    },
+    {
+     "n": 4,
+     "title": "Quadratic Equations",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Find the time a thrown ball takes to land using a quadratic."
+    },
+    {
+     "n": 5,
+     "title": "Arithmetic Progressions",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      }
+     ],
+     "activity": "Calculate a recurring-deposit plan as an AP."
+    },
+    {
+     "n": 6,
+     "title": "Triangles",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Use a shadow and similar triangles to measure a tree height."
+    },
+    {
+     "n": 7,
+     "title": "Coordinate Geometry",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot school landmarks and compute distances."
+    },
+    {
+     "n": 8,
+     "title": "Introduction to Trigonometry",
+     "links": [
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a clinometer from a protractor and measure a building angle."
+    },
+    {
+     "n": 9,
+     "title": "Some Applications of Trigonometry",
+     "links": [
+      {
+       "c": "surveyor",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Find the height of the flagpole using a clinometer and distance."
+    },
+    {
+     "n": 10,
+     "title": "Circles",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      },
+      {
+       "c": "optic-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw tangents on a circle and verify they are equal."
+    },
+    {
+     "n": 11,
+     "title": "Areas Related to Circles",
+     "links": [
+      {
+       "c": "mech-design",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Find the area watered by a rotating sprinkler sector."
+    },
+    {
+     "n": 12,
+     "title": "Surface Areas and Volumes",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare packaging for a cylinder and cuboid holding the same volume."
+    },
+    {
+     "n": 13,
+     "title": "Statistics",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      }
+     ],
+     "activity": "Collect data of class marks and find mean, median and mode."
+    },
+    {
+     "n": 14,
+     "title": "Probability",
+     "links": [
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      }
+     ],
+     "activity": "Do a repeated-trial experiment and compare experimental and theoretical probability."
+    }
+   ]
+  },
+  {
+   "key": "6-sst",
+   "cls": 6,
+   "subject": "Social Science",
+   "book": "Exploring Society: India and Beyond (Class 6)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-6-social-science-syllabus/ (retrieved 2026-12-10)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Locating Places on the Earth",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      }
+     ],
+     "activity": "Locate your school using a globe, latitude and longitude."
+    },
+    {
+     "n": 2,
+     "title": "Oceans and Continents",
+     "links": [
+      {
+       "c": "marine",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "fisher",
+       "t": "F"
+      }
+     ],
+     "activity": "Label continents and oceans on a blank world map."
+    },
+    {
+     "n": 3,
+     "title": "Landforms and Life",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "wildlife",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a clay model of mountain, plateau and plain."
+    },
+    {
+     "n": 4,
+     "title": "Timeline and Sources of History",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a timeline of your own life using documents and photos."
+    },
+    {
+     "n": 5,
+     "title": "India, That Is Bharat",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Collect 5 names of India and the stories behind them."
+    },
+    {
+     "n": 6,
+     "title": "The Beginnings of Indian Civilisation",
+     "links": [
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Study pictures of Indus-valley town planning and sketch a drain layout."
+    },
+    {
+     "n": 7,
+     "title": "India's Cultural Roots",
+     "links": [
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "graphic",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a class cultural-heritage chart of festivals and crafts."
+    },
+    {
+     "n": 8,
+     "title": "Unity in Diversity, or 'Many in the One'",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Map the languages and foods represented by your class."
+    },
+    {
+     "n": 9,
+     "title": "Family and Community",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw a family and community support map."
+    },
+    {
+     "n": 10,
+     "title": "Grassroots Democracy Part 1: Governance",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Role-play a gram sabha meeting on a village problem."
+    },
+    {
+     "n": 11,
+     "title": "Grassroots Democracy Part 2: Local Government in Rural Areas",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "List the functions of a Panchayat and match to a local need."
+    },
+    {
+     "n": 12,
+     "title": "Grassroots Democracy Part 3: Local Government in Urban Areas",
+     "links": [
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Map who is responsible for waste, water and roads in your town."
+    },
+    {
+     "n": 13,
+     "title": "The Value of Work",
+     "links": [
+      {
+       "c": "hr",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Interview an adult about their work and what it contributes to society."
+    },
+    {
+     "n": 14,
+     "title": "Economic Activities Around Us",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify local jobs as farming, industry or services."
+    }
+   ]
+  },
+  {
+   "key": "7-sst",
+   "cls": 7,
+   "subject": "Social Science",
+   "book": "Exploring Society: India and Beyond Part 1 & 2 (Class 7)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-7-social-science-syllabus (retrieved 2026-12-09)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Geographical Diversity of India",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Label India's physical regions on a blank map."
+    },
+    {
+     "n": 2,
+     "title": "Understanding the Weather",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Keep a weather diary for two weeks."
+    },
+    {
+     "n": 3,
+     "title": "Climates of India",
+     "links": [
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "hort",
+       "t": "F"
+      }
+     ],
+     "activity": "Match crops and clothing to regional climates."
+    },
+    {
+     "n": 4,
+     "title": "New Beginnings: Cities and States",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare two ancient cities from sketch maps."
+    },
+    {
+     "n": 5,
+     "title": "The Rise of Empires",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Place empires on a timeline and map."
+    },
+    {
+     "n": 6,
+     "title": "The Age of Reorganisation",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare how rulers organised their territory."
+    },
+    {
+     "n": 7,
+     "title": "The Gupta Era: An Age of Tireless Creativity",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Research Gupta-era contributions in maths, astronomy and arts and present one."
+    },
+    {
+     "n": 8,
+     "title": "How the Land Becomes Sacred",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "urban",
+       "t": "F"
+      }
+     ],
+     "activity": "Map pilgrimage sites and note their natural features."
+    },
+    {
+     "n": 9,
+     "title": "From the Rulers to the Ruled: Types of Governments",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Debate monarchy vs democracy with examples."
+    },
+    {
+     "n": 10,
+     "title": "The Constitution of India: An Introduction",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Read and illustrate the Preamble in groups."
+    },
+    {
+     "n": 11,
+     "title": "From Barter to Money",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Run a barter game, then add money and compare."
+    },
+    {
+     "n": 12,
+     "title": "Understanding Markets",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "consumer",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Set up a mock class market with prices and demand."
+    },
+    {
+     "n": 13,
+     "title": "The Story of Indian Farming",
+     "links": [
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Interview a farmer or read a local-crop calendar."
+    },
+    {
+     "n": 14,
+     "title": "India and Her Neighbours",
+     "links": [
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Mark neighbours, borders and shared rivers on a map."
+    },
+    {
+     "n": 15,
+     "title": "Empires and Kingdoms: 6th to 10th Centuries",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a chart of kingdoms, capitals and trade."
+    },
+    {
+     "n": 16,
+     "title": "Turning Tides: 11th and 12th Centuries",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare two source accounts of one event."
+    },
+    {
+     "n": 17,
+     "title": "India, a Home to Many",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      }
+     ],
+     "activity": "Create a class chart of regional cultures and languages."
+    },
+    {
+     "n": 18,
+     "title": "The State, the Government, and You",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace how a school rule is made, applied and changed."
+    },
+    {
+     "n": 19,
+     "title": "Infrastructure: Engine of India's Development",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      }
+     ],
+     "activity": "List infrastructure in your town and what is missing."
+    },
+    {
+     "n": 20,
+     "title": "Banks and the Magic of Finance",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "Role-play a school savings bank (no real money)."
+    }
+   ]
+  },
+  {
+   "key": "8-sst",
+   "cls": 8,
+   "subject": "Social Science",
+   "book": "Exploring Society: India and Beyond Part 1 & 2 (Class 8)",
+   "status": "Partially verified: titles from one secondary source; not checked against ncert.nic.in",
+   "sources": [
+    "https://schools.aglasem.com/ncert-books-class-8-social-science/ (15 chapters)",
+    "https://www.extramarks.com/studymaterials/ncert-solutions/ncert-solutions-class-8-social-science/"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Natural Resources and Their Use",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify local resources as renewable or non-renewable."
+    },
+    {
+     "n": 2,
+     "title": "Reshaping India's Political Map",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare two maps of India from different periods."
+    },
+    {
+     "n": 3,
+     "title": "The Rise of the Marathas",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot Maratha forts and routes on a map."
+    },
+    {
+     "n": 4,
+     "title": "The Colonial Era in India",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Study a colonial-era source and write who made it and why."
+    },
+    {
+     "n": 5,
+     "title": "Universal Franchise and India's Electoral System",
+     "links": [
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Run a mock class election with a voter list and booth."
+    },
+    {
+     "n": 6,
+     "title": "The Parliamentary System: Legislature and Executive",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      }
+     ],
+     "activity": "Hold a mock Parliament session on a school issue."
+    },
+    {
+     "n": 7,
+     "title": "Factors of Production",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "Identify land, labour, capital and enterprise in a local bakery."
+    },
+    {
+     "n": 8,
+     "title": "World Geography: Some Glimpses",
+     "links": [
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Match countries to climate zones and landforms."
+    },
+    {
+     "n": 9,
+     "title": "India's Long Road to Independence",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Create a timeline of the freedom movement."
+    },
+    {
+     "n": 10,
+     "title": "A Journey Through Indian Architecture",
+     "links": [
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      }
+     ],
+     "activity": "Sketch features of a local heritage building."
+    },
+    {
+     "n": 11,
+     "title": "The Role of the Judiciary in Our Society",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "hr-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Conduct a mock court on a simple school dispute."
+    },
+    {
+     "n": 12,
+     "title": "Citizenship: Rights and Duties",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "consumer",
+       "t": "F"
+      }
+     ],
+     "activity": "List rights and matching duties for a student."
+    },
+    {
+     "n": 13,
+     "title": "Dynamics of Population",
+     "links": [
+      {
+       "c": "demog",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      }
+     ],
+     "activity": "Make an age-pyramid of your class's families."
+    },
+    {
+     "n": 14,
+     "title": "India's Urban Landscape",
+     "links": [
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Map services (water, transport, waste) in your town."
+    },
+    {
+     "n": 15,
+     "title": "Cultural Currents: 13th to 17th Centuries",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare art, music or language traditions of two regions."
+    }
+   ]
+  },
+  {
+   "key": "9-sst",
+   "cls": 9,
+   "subject": "Social Science",
+   "book": "Understanding Society: India and Beyond Part 1 (Class 9)",
+   "status": "Verified from one secondary source (9 chapters in Part I); not checked against ncert.nic.in. Part II is not yet seen.",
+   "sources": [
+    "https://www.esaral.com/new-ncert-class-9-social-science-book-understanding-society-india-and-beyond-chapters/"
+   ],
+   "note": "Part II not yet published/seen.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Understanding Social Science",
+     "links": [
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Match everyday events to history, geography, politics and economics."
+    },
+    {
+     "n": 2,
+     "title": "Shaping of the Earth's Surface",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "geo-astro",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a model of volcano or fold mountains."
+    },
+    {
+     "n": 3,
+     "title": "Atmosphere and Climate",
+     "links": [
+      {
+       "c": "meteo",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "planner",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a weather map and explain pressure and winds."
+    },
+    {
+     "n": 4,
+     "title": "Early Humans and Beginning of Civilisation",
+     "links": [
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      },
+      {
+       "c": "tourism",
+       "t": "F"
+      },
+      {
+       "c": "geneticist",
+       "t": "E"
+      }
+     ],
+     "activity": "Compare early tools using pictures."
+    },
+    {
+     "n": 5,
+     "title": "State and Society up to 1000 CE",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "archaeo",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Study an inscription and list what it records."
+    },
+    {
+     "n": 6,
+     "title": "Understanding Democracy",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare features of democratic and non-democratic systems."
+    },
+    {
+     "n": 7,
+     "title": "Elections",
+     "links": [
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Analyse a past constituency result from the Election Commission website."
+    },
+    {
+     "n": 8,
+     "title": "Building Blocks in Economics: The Problem of Choice",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a budget with limited money and explain trade-offs."
+    },
+    {
+     "n": 9,
+     "title": "The Price Puzzle: What Drives the Market",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "consumer",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "Track the price of one vegetable for two weeks and explain changes."
+    }
+   ]
+  },
+  {
+   "key": "10-sst",
+   "cls": 10,
+   "subject": "Social Science",
+   "book": "History, Geography, Civics, Economics (Class 10, current books 2026-27)",
+   "status": "Partially verified: one secondary source (20 chapters); sources disagree on the exact chapter set; not checked against ncert.nic.in.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-10-social-science-syllabus (retrieved 2026-12-10)"
+   ],
+   "note": "Chapter set (20) per extramarks; esaral reports 25 for the same session — confirm with the NCERT books.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "History: The Rise of Nationalism in Europe",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare symbols of nationalism in three countries."
+    },
+    {
+     "n": 2,
+     "title": "History: Nationalism in India",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a timeline of one movement with sources."
+    },
+    {
+     "n": 3,
+     "title": "History: The Making of a Global World",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace the route of one traded good across continents."
+    },
+    {
+     "n": 4,
+     "title": "Geography: Resources and Development",
+     "links": [
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify local resources and discuss sustainable use."
+    },
+    {
+     "n": 5,
+     "title": "Geography: Forest and Wildlife Resources",
+     "links": [
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "zoologist",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Survey trees in school and list uses."
+    },
+    {
+     "n": 6,
+     "title": "Geography: Water Resources",
+     "links": [
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "planner",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      }
+     ],
+     "activity": "Audit water use in school and plan rainwater harvesting."
+    },
+    {
+     "n": 7,
+     "title": "Geography: Agriculture",
+     "links": [
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "soil",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Map major crops by region and climate."
+    },
+    {
+     "n": 8,
+     "title": "Geography: Minerals and Energy Resources",
+     "links": [
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "petro",
+       "t": "D"
+      },
+      {
+       "c": "nuclear",
+       "t": "F"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      }
+     ],
+     "activity": "Chart energy sources used in India."
+    },
+    {
+     "n": 9,
+     "title": "Geography: Manufacturing Industries",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace a product from raw material to market."
+    },
+    {
+     "n": 10,
+     "title": "Geography: Lifelines of National Economy",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "Map road, rail, air and ports for one journey."
+    },
+    {
+     "n": 11,
+     "title": "Civics: Power Sharing",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      }
+     ],
+     "activity": "Role-play a power-sharing negotiation."
+    },
+    {
+     "n": 12,
+     "title": "Civics: Federalism",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "List Union, State and Concurrent subjects with examples."
+    },
+    {
+     "n": 13,
+     "title": "Civics: Gender, Religion and Caste",
+     "links": [
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss equality laws with real case studies (respectfully)."
+    },
+    {
+     "n": 14,
+     "title": "Civics: Political Parties",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare manifestos of two parties from official sources."
+    },
+    {
+     "n": 15,
+     "title": "Civics: Outcomes of Democracy",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      }
+     ],
+     "activity": "Evaluate one democratic outcome using data."
+    },
+    {
+     "n": 16,
+     "title": "Economics: Development",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare two states using literacy and income data."
+    },
+    {
+     "n": 17,
+     "title": "Economics: Sectors of the Indian Economy",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "F"
+      },
+      {
+       "c": "hr-law",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify local jobs into primary, secondary, tertiary."
+    },
+    {
+     "n": 18,
+     "title": "Economics: Money and Credit",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare loan options in a case study."
+    },
+    {
+     "n": 19,
+     "title": "Economics: Globalisation and the Indian Economy",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace the origins of items in your school bag."
+    },
+    {
+     "n": 20,
+     "title": "Economics: Consumer Rights",
+     "links": [
+      {
+       "c": "consumer",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Examine a product label and a sample complaint letter."
+    }
+   ]
+  },
+  {
+   "key": "11-phy",
+   "cls": 11,
+   "subject": "Physics",
+   "book": "Physics (Class 11, current book 2026-27)",
+   "status": "Verified from one secondary source (14 chapters; aglasem count also 14); not checked against ncert.nic.in. New books expected from 2027-28.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-physics-syllabus (retrieved 2026-12)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Units and Measurements",
+     "links": [
+      {
+       "c": "metrol",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "lab-tech",
+       "t": "F"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure a coin's diameter with vernier calipers or screw gauge and give error."
+    },
+    {
+     "n": 2,
+     "title": "Motion in a Straight Line",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "F"
+      },
+      {
+       "c": "civil-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Record velocity of a toy car over distance markers."
+    },
+    {
+     "n": 3,
+     "title": "Motion in a Plane",
+     "links": [
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "F"
+      }
+     ],
+     "activity": "Study projectile range by launching a safe ball at different angles."
+    },
+    {
+     "n": 4,
+     "title": "Laws of Motion",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "robotics",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Show inertia with a coin-and-card demo."
+    },
+    {
+     "n": 5,
+     "title": "Work, Energy and Power",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "D"
+      },
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "thermo-eng",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare power needed to climb stairs fast vs slow."
+    },
+    {
+     "n": 6,
+     "title": "System of Particles and Rotational Motion",
+     "links": [
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "robotics",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Balance a metre scale to find its centre of mass."
+    },
+    {
+     "n": 7,
+     "title": "Gravitation",
+     "links": [
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "geo-astro",
+       "t": "D"
+      },
+      {
+       "c": "geologist",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      }
+     ],
+     "activity": "Model orbits using a ball on a stretched sheet (teacher-led)."
+    },
+    {
+     "n": 8,
+     "title": "Mechanical Properties of Solids",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "F"
+      },
+      {
+       "c": "orthopaed",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Stretch rubber bands and plot load vs extension."
+    },
+    {
+     "n": 9,
+     "title": "Mechanical Properties of Fluids",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "pilot",
+       "t": "D"
+      },
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "marine",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare drop times of liquids of different viscosity down a slope."
+    },
+    {
+     "n": 10,
+     "title": "Thermal Properties of Matter",
+     "links": [
+      {
+       "c": "hvac",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "thermo-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Study cooling curve of warm water with a thermometer."
+    },
+    {
+     "n": 11,
+     "title": "Thermodynamics",
+     "links": [
+      {
+       "c": "thermo-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "hvac",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss how a pressure cooker and fridge work."
+    },
+    {
+     "n": 12,
+     "title": "Kinetic Theory",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      },
+      {
+       "c": "hvac",
+       "t": "F"
+      }
+     ],
+     "activity": "Use a bag of marbles in a shaking tray to model gas pressure."
+    },
+    {
+     "n": 13,
+     "title": "Oscillations",
+     "links": [
+      {
+       "c": "audio-eng",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure the time period of a simple pendulum for different lengths."
+    },
+    {
+     "n": 14,
+     "title": "Waves",
+     "links": [
+      {
+       "c": "audio-eng",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "seismo",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "marine",
+       "t": "F"
+      },
+      {
+       "c": "acoustic-doc",
+       "t": "F"
+      }
+     ],
+     "activity": "Create waves on a slinky or rope and measure wavelength."
+    }
+   ]
+  },
+  {
+   "key": "11-chem",
+   "cls": 11,
+   "subject": "Chemistry",
+   "book": "Chemistry (Class 11, current book 2026-27)",
+   "status": "Verified from one secondary source (9 chapters; aglasem count also 9); not checked against ncert.nic.in. New books expected from 2027-28.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-chemistry-syllabus (retrieved 2026-12)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Some Basic Concepts of Chemistry",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "lab-tech",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a solution of known molarity (dilute, safe) using school glassware under supervision."
+    },
+    {
+     "n": 2,
+     "title": "Structure of Atom",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "nuclear",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Build models of atoms and compare with spectra pictures."
+    },
+    {
+     "n": 3,
+     "title": "Classification of Elements and Periodicity in Properties",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot an atomic-size trend from a data table."
+    },
+    {
+     "n": 4,
+     "title": "Chemical Bonding and Molecular Structure",
+     "links": [
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "polymer",
+       "t": "D"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      },
+      {
+       "c": "chem-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Build 3-D molecular models with a kit."
+    },
+    {
+     "n": 5,
+     "title": "Chemical Thermodynamics",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "thermo-eng",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "petro",
+       "t": "D"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure temperature change when a safe salt dissolves in water."
+    },
+    {
+     "n": 6,
+     "title": "Equilibrium",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "D"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      },
+      {
+       "c": "pharmacist",
+       "t": "F"
+      },
+      {
+       "c": "env-law",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe colour shifts in a safe equilibrium demo (teacher-led)."
+    },
+    {
+     "n": 7,
+     "title": "Redox Reactions",
+     "links": [
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "mat-sci",
+       "t": "D"
+      },
+      {
+       "c": "mining",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "D"
+      },
+      {
+       "c": "water-eng",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a lemon or potato cell and measure its voltage."
+    },
+    {
+     "n": 8,
+     "title": "Organic Chemistry: Some Basic Principles and Techniques",
+     "links": [
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "chemist",
+       "t": "D"
+      },
+      {
+       "c": "petro",
+       "t": "D"
+      },
+      {
+       "c": "polymer",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Separate plant pigments by chromatography."
+    },
+    {
+     "n": 9,
+     "title": "Hydrocarbons",
+     "links": [
+      {
+       "c": "petro",
+       "t": "D"
+      },
+      {
+       "c": "chem-eng",
+       "t": "D"
+      },
+      {
+       "c": "polymer",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "mat-sci",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Make models of alkanes, alkenes and benzene."
+    }
+   ]
+  },
+  {
+   "key": "11-bio",
+   "cls": 11,
+   "subject": "Biology",
+   "book": "Biology (Class 11, current book 2026-27)",
+   "status": "Verified from one secondary source (19 chapters; aglasem count also 19); not checked against ncert.nic.in. New books expected from 2027-28.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-biology-syllabus (retrieved 2026-12)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "The Living World",
+     "links": [
+      {
+       "c": "taxon",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "D"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "List defining features of life with examples."
+    },
+    {
+     "n": 2,
+     "title": "Biological Classification",
+     "links": [
+      {
+       "c": "taxon",
+       "t": "D"
+      },
+      {
+       "c": "microbio",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify specimens or pictures using a key."
+    },
+    {
+     "n": 3,
+     "title": "Plant Kingdom",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a herbarium sheet of algae, mosses or ferns from pictures."
+    },
+    {
+     "n": 4,
+     "title": "Animal Kingdom",
+     "links": [
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "vet",
+       "t": "D"
+      },
+      {
+       "c": "wildlife",
+       "t": "D"
+      },
+      {
+       "c": "marine",
+       "t": "D"
+      },
+      {
+       "c": "taxon",
+       "t": "F"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a classification chart of animal phyla."
+    },
+    {
+     "n": 5,
+     "title": "Morphology of Flowering Plants",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      }
+     ],
+     "activity": "Dissect a flower (hibiscus) and label parts."
+    },
+    {
+     "n": 6,
+     "title": "Anatomy of Flowering Plants",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "plant-path",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "forensic",
+       "t": "F"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare a stem cross-section and view under microscope."
+    },
+    {
+     "n": 7,
+     "title": "Structural Organisation in Animals",
+     "links": [
+      {
+       "c": "zoologist",
+       "t": "D"
+      },
+      {
+       "c": "vet",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "F"
+      },
+      {
+       "c": "physio",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare tissue slides or diagrams of 4 animal tissues."
+    },
+    {
+     "n": 8,
+     "title": "Cell: The Unit of Life",
+     "links": [
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "D"
+      },
+      {
+       "c": "microbio",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "res-sci",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare onion and cheek cells (safe, teacher-led) under microscope."
+    },
+    {
+     "n": 9,
+     "title": "Biomolecules",
+     "links": [
+      {
+       "c": "bio-chem",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "dietitian",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      },
+      {
+       "c": "food-tech",
+       "t": "F"
+      }
+     ],
+     "activity": "Test foods for starch and protein with safe indicators."
+    },
+    {
+     "n": 10,
+     "title": "Cell Cycle and Cell Division",
+     "links": [
+      {
+       "c": "cell-bio",
+       "t": "D"
+      },
+      {
+       "c": "geneticist",
+       "t": "D"
+      },
+      {
+       "c": "embryo",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      },
+      {
+       "c": "doctor",
+       "t": "F"
+      }
+     ],
+     "activity": "Observe root-tip mitosis slide."
+    },
+    {
+     "n": 11,
+     "title": "Photosynthesis in Higher Plants",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "climate",
+       "t": "F"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      }
+     ],
+     "activity": "Test leaves for starch after light/dark."
+    },
+    {
+     "n": 12,
+     "title": "Respiration in Plants",
+     "links": [
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "brewing",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "food-tech",
+       "t": "D"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      },
+      {
+       "c": "microbio",
+       "t": "F"
+      }
+     ],
+     "activity": "Show CO2 release from germinating seeds."
+    },
+    {
+     "n": 13,
+     "title": "Plant Growth and Development",
+     "links": [
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "hort",
+       "t": "D"
+      },
+      {
+       "c": "plant-bio",
+       "t": "D"
+      },
+      {
+       "c": "botanist",
+       "t": "D"
+      },
+      {
+       "c": "biotech",
+       "t": "F"
+      },
+      {
+       "c": "forensic",
+       "t": "E"
+      }
+     ],
+     "activity": "Measure bean-seedling growth under different light."
+    },
+    {
+     "n": 14,
+     "title": "Breathing and Exchange of Gases",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "pulmo",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "D"
+      },
+      {
+       "c": "nurse",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "pilot",
+       "t": "E"
+      }
+     ],
+     "activity": "Measure breathing rate before and after light exercise."
+    },
+    {
+     "n": 15,
+     "title": "Body Fluids and Circulation",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "cardio",
+       "t": "D"
+      },
+      {
+       "c": "nurse",
+       "t": "D"
+      },
+      {
+       "c": "lab-tech",
+       "t": "D"
+      },
+      {
+       "c": "patho",
+       "t": "F"
+      },
+      {
+       "c": "biomed-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Measure pulse rate and read a sample ECG picture."
+    },
+    {
+     "n": 16,
+     "title": "Excretory Products and their Elimination",
+     "links": [
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "nephro",
+       "t": "D"
+      },
+      {
+       "c": "nurse",
+       "t": "F"
+      },
+      {
+       "c": "lab-tech",
+       "t": "F"
+      },
+      {
+       "c": "pharmacist",
+       "t": "F"
+      },
+      {
+       "c": "biomed-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw and label a nephron and a dialysis machine diagram."
+    },
+    {
+     "n": 17,
+     "title": "Locomotion and Movement",
+     "links": [
+      {
+       "c": "orthopaed",
+       "t": "D"
+      },
+      {
+       "c": "physio",
+       "t": "D"
+      },
+      {
+       "c": "sports-sci",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "biomed-eng",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Map muscle-bone pairs in an arm model."
+    },
+    {
+     "n": 18,
+     "title": "Neural Control and Coordination",
+     "links": [
+      {
+       "c": "neuro",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "psychol",
+       "t": "D"
+      },
+      {
+       "c": "biomed-eng",
+       "t": "F"
+      },
+      {
+       "c": "physio",
+       "t": "F"
+      },
+      {
+       "c": "ece-eng",
+       "t": "E"
+      }
+     ],
+     "activity": "Test reflex and reaction time safely."
+    },
+    {
+     "n": 19,
+     "title": "Chemical Coordination and Integration",
+     "links": [
+      {
+       "c": "endocrin",
+       "t": "D"
+      },
+      {
+       "c": "doctor",
+       "t": "D"
+      },
+      {
+       "c": "pharma-chem",
+       "t": "D"
+      },
+      {
+       "c": "dietitian",
+       "t": "F"
+      },
+      {
+       "c": "sports-sci",
+       "t": "F"
+      },
+      {
+       "c": "bio-chem",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a hormone-and-target-organ chart."
+    }
+   ]
+  },
+  {
+   "key": "11-maths",
+   "cls": 11,
+   "subject": "Mathematics",
+   "book": "Mathematics (Class 11, current book 2026-27)",
+   "status": "Partially verified: count 14 per aglasem; titles from extramarks (Binomial Theorem added from the older list); not checked against ncert.nic.in.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-maths-syllabus (retrieved 2026-12)",
+    "https://schools.aglasem.com/ncert-books-class-11/"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Sets",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      }
+     ],
+     "activity": "Draw Venn diagrams of class club memberships."
+    },
+    {
+     "n": 2,
+     "title": "Relations and Functions",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "ai-eng",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Model the relation between hours studied and marks as a function."
+    },
+    {
+     "n": 3,
+     "title": "Trigonometric Functions",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "audio-eng",
+       "t": "D"
+      },
+      {
+       "c": "surveyor",
+       "t": "F"
+      },
+      {
+       "c": "astro",
+       "t": "F"
+      },
+      {
+       "c": "game-dev",
+       "t": "D"
+      }
+     ],
+     "activity": "Graph sine and cosine with a rotating-arm model."
+    },
+    {
+     "n": 4,
+     "title": "Complex Numbers and Quadratic Equations",
+     "links": [
+      {
+       "c": "ece-eng",
+       "t": "D"
+      },
+      {
+       "c": "elec-eng",
+       "t": "D"
+      },
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot complex numbers in the plane."
+    },
+    {
+     "n": 5,
+     "title": "Linear Inequalities",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "dietitian",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      }
+     ],
+     "activity": "Find feasible choices under a budget and time limit."
+    },
+    {
+     "n": 6,
+     "title": "Permutations and Combinations",
+     "links": [
+      {
+       "c": "crypto",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      }
+     ],
+     "activity": "Count possible passwords of different formats."
+    },
+    {
+     "n": 7,
+     "title": "Binomial Theorem",
+     "links": [
+      {
+       "c": "mathematician",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      },
+      {
+       "c": "physicist",
+       "t": "F"
+      },
+      {
+       "c": "math-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Expand (a+b)^n and check with Pascal's triangle."
+    },
+    {
+     "n": 8,
+     "title": "Sequences and Series",
+     "links": [
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      }
+     ],
+     "activity": "Model loan EMI or population growth as a sequence."
+    },
+    {
+     "n": 9,
+     "title": "Straight Lines",
+     "links": [
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "D"
+      },
+      {
+       "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "surveyor",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      }
+     ],
+     "activity": "Fit a trend line through class data."
+    },
+    {
+     "n": 10,
+     "title": "Conic Sections",
+     "links": [
+      {
+       "c": "space-eng",
+       "t": "D"
+      },
+      {
+       "c": "astro",
+       "t": "D"
+      },
+      {
+       "c": "optic-eng",
+       "t": "D"
+      },
+      {
+       "c": "civil-eng",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "F"
+      },
+      {
+       "c": "ece-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace ellipse with pins and string."
+    },
+    {
+     "n": 11,
+     "title": "Introduction to Three Dimensional Geometry",
+     "links": [
+      {
+       "c": "game-dev",
+       "t": "D"
+      },
+      {
+       "c": "architect",
+       "t": "D"
+      },
+      {
+       "c": "astro-nav",
+       "t": "D"
+      },
+      {
+       "c": "robotics",
+       "t": "D"
+      },
+      {
+       "c": "navigator",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Locate points in the classroom using x, y, z."
+    },
+    {
+     "n": 12,
+     "title": "Limits and Derivatives",
+     "links": [
+      {
+       "c": "physicist",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "ai-eng",
+       "t": "D"
+      },
+      {
+       "c": "mech-eng",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "mathematician",
+       "t": "F"
+      }
+     ],
+     "activity": "Estimate speed from position-time table."
+    },
+    {
+     "n": 13,
+     "title": "Statistics",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "biostat",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      }
+     ],
+     "activity": "Compute mean deviation and variance of class marks."
+    },
+    {
+     "n": 14,
+     "title": "Probability",
+     "links": [
+      {
+       "c": "actuary",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "quant",
+       "t": "D"
+      },
+      {
+       "c": "meteo",
+       "t": "F"
+      },
+      {
+       "c": "ai-eng",
+       "t": "F"
+      }
+     ],
+     "activity": "Run a dice experiment and compare with theory."
+    }
+   ]
+  },
+  {
+   "key": "11-bst",
+   "cls": 11,
+   "subject": "Business Studies",
+   "book": "Business Studies (Class 11, current book 2026-27)",
+   "status": "Partially verified: 10 chapters from one secondary source; aglasem lists 11, so one chapter is missing; not checked against ncert.nic.in.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-business-studies-syllabus (retrieved 2026-12)",
+    "https://schools.aglasem.com/ncert-books-class-11/"
+   ],
+   "note": "One Class 11 BS chapter appears to be missing from this list.",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Evolution and Fundamentals of Business",
+     "links": [
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace a family or local business from past to present."
+    },
+    {
+     "n": 2,
+     "title": "Forms of Business Organisations",
+     "links": [
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare sole proprietorship, partnership and company with local examples."
+    },
+    {
+     "n": 3,
+     "title": "Public, Private and Global Enterprises",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "supply",
+       "t": "F"
+      }
+     ],
+     "activity": "Sort well-known organisations into public, private or global."
+    },
+    {
+     "n": 4,
+     "title": "Business Services",
+     "links": [
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "insurance",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "tourism",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "List services used in one day and who provides them."
+    },
+    {
+     "n": 5,
+     "title": "Emerging Modes of Business",
+     "links": [
+      {
+       "c": "software",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "crypto",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare e-commerce and outsourcing with an example order."
+    },
+    {
+     "n": 6,
+     "title": "Social Responsibility of Business and Business Ethics",
+     "links": [
+      {
+       "c": "co-sec",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "hr",
+       "t": "D"
+      },
+      {
+       "c": "consumer",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss one company's CSR report."
+    },
+    {
+     "n": 7,
+     "title": "Sources of Business Finance",
+     "links": [
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "insurance",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a funding plan for a small tuck-shop."
+    },
+    {
+     "n": 8,
+     "title": "Small Business and Entrepreneurship Development",
+     "links": [
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "mech-design",
+       "t": "F"
+      }
+     ],
+     "activity": "Draft a one-page plan for a school-fair stall."
+    },
+    {
+     "n": 9,
+     "title": "Internal Trade",
+     "links": [
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "D"
+      },
+      {
+       "c": "marketing",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "consumer",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      }
+     ],
+     "activity": "Map the journey of a product from wholesaler to retailer."
+    },
+    {
+     "n": 10,
+     "title": "International Trade",
+     "links": [
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "marketing",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare imports and exports of one commodity using public data."
+    }
+   ]
+  },
+  {
+   "key": "11-eco",
+   "cls": 11,
+   "subject": "Economics",
+   "book": "Statistics for Economics; Indian Economic Development (Class 11)",
+   "status": "Verified from one secondary source (8 + 8 = 16 chapters; aglasem count also 16); not checked against ncert.nic.in.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-economics-syllabus (retrieved 2026-12)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Statistics: Introduction",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "demog",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      }
+     ],
+     "activity": "Find real examples of statistics in a newspaper."
+    },
+    {
+     "n": 2,
+     "title": "Statistics: Collection of Data",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "demog",
+       "t": "D"
+      },
+      {
+       "c": "pub-health",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Design a short questionnaire and test on 10 classmates."
+    },
+    {
+     "n": 3,
+     "title": "Statistics: Organisation of Data",
+     "links": [
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "accountant",
+       "t": "F"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      },
+      {
+       "c": "software",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a frequency table from your survey."
+    },
+    {
+     "n": 4,
+     "title": "Statistics: Presentation of Data",
+     "links": [
+      {
+       "c": "graphic",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      }
+     ],
+     "activity": "Present the same data as bar, pie and line charts."
+    },
+    {
+     "n": 5,
+     "title": "Statistics: Measures of Central Tendency",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      },
+      {
+       "c": "actuary",
+       "t": "F"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Compute mean, median and mode of class marks."
+    },
+    {
+     "n": 6,
+     "title": "Statistics: Correlation",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "biostat",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "F"
+      },
+      {
+       "c": "quant",
+       "t": "F"
+      }
+     ],
+     "activity": "Plot height vs shoe size and judge correlation."
+    },
+    {
+     "n": 7,
+     "title": "Statistics: Index Numbers",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      }
+     ],
+     "activity": "Build a mini price index from 5 household items."
+    },
+    {
+     "n": 8,
+     "title": "Statistics: Use of Statistical Tools",
+     "links": [
+      {
+       "c": "statistician",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "D"
+      },
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "biostat",
+       "t": "F"
+      }
+     ],
+     "activity": "Critique a news chart for misleading scales."
+    },
+    {
+     "n": 9,
+     "title": "IED: Indian Economy on the Eve of Independence",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare pre-1947 and present data on one sector."
+    },
+    {
+     "n": 10,
+     "title": "IED: Indian Economy 1950-1990",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Make a timeline of five-year plans."
+    },
+    {
+     "n": 11,
+     "title": "IED: Liberalisation, Privatisation and Globalisation: An Appraisal",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "fin-analyst",
+       "t": "D"
+      },
+      {
+       "c": "supply",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Debate effects of LPG reforms with data."
+    },
+    {
+     "n": 12,
+     "title": "IED: Human Capital Formation in India",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "hr",
+       "t": "F"
+      },
+      {
+       "c": "pub-health",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare literacy and health spending across states."
+    },
+    {
+     "n": 13,
+     "title": "IED: Rural Development",
+     "links": [
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "agri-sci",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "banker",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "entrepreneur",
+       "t": "F"
+      }
+     ],
+     "activity": "Study a self-help group case and its credit use."
+    },
+    {
+     "n": 14,
+     "title": "IED: Employment: Growth, Informalisation and Other Issues",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "hr",
+       "t": "D"
+      },
+      {
+       "c": "hr-law",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify local workers as formal or informal."
+    },
+    {
+     "n": 15,
+     "title": "IED: Environment and Sustainable Development",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "env-law",
+       "t": "D"
+      },
+      {
+       "c": "climate",
+       "t": "D"
+      },
+      {
+       "c": "renew",
+       "t": "F"
+      },
+      {
+       "c": "ecologist",
+       "t": "F"
+      },
+      {
+       "c": "energy-aud",
+       "t": "F"
+      }
+     ],
+     "activity": "Calculate a household carbon-saving plan."
+    },
+    {
+     "n": 16,
+     "title": "IED: Comparative Development Experiences of India and Its Neighbours",
+     "links": [
+      {
+       "c": "economist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare India with two neighbours on three indicators."
+    }
+   ]
+  },
+  {
+   "key": "11-pol",
+   "cls": 11,
+   "subject": "Political Science",
+   "book": "Indian Constitution at Work; Political Theory (Class 11)",
+   "status": "Verified from one secondary source (10 + 8 = 18 chapters; aglasem count also 18); a revised Class 11 book is in preparation; not checked against ncert.nic.in.",
+   "sources": [
+    "https://www.extramarks.com/studymaterials/cbse/cbse-class-11-political-science-syllabus (retrieved 2026-12)"
+   ],
+   "note": "",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Constitution: Why and How?",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      }
+     ],
+     "activity": "Hold a mock constituent assembly to make class rules."
+    },
+    {
+     "n": 2,
+     "title": "Rights in the Indian Constitution",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "consumer",
+       "t": "F"
+      }
+     ],
+     "activity": "Match fundamental rights to real-life cases."
+    },
+    {
+     "n": 3,
+     "title": "Election and Representation",
+     "links": [
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "data-an",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "statistician",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare FPTP and proportional representation with a toy election."
+    },
+    {
+     "n": 4,
+     "title": "Executive",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      }
+     ],
+     "activity": "Chart the structure of the Union and State executive."
+    },
+    {
+     "n": 5,
+     "title": "Legislature",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      }
+     ],
+     "activity": "Follow one bill's passage through Parliament using official records."
+    },
+    {
+     "n": 6,
+     "title": "Judiciary",
+     "links": [
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "hr-law",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a summary of a landmark judgment."
+    },
+    {
+     "n": 7,
+     "title": "Federalism",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Map Centre-State powers using the three lists."
+    },
+    {
+     "n": 8,
+     "title": "Local Governments",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "election",
+       "t": "D"
+      },
+      {
+       "c": "urban",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Study the budget of your local body."
+    },
+    {
+     "n": 9,
+     "title": "Constitution as a Living Document",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      }
+     ],
+     "activity": "Trace three amendments and why they were made."
+    },
+    {
+     "n": 10,
+     "title": "The Philosophy of the Constitution",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare Preamble values with school rules."
+    },
+    {
+     "n": 11,
+     "title": "Political Theory: An Introduction",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss a classroom dilemma using political ideas."
+    },
+    {
+     "n": 12,
+     "title": "Freedom",
+     "links": [
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      },
+      {
+       "c": "judge",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      }
+     ],
+     "activity": "Debate limits to freedom of speech with examples."
+    },
+    {
+     "n": 13,
+     "title": "Equality",
+     "links": [
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "hr-law",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      }
+     ],
+     "activity": "Audit equal access in your school or neighbourhood."
+    },
+    {
+     "n": 14,
+     "title": "Social Justice",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "dev-econ",
+       "t": "F"
+      },
+      {
+       "c": "judge",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss how welfare schemes are targeted."
+    },
+    {
+     "n": 15,
+     "title": "Rights",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "socialwork",
+       "t": "D"
+      },
+      {
+       "c": "consumer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      }
+     ],
+     "activity": "Classify rights as civil, political, economic and social."
+    },
+    {
+     "n": 16,
+     "title": "Citizenship",
+     "links": [
+      {
+       "c": "civil-serv",
+       "t": "D"
+      },
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "F"
+      },
+      {
+       "c": "election",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare citizenship rules of two countries from official sites."
+    },
+    {
+     "n": 17,
+     "title": "Nationalism",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "sociol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Discuss nationalism through one freedom-movement symbol."
+    },
+    {
+     "n": 18,
+     "title": "Secularism",
+     "links": [
+      {
+       "c": "lawyer",
+       "t": "D"
+      },
+      {
+       "c": "judge",
+       "t": "D"
+      },
+      {
+       "c": "pol-analyst",
+       "t": "D"
+      },
+      {
+       "c": "sociol",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "socialwork",
+       "t": "F"
+      }
+     ],
+     "activity": "Compare how two countries treat religion in public life."
+    }
+   ]
   }
  ],
  "pending": [
   {
-   "cls": 6,
-   "subject": "Mathematics (Ganita Prakash)",
-   "status": "Pending",
-   "note": "10 chapters reported by two secondary sources; only titles 1-6 seen so far."
-  },
-  {
-   "cls": 7,
-   "subject": "Mathematics (Ganita Prakash Part 1 & 2)",
-   "status": "Pending",
-   "note": "Chapter list not yet captured."
-  },
-  {
-   "cls": 8,
-   "subject": "Mathematics (Ganita Prakash Part 1 & 2)",
-   "status": "Pending",
-   "note": "Chapter list not yet captured."
+   "cls": "6-10",
+   "subject": "Science, Maths, Social Science",
+   "status": "Done",
+   "note": "Chapter lists captured; see Browse."
   },
   {
    "cls": 9,
-   "subject": "Mathematics (Ganita Manjari Part 1)",
+   "subject": "Mathematics Part II and Social Science Part II",
    "status": "Pending",
-   "note": "Only Part 1 reported published; Part 2 and Social Science Part 2 pending as of the sources found."
-  },
-  {
-   "cls": 10,
-   "subject": "Mathematics",
-   "status": "Pending",
-   "note": "Existing book; chapter list not yet captured."
-  },
-  {
-   "cls": "6-10",
-   "subject": "Social Science",
-   "status": "Pending",
-   "note": "New books phased; not yet captured."
+   "note": "Reported as not yet published/seen in sources."
   },
   {
    "cls": 11,
-   "subject": "Physics, Chemistry, Biology, Maths",
+   "subject": "Accountancy, History, Geography, Psychology, Sociology",
    "status": "Pending",
-   "note": "Current books (19 chapters in Biology per aglasem); new books expected 2027-28."
+   "note": "Per-chapter titles could not be retrieved in this session."
   },
   {
    "cls": 11,
-   "subject": "Commerce (Accountancy, Business Studies, Economics)",
-   "status": "Pending",
-   "note": "Current books; not yet captured."
-  },
-  {
-   "cls": 11,
-   "subject": "Humanities (History, Political Science, Geography, Sociology, Psychology)",
-   "status": "Pending",
-   "note": "Current books; Political Science revision in progress."
+   "subject": "Business Studies",
+   "status": "Partial",
+   "note": "One chapter appears missing from the list found."
   },
   {
    "cls": "6-11",
-   "subject": "English, Hindi, Arts, Vocational, Computer subjects",
+   "subject": "English, Hindi, Computer subjects, Arts, Physical Education, Vocational",
    "status": "Pending",
    "note": "Not yet captured."
+  },
+  {
+   "cls": "All",
+   "subject": "Simple Hindi explanations of hard terms",
+   "status": "Pending",
+   "note": "Planned."
+  },
+  {
+   "cls": "All",
+   "subject": "Check every title against ncert.nic.in",
+   "status": "Pending",
+   "note": "The site was not reachable from this workspace."
   }
  ],
  "crafts": [
