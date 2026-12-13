@@ -4,1229 +4,2199 @@
    "id": "res-sci",
    "name": "Research Scientist",
    "cat": "Research & Basic Sciences",
-   "desc": "Designs experiments and studies how nature works."
+   "desc": "Designs experiments and studies how nature works.",
+   "i18n": {
+    "hi": "शोध वैज्ञानिक",
+    "ur": "تحقیقی سائنسدان",
+    "gu": "સંશોધન વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "sci-teacher",
    "name": "Science Teacher / Professor",
    "cat": "Teaching & Education",
-   "desc": "Explains science and guides students in classrooms and labs."
+   "desc": "Explains science and guides students in classrooms and labs.",
+   "i18n": {
+    "hi": "विज्ञान शिक्षक / Professor",
+    "ur": "سائنس ٹیچر / Professor",
+    "gu": "વિજ્ઞાન શિક્ષક / Professor"
+   }
   },
   {
    "id": "sci-comm",
    "name": "Science Communicator / Journalist",
    "cat": "Media & Communication",
-   "desc": "Explains science to the public through writing, video and museums."
+   "desc": "Explains science to the public through writing, video and museums.",
+   "i18n": {
+    "hi": "विज्ञान संचारक / पत्रकार",
+    "ur": "سائنس کمیونیکیٹر / صحافی",
+    "gu": "વિજ્ઞાન સંચારક / પત્રકાર"
+   }
   },
   {
    "id": "lab-tech",
    "name": "Laboratory Technician",
    "cat": "Health & Allied",
-   "desc": "Runs tests and maintains equipment in labs and hospitals."
+   "desc": "Runs tests and maintains equipment in labs and hospitals.",
+   "i18n": {
+    "hi": "प्रयोगशाला तकनीशियन",
+    "ur": "لیبارٹری ٹیکنیشن",
+    "gu": "લેબોરેટરી ટેકનિશિયન"
+   }
   },
   {
    "id": "data-an",
    "name": "Data Analyst",
    "cat": "AI & Data",
-   "desc": "Collects and interprets data to answer questions."
+   "desc": "Collects and interprets data to answer questions.",
+   "i18n": {
+    "hi": "डेटा विश्लेषक",
+    "ur": "ڈیٹا تجزیہ کار",
+    "gu": "ડેટા વિશ્લેષક"
+   }
   },
   {
    "id": "botanist",
    "name": "Botanist / Plant Scientist",
    "cat": "Life Sciences",
-   "desc": "Studies plants, their growth and uses."
+   "desc": "Studies plants, their growth and uses.",
+   "i18n": {
+    "hi": "Botanist / वनस्पति वैज्ञानिक",
+    "ur": "Botanist / نباتاتی سائنسدان",
+    "gu": "Botanist / વનસ્પતિ વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "zoologist",
    "name": "Zoologist",
    "cat": "Life Sciences",
-   "desc": "Studies animals, their behaviour and habitats."
+   "desc": "Studies animals, their behaviour and habitats.",
+   "i18n": {
+    "hi": "Zoologist",
+    "ur": "Zoologist",
+    "gu": "Zoologist"
+   }
   },
   {
    "id": "ecologist",
    "name": "Ecologist / Environmental Scientist",
    "cat": "Environment",
-   "desc": "Studies how living things and surroundings interact."
+   "desc": "Studies how living things and surroundings interact.",
+   "i18n": {
+    "hi": "Ecologist / पर्यावरण वैज्ञानिक",
+    "ur": "Ecologist / ماحولیاتی سائنسدان",
+    "gu": "Ecologist / પર્યાવરણ વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "wildlife",
    "name": "Wildlife Biologist / Forest Officer",
    "cat": "Environment",
-   "desc": "Protects wildlife and manages forests and reserves."
+   "desc": "Protects wildlife and manages forests and reserves.",
+   "i18n": {
+    "hi": "Wildlife Biologist / वन अधिकारी",
+    "ur": "Wildlife Biologist / فاریسٹ آفیسر",
+    "gu": "Wildlife Biologist / વન અધિકારી"
+   }
   },
   {
    "id": "taxon",
    "name": "Taxonomist",
    "cat": "Life Sciences",
-   "desc": "Names and classifies living things."
+   "desc": "Names and classifies living things.",
+   "i18n": {
+    "hi": "Taxonomist",
+    "ur": "Taxonomist",
+    "gu": "Taxonomist"
+   }
   },
   {
    "id": "dietitian",
    "name": "Dietitian / Nutritionist",
    "cat": "Health & Allied",
-   "desc": "Plans healthy food for people and patients."
+   "desc": "Plans healthy food for people and patients.",
+   "i18n": {
+    "hi": "Dietitian / पोषण विशेषज्ञ",
+    "ur": "Dietitian / ماہر غذائیت",
+    "gu": "Dietitian / પોષણ નિષ્ણાત"
+   }
   },
   {
    "id": "food-tech",
    "name": "Food Technologist",
    "cat": "Engineering & Technology",
-   "desc": "Makes food safe, tasty and long-lasting at scale."
+   "desc": "Makes food safe, tasty and long-lasting at scale.",
+   "i18n": {
+    "hi": "खाद्य प्रौद्योगिकीविद्",
+    "ur": "فوڈ ٹیکنالوجسٹ",
+    "gu": "ફૂડ ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "pub-health",
    "name": "Public Health Professional",
    "cat": "Health & Allied",
-   "desc": "Works on disease prevention and community health."
+   "desc": "Works on disease prevention and community health.",
+   "i18n": {
+    "hi": "लोक स्वास्थ्य विशेषज्ञ",
+    "ur": "پبلک ہیلتھ پروفیشنل",
+    "gu": "જાહેર આરોગ્ય નિષ્ણાત"
+   }
   },
   {
    "id": "doctor",
    "name": "Doctor (MBBS and specialities)",
    "cat": "Medicine",
-   "desc": "Diagnoses and treats illness."
+   "desc": "Diagnoses and treats illness.",
+   "i18n": {
+    "hi": "डॉक्टर(MBBS and specialities)",
+    "ur": "ڈاکٹر(MBBS and specialities)",
+    "gu": "ડૉક્ટર(MBBS and specialities)"
+   }
   },
   {
    "id": "nurse",
    "name": "Nurse",
    "cat": "Health & Allied",
-   "desc": "Provides patient care in hospitals and communities."
+   "desc": "Provides patient care in hospitals and communities.",
+   "i18n": {
+    "hi": "नर्स",
+    "ur": "نرس",
+    "gu": "નર્સ"
+   }
   },
   {
    "id": "pharmacist",
    "name": "Pharmacist",
    "cat": "Health & Allied",
-   "desc": "Dispenses medicines and advises on safe use."
+   "desc": "Dispenses medicines and advises on safe use.",
+   "i18n": {
+    "hi": "फार्मासिस्ट",
+    "ur": "فارماسسٹ",
+    "gu": "ફાર્માસિસ્ટ"
+   }
   },
   {
    "id": "physio",
    "name": "Physiotherapist",
    "cat": "Health & Allied",
-   "desc": "Helps people recover movement and strength."
+   "desc": "Helps people recover movement and strength.",
+   "i18n": {
+    "hi": "फिजियोथेरेपिस्ट",
+    "ur": "فزیوتھراپسٹ",
+    "gu": "ફિઝિયોથેરાપિસ્ટ"
+   }
   },
   {
    "id": "geologist",
    "name": "Geologist",
    "cat": "Earth Sciences",
-   "desc": "Studies rocks, minerals and the Earth's structure."
+   "desc": "Studies rocks, minerals and the Earth's structure.",
+   "i18n": {
+    "hi": "भूविज्ञानी",
+    "ur": "ماہرِ ارضیات",
+    "gu": "ભૂસ્તરશાસ્ત્રી"
+   }
   },
   {
    "id": "meteo",
    "name": "Meteorologist",
    "cat": "Earth Sciences",
-   "desc": "Forecasts weather and studies climate."
+   "desc": "Forecasts weather and studies climate.",
+   "i18n": {
+    "hi": "मौसम वैज्ञानिक",
+    "ur": "موسمیات دان",
+    "gu": "હવામાનશાસ્ત્રી"
+   }
   },
   {
    "id": "astro",
    "name": "Astronomer / Astrophysicist",
    "cat": "Research & Basic Sciences",
-   "desc": "Studies stars, planets and the universe."
+   "desc": "Studies stars, planets and the universe.",
+   "i18n": {
+    "hi": "खगोलविद् / खगोल भौतिक विज्ञानी",
+    "ur": "ماہرِ فلکیات / ایسٹرو فزسسٹ",
+    "gu": "ખગોળશાસ્ત્રી / ખગોળ ભૌતિકશાસ્ત્રી"
+   }
   },
   {
    "id": "space-eng",
    "name": "Aerospace / Space Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs rockets, satellites and aircraft."
+   "desc": "Designs rockets, satellites and aircraft.",
+   "i18n": {
+    "hi": "Aerospace / स्पेस इंजीनियर",
+    "ur": "Aerospace / اسپیس انجینئر",
+    "gu": "Aerospace / સ્પેસ એન્જિનિયર"
+   }
   },
   {
    "id": "elec-eng",
    "name": "Electrical Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs power systems and electrical machines."
+   "desc": "Designs power systems and electrical machines.",
+   "i18n": {
+    "hi": "इलेक्ट्रिकल इंजीनियर",
+    "ur": "الیکٹریکل انجینئر",
+    "gu": "ઇલેક્ટ્રિકલ એન્જિનિયર"
+   }
   },
   {
    "id": "ece-eng",
    "name": "Electronics Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs circuits, sensors and communication devices."
+   "desc": "Designs circuits, sensors and communication devices.",
+   "i18n": {
+    "hi": "इलेक्ट्रॉनिक्स इंजीनियर",
+    "ur": "الیکٹرانکس انجینئر",
+    "gu": "ઇલેક્ટ્રોનિક્સ એન્જિનિયર"
+   }
   },
   {
    "id": "electrician",
    "name": "Electrician",
    "cat": "Skilled Trades & Vocational",
-   "desc": "Installs and repairs electrical wiring and equipment."
+   "desc": "Installs and repairs electrical wiring and equipment.",
+   "i18n": {
+    "hi": "इलेक्ट्रीशियन",
+    "ur": "الیکٹریشن",
+    "gu": "ઇલેક્ટ્રિશિયન"
+   }
   },
   {
    "id": "mech-eng",
    "name": "Mechanical Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs machines, engines and tools."
+   "desc": "Designs machines, engines and tools.",
+   "i18n": {
+    "hi": "मैकेनिकल इंजीनियर",
+    "ur": "میکینیکل انجینئر",
+    "gu": "મિકેનિકલ એન્જિનિયર"
+   }
   },
   {
    "id": "civil-eng",
    "name": "Civil Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Plans and builds roads, bridges and buildings."
+   "desc": "Plans and builds roads, bridges and buildings.",
+   "i18n": {
+    "hi": "सिविल इंजीनियर",
+    "ur": "سول انجینئر",
+    "gu": "સિવિલ એન્જિનિયર"
+   }
   },
   {
    "id": "chem-eng",
    "name": "Chemical Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Scales up chemical processes for industry."
+   "desc": "Scales up chemical processes for industry.",
+   "i18n": {
+    "hi": "केमिकल इंजीनियर",
+    "ur": "کیمیکل انجینئر",
+    "gu": "કેમિકલ એન્જિનિયર"
+   }
   },
   {
    "id": "mat-sci",
    "name": "Materials Scientist / Metallurgist",
    "cat": "Research & Basic Sciences",
-   "desc": "Develops metals, plastics and new materials."
+   "desc": "Develops metals, plastics and new materials.",
+   "i18n": {
+    "hi": "सामग्री वैज्ञानिक / धातुकर्मी",
+    "ur": "میٹریلز سائنسدان / میٹالرجسٹ",
+    "gu": "મટિરિયલ્સ વૈજ્ઞાનિક / ધાતુશાસ્ત્રી"
+   }
   },
   {
    "id": "chemist",
    "name": "Chemist",
    "cat": "Research & Basic Sciences",
-   "desc": "Studies substances and their reactions."
+   "desc": "Studies substances and their reactions.",
+   "i18n": {
+    "hi": "रसायनज्ञ",
+    "ur": "کیمسٹ",
+    "gu": "રસાયણશાસ્ત્રી"
+   }
   },
   {
    "id": "forensic",
    "name": "Forensic Scientist",
    "cat": "Law & Public Service",
-   "desc": "Analyses evidence for investigations."
+   "desc": "Analyses evidence for investigations.",
+   "i18n": {
+    "hi": "फोरेंसिक वैज्ञानिक",
+    "ur": "فرانزک سائنسدان",
+    "gu": "ફોરેન્સિક વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "water-eng",
    "name": "Water Treatment / Environmental Engineer",
    "cat": "Environment",
-   "desc": "Cleans water and manages waste and pollution."
+   "desc": "Cleans water and manages waste and pollution.",
+   "i18n": {
+    "hi": "जल उपचार / Environmental Engineer",
+    "ur": "واٹر ٹریٹمنٹ / Environmental Engineer",
+    "gu": "જળ શુદ્ધિકરણ / Environmental Engineer"
+   }
   },
   {
    "id": "agri-sci",
    "name": "Agricultural Scientist",
    "cat": "Agriculture",
-   "desc": "Improves crops, soil and farming methods."
+   "desc": "Improves crops, soil and farming methods.",
+   "i18n": {
+    "hi": "कृषि वैज्ञानिक",
+    "ur": "زرعی سائنسدان",
+    "gu": "કૃષિ વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "geneticist",
    "name": "Geneticist",
    "cat": "Life Sciences",
-   "desc": "Studies heredity and genes."
+   "desc": "Studies heredity and genes.",
+   "i18n": {
+    "hi": "आनुवंशिकीविद्",
+    "ur": "ماہرِ جینیات",
+    "gu": "જિનેટિસિસ્ટ"
+   }
   },
   {
    "id": "biotech",
    "name": "Biotechnologist",
    "cat": "Life Sciences",
-   "desc": "Uses living cells to make medicines, food and materials."
+   "desc": "Uses living cells to make medicines, food and materials.",
+   "i18n": {
+    "hi": "जैव प्रौद्योगिकीविद्",
+    "ur": "بائیوٹیکنالوجسٹ",
+    "gu": "બાયોટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "microbio",
    "name": "Microbiologist",
    "cat": "Life Sciences",
-   "desc": "Studies bacteria, viruses and other microbes."
+   "desc": "Studies bacteria, viruses and other microbes.",
+   "i18n": {
+    "hi": "सूक्ष्मजीव विज्ञानी",
+    "ur": "ماہرِ جرثومیات",
+    "gu": "માઇક્રોબાયોલોજિસ્ટ"
+   }
   },
   {
    "id": "patho",
    "name": "Pathologist",
    "cat": "Medicine",
-   "desc": "Diagnoses disease by examining tissues and fluids."
+   "desc": "Diagnoses disease by examining tissues and fluids.",
+   "i18n": {
+    "hi": "पैथोलॉजिस्ट",
+    "ur": "پیتھالوجسٹ",
+    "gu": "પેથોલોજિસ્ટ"
+   }
   },
   {
    "id": "optom",
    "name": "Optometrist",
    "cat": "Health & Allied",
-   "desc": "Tests eyes and prescribes vision correction."
+   "desc": "Tests eyes and prescribes vision correction.",
+   "i18n": {
+    "hi": "नेत्र परीक्षक",
+    "ur": "ماہرِ چشم",
+    "gu": "ઓપ્ટોમેટ્રિસ્ટ"
+   }
   },
   {
    "id": "optic-eng",
    "name": "Optical / Photonics Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs lenses, cameras, lasers and fibre optics."
+   "desc": "Designs lenses, cameras, lasers and fibre optics.",
+   "i18n": {
+    "hi": "ऑप्टिकल / फोटोनिक्स इंजीनियर",
+    "ur": "آپٹیکل / فوٹونکس انجینئر",
+    "gu": "ઓપ્ટિકલ / ફોટોનિક્સ એન્જિનિયર"
+   }
   },
   {
    "id": "audio-eng",
    "name": "Sound / Acoustic Engineer",
    "cat": "Design, Media & Communication",
-   "desc": "Designs how sound is recorded, heard and controlled."
+   "desc": "Designs how sound is recorded, heard and controlled.",
+   "i18n": {
+    "hi": "Sound / ध्वनि इंजीनियर",
+    "ur": "Sound / صوتی انجینئر",
+    "gu": "Sound / ધ્વનિ એન્જિનિયર"
+   }
   },
   {
    "id": "physicist",
    "name": "Physicist",
    "cat": "Research & Basic Sciences",
-   "desc": "Studies matter, energy, forces and motion."
+   "desc": "Studies matter, energy, forces and motion.",
+   "i18n": {
+    "hi": "भौतिक विज्ञानी",
+    "ur": "ماہرِ طبیعیات",
+    "gu": "ભૌતિકશાસ્ત્રી"
+   }
   },
   {
    "id": "nuclear",
    "name": "Nuclear / Energy Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Works on power generation and radiation safety."
+   "desc": "Works on power generation and radiation safety.",
+   "i18n": {
+    "hi": "Nuclear / ऊर्जा इंजीनियर",
+    "ur": "Nuclear / توانائی انجینئر",
+    "gu": "Nuclear / ઊર્જા એન્જિનિયર"
+   }
   },
   {
    "id": "navigator",
    "name": "Surveyor / Cartographer / GIS Analyst",
    "cat": "Earth Sciences",
-   "desc": "Measures land and makes maps."
+   "desc": "Measures land and makes maps.",
+   "i18n": {
+    "hi": "सर्वेक्षक / मानचित्रकार / जीआईएस विश्लेषक",
+    "ur": "سرویئر / نقشہ نگار / جی آئی ایس تجزیہ کار",
+    "gu": "સર્વેયર / નકશાકાર / GIS વિશ્લેષક"
+   }
   },
   {
    "id": "psychol",
    "name": "Psychologist / Counsellor",
    "cat": "Psychology & Social Work",
-   "desc": "Supports mental wellbeing and development."
+   "desc": "Supports mental wellbeing and development.",
+   "i18n": {
+    "hi": "मनोवैज्ञानिक / परामर्शदाता",
+    "ur": "ماہرِ نفسیات / مشیر",
+    "gu": "મનોવૈજ્ઞાનિક / કાઉન્સેલર"
+   }
   },
   {
    "id": "paed",
    "name": "Paediatrician",
    "cat": "Medicine",
-   "desc": "Cares for the health of children and teenagers."
+   "desc": "Cares for the health of children and teenagers.",
+   "i18n": {
+    "hi": "बाल रोग विशेषज्ञ",
+    "ur": "ماہرِ اطفال",
+    "gu": "બાળરોગ નિષ્ણાત"
+   }
   },
   {
    "id": "marine",
    "name": "Marine Biologist / Oceanographer",
    "cat": "Life Sciences",
-   "desc": "Studies oceans and sea life."
+   "desc": "Studies oceans and sea life.",
+   "i18n": {
+    "hi": "समुद्री जीव विज्ञानी / समुद्र विज्ञानी",
+    "ur": "ماہرِ بحری حیات / ماہرِ بحریات",
+    "gu": "દરિયાઈ જીવવિજ્ઞાની / સમુદ્રશાસ્ત્રી"
+   }
   },
   {
    "id": "sports-sci",
    "name": "Sports Scientist / Coach",
    "cat": "Sports",
-   "desc": "Improves training, fitness and performance."
+   "desc": "Improves training, fitness and performance.",
+   "i18n": {
+    "hi": "खेल वैज्ञानिक / Coach",
+    "ur": "کھیلوں کا سائنسدان / Coach",
+    "gu": "સ્પોર્ટ્સ વૈજ્ઞાનિક / Coach"
+   }
   },
   {
    "id": "climate",
    "name": "Climate Scientist",
    "cat": "Environment",
-   "desc": "Studies climate change and its impact."
+   "desc": "Studies climate change and its impact.",
+   "i18n": {
+    "hi": "जलवायु वैज्ञानिक",
+    "ur": "موسمیاتی سائنسدان",
+    "gu": "આબોહવા વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "renew",
    "name": "Renewable Energy Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs solar, wind and clean-energy systems."
+   "desc": "Designs solar, wind and clean-energy systems.",
+   "i18n": {
+    "hi": "नवीकरणीय ऊर्जा इंजीनियर",
+    "ur": "قابل تجدید توانائی انجینئر",
+    "gu": "રિન્યુએબલ ઊર્જા એન્જિનિયર"
+   }
   },
   {
    "id": "hvac",
    "name": "Refrigeration & HVAC Technician",
    "cat": "Skilled Trades & Vocational",
-   "desc": "Installs and services cooling and heating systems."
+   "desc": "Installs and services cooling and heating systems.",
+   "i18n": {
+    "hi": "प्रशीतन & एचवीएसी तकनीशियन",
+    "ur": "تبرید & ایچ وی اے سی ٹیکنیشن",
+    "gu": "રેફ્રિજરેશન & HVAC ટેકનિશિયન"
+   }
   },
   {
    "id": "mining",
    "name": "Mining Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Plans safe extraction of minerals."
+   "desc": "Plans safe extraction of minerals.",
+   "i18n": {
+    "hi": "खनन इंजीनियर",
+    "ur": "کان کنی انجینئر",
+    "gu": "ખનન એન્જિનિયર"
+   }
   },
   {
    "id": "pharma-chem",
    "name": "Pharmaceutical Scientist",
    "cat": "Medicine",
-   "desc": "Develops and tests medicines."
+   "desc": "Develops and tests medicines.",
+   "i18n": {
+    "hi": "औषध वैज्ञानिक",
+    "ur": "دوا ساز سائنسدان",
+    "gu": "ફાર્માસ્યુટિકલ વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "vet",
    "name": "Veterinarian",
    "cat": "Medicine",
-   "desc": "Treats animals and protects animal health."
+   "desc": "Treats animals and protects animal health.",
+   "i18n": {
+    "hi": "पशु चिकित्सक",
+    "ur": "ویٹرنری ڈاکٹر",
+    "gu": "પશુ ચિકિત્સક"
+   }
   },
   {
    "id": "hort",
    "name": "Horticulturist / Farm Manager",
    "cat": "Agriculture",
-   "desc": "Grows and manages gardens, orchards and farms."
+   "desc": "Grows and manages gardens, orchards and farms.",
+   "i18n": {
+    "hi": "बागवानी विशेषज्ञ / फार्म प्रबंधक",
+    "ur": "ماہرِ باغبانی / فارم منیجر",
+    "gu": "બાગાયત નિષ્ણાત / ફાર્મ મેનેજર"
+   }
   },
   {
    "id": "soil",
    "name": "Soil Scientist",
    "cat": "Agriculture",
-   "desc": "Studies soil health and fertility."
+   "desc": "Studies soil health and fertility.",
+   "i18n": {
+    "hi": "मृदा वैज्ञानिक",
+    "ur": "ماہرِ مٹی",
+    "gu": "માટી વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "metrol",
    "name": "Metrologist / Quality Inspector",
    "cat": "Skilled Trades & Vocational",
-   "desc": "Ensures measurements and products meet standards."
+   "desc": "Ensures measurements and products meet standards.",
+   "i18n": {
+    "hi": "Metrologist / गुणवत्ता निरीक्षक",
+    "ur": "Metrologist / کوالٹی انسپکٹر",
+    "gu": "Metrologist / ગુણવત્તા નિરીક્ષક"
+   }
   },
   {
    "id": "cell-bio",
    "name": "Cell Biologist / Histologist",
    "cat": "Life Sciences",
-   "desc": "Studies cells and tissues under the microscope."
+   "desc": "Studies cells and tissues under the microscope.",
+   "i18n": {
+    "hi": "कोशिका जीव विज्ञानी / ऊतक विज्ञानी",
+    "ur": "خلوی حیاتیات دان / ماہرِ نسیجیات",
+    "gu": "કોષ જીવવિજ્ઞાની / હિસ્ટોલોજિસ્ટ"
+   }
   },
   {
    "id": "embryo",
    "name": "Embryologist / Reproductive Scientist",
    "cat": "Medicine",
-   "desc": "Works in fertility science and reproductive biology."
+   "desc": "Works in fertility science and reproductive biology.",
+   "i18n": {
+    "hi": "भ्रूण विज्ञानी / प्रजनन वैज्ञानिक",
+    "ur": "ماہرِ جنینیات / تولیدی سائنسدان",
+    "gu": "ભ્રૂણવિજ્ઞાની / પ્રજનન વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "pilot",
    "name": "Pilot / Air Traffic Controller",
    "cat": "Transport & Aviation",
-   "desc": "Flies aircraft or guides air traffic."
+   "desc": "Flies aircraft or guides air traffic.",
+   "i18n": {
+    "hi": "पायलट / एयर ट्रैफिक कंट्रोलर",
+    "ur": "پائلٹ / ایئر ٹریفک کنٹرولر",
+    "gu": "પાયલટ / એર ટ્રાફિક કંટ્રોલર"
+   }
   },
   {
    "id": "fisher",
    "name": "Fisheries Scientist",
    "cat": "Agriculture",
-   "desc": "Manages fish farming and aquatic resources."
+   "desc": "Manages fish farming and aquatic resources.",
+   "i18n": {
+    "hi": "मत्स्य वैज्ञानिक",
+    "ur": "ماہرِ ماہی پروری",
+    "gu": "મત્સ્ય વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "robotics",
    "name": "Robotics / Automation Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Builds machines that sense, decide and move."
+   "desc": "Builds machines that sense, decide and move.",
+   "i18n": {
+    "hi": "Robotics / ऑटोमेशन इंजीनियर",
+    "ur": "Robotics / آٹومیشن انجینئر",
+    "gu": "Robotics / ઓટોમેશન એન્જિનિયર"
+   }
   },
   {
    "id": "planner",
    "name": "Disaster Management Officer",
    "cat": "Law & Public Service",
-   "desc": "Prepares for and responds to floods, storms and quakes."
+   "desc": "Prepares for and responds to floods, storms and quakes.",
+   "i18n": {
+    "hi": "आपदा प्रबंधन Officer",
+    "ur": "آفات کا انتظام Officer",
+    "gu": "આપત્તિ વ્યવસ્થાપન Officer"
+   }
   },
   {
    "id": "clock",
    "name": "Calendar / Timekeeping Scientist",
    "cat": "Research & Basic Sciences",
-   "desc": "Keeps national time standards and navigation signals."
+   "desc": "Keeps national time standards and navigation signals.",
+   "i18n": {
+    "hi": "Calendar / Timekeeping Scientist",
+    "ur": "Calendar / Timekeeping Scientist",
+    "gu": "Calendar / Timekeeping Scientist"
+   }
   },
   {
    "id": "energy-aud",
    "name": "Energy Auditor",
    "cat": "Environment",
-   "desc": "Finds ways to save energy in buildings and factories."
+   "desc": "Finds ways to save energy in buildings and factories.",
+   "i18n": {
+    "hi": "ऊर्जा लेखा परीक्षक",
+    "ur": "انرجی آڈیٹر",
+    "gu": "ઊર્જા ઓડિટર"
+   }
   },
   {
    "id": "occ-health",
    "name": "Occupational Health & Safety Officer",
    "cat": "Law & Public Service",
-   "desc": "Keeps workplaces safe."
+   "desc": "Keeps workplaces safe.",
+   "i18n": {
+    "hi": "व्यावसायिक स्वास्थ्य & सुरक्षा अधिकारी",
+    "ur": "پیشہ ورانہ صحت & سیفٹی آفیسر",
+    "gu": "વ્યવસાયિક આરોગ્ય & સલામતી અધિકારી"
+   }
   },
   {
    "id": "bio-chem",
    "name": "Biochemist",
    "cat": "Life Sciences",
-   "desc": "Studies chemical processes inside living things."
+   "desc": "Studies chemical processes inside living things.",
+   "i18n": {
+    "hi": "जैव रसायनज्ञ",
+    "ur": "بایو کیمسٹ",
+    "gu": "બાયોકેમિસ્ટ"
+   }
   },
   {
    "id": "astro-nav",
    "name": "Satellite & Navigation Specialist",
    "cat": "Engineering & Technology",
-   "desc": "Works on GPS, remote sensing and satellite data."
+   "desc": "Works on GPS, remote sensing and satellite data.",
+   "i18n": {
+    "hi": "उपग्रह & नेविगेशन विशेषज्ञ",
+    "ur": "سیٹلائٹ & نیویگیشن اسپیشلسٹ",
+    "gu": "ઉપગ્રહ & નેવિગેશન નિષ્ણાત"
+   }
   },
   {
    "id": "plant-bio",
    "name": "Plant Breeder",
    "cat": "Agriculture",
-   "desc": "Develops improved crop varieties."
+   "desc": "Develops improved crop varieties.",
+   "i18n": {
+    "hi": "पादप प्रजनक",
+    "ur": "پودوں کی افزائش کار",
+    "gu": "વનસ્પતિ સંવર્ધક"
+   }
   },
   {
    "id": "dermato",
    "name": "Dermatologist / Cosmetic Scientist",
    "cat": "Medicine",
-   "desc": "Cares for skin and develops safe skincare products."
+   "desc": "Cares for skin and develops safe skincare products.",
+   "i18n": {
+    "hi": "त्वचा विशेषज्ञ / कॉस्मेटिक वैज्ञानिक",
+    "ur": "ماہرِ جلد / کاسمیٹک سائنسدان",
+    "gu": "ત્વચારોગ નિષ્ણાત / કોસ્મેટિક વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "sci-writer",
    "name": "Textbook / Science Content Creator",
    "cat": "Media & Communication",
-   "desc": "Creates learning material, games and videos."
+   "desc": "Creates learning material, games and videos.",
+   "i18n": {
+    "hi": "पाठ्यपुस्तक / Science सामग्री निर्माता",
+    "ur": "درسی کتاب / Science کنٹینٹ کری ایٹر",
+    "gu": "પાઠ્યપુસ્તક / Science કન્ટેન્ટ ક્રિએટર"
+   }
   },
   {
    "id": "surveyor",
    "name": "Land Surveyor / Geomatics Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Measures land and builds accurate maps for construction and planning."
+   "desc": "Measures land and builds accurate maps for construction and planning.",
+   "i18n": {
+    "hi": "भूमि सर्वेक्षक / जियोमैटिक्स इंजीनियर",
+    "ur": "زمین سرویئر / جیومیٹکس انجینئر",
+    "gu": "જમીન સર્વેયર / જિયોમેટિક્સ એન્જિનિયર"
+   }
   },
   {
    "id": "mathematician",
    "name": "Mathematician / Math Researcher",
    "cat": "Research & Basic Sciences",
-   "desc": "Solves abstract and applied problems using proofs and models."
+   "desc": "Solves abstract and applied problems using proofs and models.",
+   "i18n": {
+    "hi": "गणितज्ञ / गणित शोधकर्ता",
+    "ur": "ریاضی دان / ریاضی کا محقق",
+    "gu": "ગણિતશાસ્ત્રી / ગણિત સંશોધક"
+   }
   },
   {
    "id": "math-teacher",
    "name": "Mathematics Teacher / Professor",
    "cat": "Teaching & Education",
-   "desc": "Teaches maths and builds problem-solving skills."
+   "desc": "Teaches maths and builds problem-solving skills.",
+   "i18n": {
+    "hi": "गणित शिक्षक / Professor",
+    "ur": "ریاضی کا استاد / Professor",
+    "gu": "ગણિત શિક્ષક / Professor"
+   }
   },
   {
    "id": "statistician",
    "name": "Statistician",
    "cat": "AI & Data",
-   "desc": "Designs surveys and draws conclusions from data."
+   "desc": "Designs surveys and draws conclusions from data.",
+   "i18n": {
+    "hi": "सांख्यिकीविद्",
+    "ur": "ماہرِ شماریات",
+    "gu": "આંકડાશાસ્ત્રી"
+   }
   },
   {
    "id": "actuary",
    "name": "Actuary",
    "cat": "Commerce & Finance",
-   "desc": "Uses probability to price insurance and pensions."
+   "desc": "Uses probability to price insurance and pensions.",
+   "i18n": {
+    "hi": "बीमांकिक",
+    "ur": "ایکچوئری",
+    "gu": "એક્ચ્યુઅરી"
+   }
   },
   {
    "id": "software",
    "name": "Software Engineer",
    "cat": "AI & Data",
-   "desc": "Builds apps, websites and systems."
+   "desc": "Builds apps, websites and systems.",
+   "i18n": {
+    "hi": "सॉफ्टवेयर इंजीनियर",
+    "ur": "سافٹ ویئر انجینئر",
+    "gu": "સોફ્ટવેર એન્જિનિયર"
+   }
   },
   {
    "id": "ai-eng",
    "name": "AI / Machine Learning Engineer",
    "cat": "AI & Data",
-   "desc": "Builds systems that learn from data."
+   "desc": "Builds systems that learn from data.",
+   "i18n": {
+    "hi": "एआई / मशीन लर्निंग इंजीनियर",
+    "ur": "اے آئی / مشین لرننگ انجینئر",
+    "gu": "AI / મશીન લર્નિંગ એન્જિનિયર"
+   }
   },
   {
    "id": "crypto",
    "name": "Cryptographer / Cybersecurity Analyst",
    "cat": "AI & Data",
-   "desc": "Protects data and communications with codes and secure systems."
+   "desc": "Protects data and communications with codes and secure systems.",
+   "i18n": {
+    "hi": "क्रिप्टोग्राफर / साइबर सुरक्षा विश्लेषक",
+    "ur": "خفیہ نگار / سائبر سیکیورٹی تجزیہ کار",
+    "gu": "ક્રિપ્ટોગ્રાફર / સાયબર સિક્યુરિટી વિશ્લેષક"
+   }
   },
   {
    "id": "architect",
    "name": "Architect",
    "cat": "Design & Architecture",
-   "desc": "Designs buildings and spaces."
+   "desc": "Designs buildings and spaces.",
+   "i18n": {
+    "hi": "वास्तुकार",
+    "ur": "معمار",
+    "gu": "સ્થપતિ"
+   }
   },
   {
    "id": "game-dev",
    "name": "Game / Graphics Developer",
    "cat": "AI & Data",
-   "desc": "Builds games and visual effects using geometry and code."
+   "desc": "Builds games and visual effects using geometry and code.",
+   "i18n": {
+    "hi": "Game / ग्राफिक्स डेवलपर",
+    "ur": "Game / گرافکس ڈیولپر",
+    "gu": "Game / ગ્રાફિક્સ ડેવલપર"
+   }
   },
   {
    "id": "quant",
    "name": "Quantitative Analyst",
    "cat": "Commerce & Finance",
-   "desc": "Builds mathematical models for finance and risk."
+   "desc": "Builds mathematical models for finance and risk.",
+   "i18n": {
+    "hi": "क्वांटिटेटिव विश्लेषक",
+    "ur": "مقداری تجزیہ کار",
+    "gu": "ક્વૉન્ટિટેટિવ વિશ્લેષક"
+   }
   },
   {
    "id": "accountant",
    "name": "Accountant / Chartered Accountant",
    "cat": "Commerce & Finance",
-   "desc": "Keeps financial records, audits and files taxes."
+   "desc": "Keeps financial records, audits and files taxes.",
+   "i18n": {
+    "hi": "अकाउंटेंट / चार्टर्ड अकाउंटेंट",
+    "ur": "اکاؤنٹنٹ / چارٹرڈ اکاؤنٹنٹ",
+    "gu": "એકાઉન્ટન્ટ / ચાર્ટર્ડ એકાઉન્ટન્ટ"
+   }
   },
   {
    "id": "fin-analyst",
    "name": "Financial Analyst",
    "cat": "Commerce & Finance",
-   "desc": "Studies companies and markets to guide money decisions."
+   "desc": "Studies companies and markets to guide money decisions.",
+   "i18n": {
+    "hi": "वित्तीय विश्लेषक",
+    "ur": "مالیاتی تجزیہ کار",
+    "gu": "નાણાકીય વિશ્લેષક"
+   }
   },
   {
    "id": "economist",
    "name": "Economist",
    "cat": "Commerce & Finance",
-   "desc": "Studies how people, firms and governments use resources."
+   "desc": "Studies how people, firms and governments use resources.",
+   "i18n": {
+    "hi": "अर्थशास्त्री",
+    "ur": "ماہرِ معاشیات",
+    "gu": "અર્થશાસ્ત્રી"
+   }
   },
   {
    "id": "banker",
    "name": "Banker / Credit Officer",
    "cat": "Commerce & Finance",
-   "desc": "Works in banks on savings, loans and payments."
+   "desc": "Works in banks on savings, loans and payments.",
+   "i18n": {
+    "hi": "बैंकर / ऋण अधिकारी",
+    "ur": "بینکر / کریڈٹ آفیسر",
+    "gu": "બેંકર / ક્રેડિટ અધિકારી"
+   }
   },
   {
    "id": "supply",
    "name": "Supply Chain / Logistics Manager",
    "cat": "Commerce & Finance",
-   "desc": "Plans movement of goods from makers to buyers."
+   "desc": "Plans movement of goods from makers to buyers.",
+   "i18n": {
+    "hi": "आपूर्ति श्रृंखला / रसद प्रबंधक",
+    "ur": "سپلائی چین / لاجسٹکس منیجر",
+    "gu": "સપ્લાય ચેઇન / લોજિસ્ટિક્સ મેનેજર"
+   }
   },
   {
    "id": "entrepreneur",
    "name": "Entrepreneur / Business Owner",
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
-   "desc": "Starts and runs a business."
+   "desc": "Starts and runs a business.",
+   "i18n": {
+    "hi": "उद्यमी / व्यवसाय स्वामी",
+    "ur": "کاروباری شخص / کاروبار کا مالک",
+    "gu": "ઉદ્યોગસાહસિક / વ્યવસાય માલિક"
+   }
   },
   {
    "id": "marketing",
    "name": "Marketing & Brand Manager",
    "cat": "Commerce & Finance",
-   "desc": "Understands customers and promotes products."
+   "desc": "Understands customers and promotes products.",
+   "i18n": {
+    "hi": "Marketing & ब्रांड प्रबंधक",
+    "ur": "Marketing & برانڈ منیجر",
+    "gu": "Marketing & બ્રાન્ડ મેનેજર"
+   }
   },
   {
    "id": "hr",
    "name": "Human Resources Manager",
    "cat": "Commerce & Finance",
-   "desc": "Hires, trains and supports people at work."
+   "desc": "Hires, trains and supports people at work.",
+   "i18n": {
+    "hi": "मानव संसाधन प्रबंधक",
+    "ur": "ہیومن ریسورس منیجر",
+    "gu": "માનવ સંસાધન મેનેજર"
+   }
   },
   {
    "id": "co-sec",
    "name": "Company Secretary",
    "cat": "Commerce & Finance",
-   "desc": "Handles company law compliance and governance."
+   "desc": "Handles company law compliance and governance.",
+   "i18n": {
+    "hi": "कंपनी सचिव",
+    "ur": "کمپنی سیکریٹری",
+    "gu": "કંપની સેક્રેટરી"
+   }
   },
   {
    "id": "insurance",
    "name": "Insurance Professional",
    "cat": "Commerce & Finance",
-   "desc": "Assesses risk and helps people protect their finances."
+   "desc": "Assesses risk and helps people protect their finances.",
+   "i18n": {
+    "hi": "बीमा पेशेवर",
+    "ur": "انشورنس پروفیشنل",
+    "gu": "વીમા વ્યાવસાયિક"
+   }
   },
   {
    "id": "historian",
    "name": "Historian",
    "cat": "Humanities & Social Sciences",
-   "desc": "Studies the past from records, objects and sources."
+   "desc": "Studies the past from records, objects and sources.",
+   "i18n": {
+    "hi": "इतिहासकार",
+    "ur": "مؤرخ",
+    "gu": "ઇતિહાસકાર"
+   }
   },
   {
    "id": "archaeo",
    "name": "Archaeologist",
    "cat": "Humanities & Social Sciences",
-   "desc": "Digs and studies remains of past societies."
+   "desc": "Digs and studies remains of past societies.",
+   "i18n": {
+    "hi": "पुरातत्वविद्",
+    "ur": "ماہرِ آثارِ قدیمہ",
+    "gu": "પુરાતત્વવિદ્"
+   }
   },
   {
    "id": "curator",
    "name": "Museum Curator / Heritage Manager",
    "cat": "Humanities & Social Sciences",
-   "desc": "Preserves and explains cultural collections and sites."
+   "desc": "Preserves and explains cultural collections and sites.",
+   "i18n": {
+    "hi": "संग्रहालय क्यूरेटर / विरासत प्रबंधक",
+    "ur": "میوزیم کیوریٹر / ورثہ منیجر",
+    "gu": "મ્યુઝિયમ ક્યુરેટર / વારસો મેનેજર"
+   }
   },
   {
    "id": "journalist",
    "name": "Journalist",
    "cat": "Media & Communication",
-   "desc": "Researches and reports news and stories."
+   "desc": "Researches and reports news and stories.",
+   "i18n": {
+    "hi": "पत्रकार",
+    "ur": "صحافی",
+    "gu": "પત્રકાર"
+   }
   },
   {
    "id": "lawyer",
    "name": "Lawyer / Advocate",
    "cat": "Law & Public Service",
-   "desc": "Advises and represents people in legal matters."
+   "desc": "Advises and represents people in legal matters.",
+   "i18n": {
+    "hi": "वकील / अधिवक्ता",
+    "ur": "وکیل / ایڈووکیٹ",
+    "gu": "વકીલ / એડવોકેટ"
+   }
   },
   {
    "id": "judge",
    "name": "Judge / Judicial Officer",
    "cat": "Law & Public Service",
-   "desc": "Hears cases and delivers judgments."
+   "desc": "Hears cases and delivers judgments.",
+   "i18n": {
+    "hi": "न्यायाधीश / न्यायिक अधिकारी",
+    "ur": "جج / عدالتی افسر",
+    "gu": "ન્યાયાધીશ / ન્યાયિક અધિકારી"
+   }
   },
   {
    "id": "civil-serv",
    "name": "Civil Servant (IAS / state services)",
    "cat": "Law & Public Service",
-   "desc": "Implements government policy and administers districts and departments."
+   "desc": "Implements government policy and administers districts and departments.",
+   "i18n": {
+    "hi": "सिविल सेवक(IAS / state services)",
+    "ur": "سول سرونٹ(IAS / state services)",
+    "gu": "સિવિલ સર્વન્ટ(IAS / state services)"
+   }
   },
   {
    "id": "diplomat",
    "name": "Diplomat",
    "cat": "Law & Public Service",
-   "desc": "Represents the country and works with other nations."
+   "desc": "Represents the country and works with other nations.",
+   "i18n": {
+    "hi": "राजनयिक",
+    "ur": "سفارت کار",
+    "gu": "રાજદ્વારી"
+   }
   },
   {
    "id": "pol-analyst",
    "name": "Political Analyst / Policy Researcher",
    "cat": "Law & Public Service",
-   "desc": "Studies governments, elections and public policy."
+   "desc": "Studies governments, elections and public policy.",
+   "i18n": {
+    "hi": "राजनीतिक विश्लेषक / नीति शोधकर्ता",
+    "ur": "سیاسی تجزیہ کار / پالیسی ریسرچر",
+    "gu": "રાજકીય વિશ્લેષક / નીતિ સંશોધક"
+   }
   },
   {
    "id": "election",
    "name": "Election / Public Administration Officer",
    "cat": "Law & Public Service",
-   "desc": "Helps run elections and local government."
+   "desc": "Helps run elections and local government.",
+   "i18n": {
+    "hi": "Election / लोक प्रशासन अधिकारी",
+    "ur": "Election / پبلک ایڈمنسٹریشن آفیسر",
+    "gu": "Election / જાહેર વહીવટ અધિકારી"
+   }
   },
   {
    "id": "urban",
    "name": "Urban & Regional Planner",
    "cat": "Design & Architecture",
-   "desc": "Plans cities, transport and land use."
+   "desc": "Plans cities, transport and land use.",
+   "i18n": {
+    "hi": "शहरी & क्षेत्रीय योजनाकार",
+    "ur": "شہری & علاقائی منصوبہ ساز",
+    "gu": "શહેરી & પ્રાદેશિક આયોજક"
+   }
   },
   {
    "id": "demog",
    "name": "Demographer / Population Researcher",
    "cat": "Humanities & Social Sciences",
-   "desc": "Studies population, migration and social trends."
+   "desc": "Studies population, migration and social trends.",
+   "i18n": {
+    "hi": "जनसांख्यिकीविद् / जनसंख्या शोधकर्ता",
+    "ur": "ماہرِ آبادیات / آبادی کا محقق",
+    "gu": "વસ્તી વિજ્ઞાની / વસ્તી સંશોધક"
+   }
   },
   {
    "id": "socialwork",
    "name": "Social Worker / NGO Manager",
    "cat": "Psychology & Social Work",
-   "desc": "Supports communities and runs welfare programmes."
+   "desc": "Supports communities and runs welfare programmes.",
+   "i18n": {
+    "hi": "समाज सेवक / एनजीओ प्रबंधक",
+    "ur": "سماجی کارکن / این جی او منیجر",
+    "gu": "સામાજિક કાર્યકર / NGO મેનેજર"
+   }
   },
   {
    "id": "sociol",
    "name": "Sociologist / Anthropologist",
    "cat": "Humanities & Social Sciences",
-   "desc": "Studies societies, cultures and groups."
+   "desc": "Studies societies, cultures and groups.",
+   "i18n": {
+    "hi": "समाजशास्त्री / मानवविज्ञानी",
+    "ur": "ماہرِ عمرانیات / ماہرِ بشریات",
+    "gu": "સમાજશાસ્ત્રી / માનવવિજ્ઞાની"
+   }
   },
   {
    "id": "sst-teacher",
    "name": "Social Science Teacher / Professor",
    "cat": "Teaching & Education",
-   "desc": "Teaches history, geography, civics and economics."
+   "desc": "Teaches history, geography, civics and economics.",
+   "i18n": {
+    "hi": "सामाजिक विज्ञान शिक्षक / Professor",
+    "ur": "سماجی سائنس ٹیچر / Professor",
+    "gu": "સામાજિક વિજ્ઞાન શિક્ષક / Professor"
+   }
   },
   {
    "id": "tourism",
    "name": "Tourism & Heritage Guide",
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
-   "desc": "Guides visitors and promotes places and culture."
+   "desc": "Guides visitors and promotes places and culture.",
+   "i18n": {
+    "hi": "Tourism & Heritage Guide",
+    "ur": "Tourism & Heritage Guide",
+    "gu": "Tourism & Heritage Guide"
+   }
   },
   {
    "id": "consumer",
    "name": "Consumer Protection / Quality Officer",
    "cat": "Law & Public Service",
-   "desc": "Protects buyers' rights and checks standards."
+   "desc": "Protects buyers' rights and checks standards.",
+   "i18n": {
+    "hi": "उपभोक्ता संरक्षण / Quality Officer",
+    "ur": "صارفین کا تحفظ / Quality Officer",
+    "gu": "ગ્રાહક સુરક્ષા / Quality Officer"
+   }
   },
   {
    "id": "dev-econ",
    "name": "Development Economist / Rural Development Officer",
    "cat": "Commerce & Finance",
-   "desc": "Works on poverty, livelihoods and rural growth."
+   "desc": "Works on poverty, livelihoods and rural growth.",
+   "i18n": {
+    "hi": "विकास अर्थशास्त्री / ग्रामीण विकास अधिकारी",
+    "ur": "ترقیاتی ماہرِ معاشیات / دیہی ترقی افسر",
+    "gu": "વિકાસ અર્થશાસ્ત્રી / ગ્રામીણ વિકાસ અધિકારી"
+   }
   },
   {
    "id": "translator",
    "name": "Linguist / Translator",
    "cat": "Media & Communication",
-   "desc": "Works across languages and records them."
+   "desc": "Works across languages and records them.",
+   "i18n": {
+    "hi": "भाषाविद् / अनुवादक",
+    "ur": "ماہرِ لسانیات / مترجم",
+    "gu": "ભાષાશાસ્ત્રી / અનુવાદક"
+   }
   },
   {
    "id": "graphic",
    "name": "Graphic / Data-visualisation Designer",
    "cat": "Design & Architecture",
-   "desc": "Turns information into clear visuals."
+   "desc": "Turns information into clear visuals.",
+   "i18n": {
+    "hi": "Graphic / Data-visualisation Designer",
+    "ur": "Graphic / Data-visualisation Designer",
+    "gu": "Graphic / Data-visualisation Designer"
+   }
   },
   {
    "id": "hr-law",
    "name": "Labour / Employment Law Specialist",
    "cat": "Law & Public Service",
-   "desc": "Works on workers' rights and workplace rules."
+   "desc": "Works on workers' rights and workplace rules.",
+   "i18n": {
+    "hi": "Labour / रोज़गार कानून विशेषज्ञ",
+    "ur": "Labour / روزگار قانون ماہر",
+    "gu": "Labour / રોજગાર કાયદા નિષ્ણાત"
+   }
   },
   {
    "id": "chem-teacher",
    "name": "Chemistry / Physics Teacher",
    "cat": "Teaching & Education",
-   "desc": "Teaches senior-school science."
+   "desc": "Teaches senior-school science.",
+   "i18n": {
+    "hi": "Chemistry / भौतिकी शिक्षक",
+    "ur": "Chemistry / فزکس ٹیچر",
+    "gu": "Chemistry / ભૌતિકશાસ્ત્ર શિક્ષક"
+   }
   },
   {
    "id": "env-law",
    "name": "Environmental Lawyer / Policy Officer",
    "cat": "Law & Public Service",
-   "desc": "Works on laws and policies that protect the environment."
+   "desc": "Works on laws and policies that protect the environment.",
+   "i18n": {
+    "hi": "पर्यावरण वकील / नीति अधिकारी",
+    "ur": "ماحولیاتی وکیل / پالیسی افسر",
+    "gu": "પર્યાવરણ વકીલ / નીતિ અધિકારી"
+   }
   },
   {
    "id": "biomed-eng",
    "name": "Biomedical Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs medical devices and imaging systems."
+   "desc": "Designs medical devices and imaging systems.",
+   "i18n": {
+    "hi": "बायोमेडिकल इंजीनियर",
+    "ur": "بایومیڈیکل انجینئر",
+    "gu": "બાયોમેડિકલ એન્જિનિયર"
+   }
   },
   {
    "id": "neuro",
    "name": "Neuroscientist",
    "cat": "Life Sciences",
-   "desc": "Studies the brain and nervous system."
+   "desc": "Studies the brain and nervous system.",
+   "i18n": {
+    "hi": "तंत्रिका वैज्ञानिक",
+    "ur": "نیورو سائنسدان",
+    "gu": "ન્યુરોસાયન્ટિસ્ટ"
+   }
   },
   {
    "id": "endocrin",
    "name": "Endocrinologist",
    "cat": "Medicine",
-   "desc": "Treats hormone-related conditions."
+   "desc": "Treats hormone-related conditions.",
+   "i18n": {
+    "hi": "अंतःस्रावी रोग विशेषज्ञ",
+    "ur": "ماہرِ غدود",
+    "gu": "એન્ડોક્રાઇનોલોજિસ્ટ"
+   }
   },
   {
    "id": "cardio",
    "name": "Cardiologist / Cardiac Technologist",
    "cat": "Medicine",
-   "desc": "Cares for heart and blood-vessel health."
+   "desc": "Cares for heart and blood-vessel health.",
+   "i18n": {
+    "hi": "हृदय रोग विशेषज्ञ / हृदय तकनीशियन",
+    "ur": "ماہرِ امراضِ قلب / کارڈیک ٹیکنالوجسٹ",
+    "gu": "કાર્ડિયોલોજિસ્ટ / કાર્ડિયાક ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "pulmo",
    "name": "Respiratory Therapist / Pulmonologist",
    "cat": "Medicine",
-   "desc": "Cares for lungs and breathing."
+   "desc": "Cares for lungs and breathing.",
+   "i18n": {
+    "hi": "श्वसन चिकित्सक / फेफड़ा रोग विशेषज्ञ",
+    "ur": "سانس کا معالج / ماہرِ امراضِ تنفس",
+    "gu": "શ્વસન ચિકિત્સક / પલ્મોનોલોજિસ્ટ"
+   }
   },
   {
    "id": "nephro",
    "name": "Nephrologist / Dialysis Technician",
    "cat": "Medicine",
-   "desc": "Cares for kidney health."
+   "desc": "Cares for kidney health.",
+   "i18n": {
+    "hi": "वृक्क रोग विशेषज्ञ / डायलिसिस तकनीशियन",
+    "ur": "ماہرِ امراضِ گردہ / ڈائلیسس ٹیکنیشن",
+    "gu": "નેફ્રોલોજિસ્ટ / ડાયાલિસિસ ટેકનિશિયન"
+   }
   },
   {
    "id": "orthopaed",
    "name": "Orthopaedic Surgeon / Prosthetist",
    "cat": "Medicine",
-   "desc": "Treats bones, joints and movement problems."
+   "desc": "Treats bones, joints and movement problems.",
+   "i18n": {
+    "hi": "अस्थि रोग सर्जन / कृत्रिम अंग विशेषज्ञ",
+    "ur": "ہڈیوں کا سرجن / مصنوعی اعضا ماہر",
+    "gu": "ઓર્થોપેડિક સર્જન / પ્રોસ્થેટિસ્ટ"
+   }
   },
   {
    "id": "plant-path",
    "name": "Plant Pathologist",
    "cat": "Agriculture",
-   "desc": "Studies and treats crop diseases."
+   "desc": "Studies and treats crop diseases.",
+   "i18n": {
+    "hi": "पादप रोग विशेषज्ञ",
+    "ur": "نباتاتی امراض کا ماہر",
+    "gu": "વનસ્પતિ રોગ નિષ્ણાત"
+   }
   },
   {
    "id": "brewing",
    "name": "Fermentation / Brewing Technologist",
    "cat": "Engineering & Technology",
-   "desc": "Uses microbes to make food, drinks and medicines."
+   "desc": "Uses microbes to make food, drinks and medicines.",
+   "i18n": {
+    "hi": "किण्वन / ब्रूइंग तकनीशियन",
+    "ur": "خمیر سازی / بروئنگ ٹیکنالوجسٹ",
+    "gu": "આથવણ / બ્રૂઇંગ ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "petro",
    "name": "Petroleum / Fuel Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Works on fuels and hydrocarbons."
+   "desc": "Works on fuels and hydrocarbons.",
+   "i18n": {
+    "hi": "Petroleum / ईंधन इंजीनियर",
+    "ur": "Petroleum / ایندھن انجینئر",
+    "gu": "Petroleum / ઈંધણ એન્જિનિયર"
+   }
   },
   {
    "id": "polymer",
    "name": "Polymer / Plastics Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Designs plastics and synthetic materials."
+   "desc": "Designs plastics and synthetic materials.",
+   "i18n": {
+    "hi": "Polymer / प्लास्टिक इंजीनियर",
+    "ur": "Polymer / پلاسٹک انجینئر",
+    "gu": "Polymer / પ્લાસ્ટિક એન્જિનિયર"
+   }
   },
   {
    "id": "seismo",
    "name": "Seismologist / Structural Engineer",
    "cat": "Earth Sciences",
-   "desc": "Studies earthquakes and designs safe structures."
+   "desc": "Studies earthquakes and designs safe structures.",
+   "i18n": {
+    "hi": "भूकंपविज्ञानी / संरचनात्मक इंजीनियर",
+    "ur": "ماہرِ زلزلہ / اسٹرکچرل انجینئر",
+    "gu": "ભૂકંપશાસ્ત્રી / માળખાકીય એન્જિનિયર"
+   }
   },
   {
    "id": "acoustic-doc",
    "name": "Audiologist / Speech Therapist",
    "cat": "Health & Allied",
-   "desc": "Tests hearing and treats speech problems."
+   "desc": "Tests hearing and treats speech problems.",
+   "i18n": {
+    "hi": "श्रवण विशेषज्ञ / वाक् चिकित्सक",
+    "ur": "ماہرِ سماعت / اسپیچ تھراپسٹ",
+    "gu": "ઓડિયોલોજિસ્ટ / વાણી ચિકિત્સક"
+   }
   },
   {
    "id": "thermo-eng",
    "name": "Power Plant / Thermal Engineer",
    "cat": "Engineering & Technology",
-   "desc": "Runs engines, turbines and power plants."
+   "desc": "Runs engines, turbines and power plants.",
+   "i18n": {
+    "hi": "पावर प्लांट / थर्मल इंजीनियर",
+    "ur": "پاور پلانٹ / تھرمل انجینئر",
+    "gu": "પાવર પ્લાન્ટ / થર્મલ એન્જિનિયર"
+   }
   },
   {
    "id": "mech-design",
    "name": "Product / Industrial Designer",
    "cat": "Design & Architecture",
-   "desc": "Designs everyday products and machines."
+   "desc": "Designs everyday products and machines.",
+   "i18n": {
+    "hi": "Product / औद्योगिक डिज़ाइनर",
+    "ur": "Product / انڈسٹریل ڈیزائنر",
+    "gu": "Product / ઔદ્યોગિક ડિઝાઇનર"
+   }
   },
   {
    "id": "geo-astro",
    "name": "Geophysicist",
    "cat": "Earth Sciences",
-   "desc": "Studies Earth's interior, gravity and magnetism."
+   "desc": "Studies Earth's interior, gravity and magnetism.",
+   "i18n": {
+    "hi": "भूभौतिकीविद्",
+    "ur": "ماہرِ ارضی طبیعیات",
+    "gu": "ભૂભૌતિકશાસ્ત્રી"
+   }
   },
   {
    "id": "biostat",
    "name": "Biostatistician / Epidemiologist",
    "cat": "Health & Allied",
-   "desc": "Uses data to study disease spread and treatment results."
+   "desc": "Uses data to study disease spread and treatment results.",
+   "i18n": {
+    "hi": "जैवसांख्यिकीविद् / महामारी विज्ञानी",
+    "ur": "بایو شماریات دان / ماہرِ وبائیات",
+    "gu": "બાયોસ્ટેટિસ્ટિશિયન / રોગચાળા વિજ્ઞાની"
+   }
   },
   {
    "id": "n-ndt",
    "name": "Non-Destructive Testing (NDT) Technician",
    "cat": "Skilled Trades & Vocational",
    "desc": "Tests pipes, bridges and aircraft parts for hidden cracks without breaking them.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "अविनाशी परीक्षण(NDT) Technician",
+    "ur": "غیر تخریبی ٹیسٹنگ(NDT) Technician",
+    "gu": "અવિનાશક પરીક્ષણ(NDT) Technician"
+   }
   },
   {
    "id": "n-rso",
    "name": "Radiation Safety Officer",
    "cat": "Health & Allied",
    "desc": "Protects people at hospitals, labs and plants where radiation is used.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "विकिरण सुरक्षा अधिकारी",
+    "ur": "تابکاری حفاظت افسر",
+    "gu": "કિરણોત્સર્ગ સલામતી અધિકારી"
+   }
   },
   {
    "id": "n-hydrologist",
    "name": "Hydrologist",
    "cat": "Earth Sciences",
    "desc": "Studies how water moves through rivers, soil and rock, and how much is available.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "जल विज्ञानी",
+    "ur": "ماہرِ آبیات",
+    "gu": "જળવિજ્ઞાની"
+   }
   },
   {
    "id": "n-glaciologist",
    "name": "Glaciologist",
    "cat": "Earth Sciences",
    "desc": "Studies glaciers and ice sheets and what they tell about climate.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "हिमनद विज्ञानी",
+    "ur": "ماہرِ برفانی علوم",
+    "gu": "હિમનદ વિજ્ઞાની"
+   }
   },
   {
    "id": "n-volcano",
    "name": "Volcanologist",
    "cat": "Earth Sciences",
    "desc": "Studies volcanoes and helps predict and manage eruption risk.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "ज्वालामुखी विज्ञानी",
+    "ur": "ماہرِ آتش فشاں",
+    "gu": "જ્વાળામુખી વિજ્ઞાની"
+   }
   },
   {
    "id": "n-paleo",
    "name": "Palaeontologist",
    "cat": "Earth Sciences",
    "desc": "Studies fossils to understand ancient life and how it changed.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "जीवाश्म विज्ञानी",
+    "ur": "ماہرِ قدیم حیاتیات",
+    "gu": "અશ્મિવિજ્ઞાની"
+   }
   },
   {
    "id": "n-astrobio",
    "name": "Astrobiologist",
    "cat": "Research & Basic Sciences",
    "desc": "Studies how life could begin and survive beyond Earth.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "खगोल जीव विज्ञानी",
+    "ur": "ایسٹرو بائیولوجسٹ",
+    "gu": "ખગોળ જીવવિજ્ઞાની"
+   }
   },
   {
    "id": "n-satellite",
    "name": "Remote Sensing / Satellite Image Analyst",
    "cat": "Earth Sciences",
    "desc": "Reads satellite pictures to track crops, forests, floods and city growth.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सुदूर संवेदन / उपग्रह छवि विश्लेषक",
+    "ur": "ریموٹ سینسنگ / سیٹلائٹ امیج تجزیہ کار",
+    "gu": "રિમોટ સેન્સિંગ / ઉપગ્રહ છબી વિશ્લેષક"
+   }
   },
   {
    "id": "n-climate-risk",
    "name": "Climate Risk Analyst",
    "cat": "Environment",
    "desc": "Estimates how floods, heat or storms could affect businesses and cities.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "जलवायु जोखिम विश्लेषक",
+    "ur": "موسمیاتی خطرہ تجزیہ کار",
+    "gu": "આબોહવા જોખમ વિશ્લેષક"
+   }
   },
   {
    "id": "n-ergonomist",
    "name": "Ergonomist / Human Factors Specialist",
    "cat": "Design & Architecture",
    "desc": "Designs tools, seats and workplaces so that they fit the human body.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "एर्गोनॉमिस्ट / मानव कारक विशेषज्ञ",
+    "ur": "ارگونومسٹ / ہیومن فیکٹرز ماہر",
+    "gu": "એર્ગોનોમિસ્ટ / માનવ પરિબળ નિષ્ણાત"
+   }
   },
   {
    "id": "n-instrument",
    "name": "Instrumentation Technician",
    "cat": "Skilled Trades & Vocational",
    "desc": "Installs and repairs gauges and sensors used in factories and power plants.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "इंस्ट्रूमेंटेशन तकनीशियन",
+    "ur": "انسٹرومینٹیشن ٹیکنیشن",
+    "gu": "ઇન્સ્ટ્રુમેન્ટેશન ટેકનિશિયન"
+   }
   },
   {
    "id": "n-energy-storage",
    "name": "Battery / Energy Storage Engineer",
    "cat": "Engineering & Technology",
    "desc": "Designs batteries and storage for electric vehicles and solar power.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "बैटरी / ऊर्जा भंडारण इंजीनियर",
+    "ur": "بیٹری / انرجی اسٹوریج انجینئر",
+    "gu": "બેટરી / ઊર્જા સંગ્રહ એન્જિનિયર"
+   }
   },
   {
    "id": "n-flavour",
    "name": "Flavourist (Flavour Chemist)",
    "cat": "Research & Basic Sciences",
    "desc": "Creates and tests flavours for food and drinks.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "फ्लेवरिस्ट(फ्लेवर रसायनज्ञ)",
+    "ur": "فلیورسٹ(فلیور کیمسٹ)",
+    "gu": "ફ્લેવરિસ્ટ(ફ્લેવર કેમિસ્ટ)"
+   }
   },
   {
    "id": "n-perfumer",
    "name": "Fragrance Chemist / Perfumer",
    "cat": "Research & Basic Sciences",
    "desc": "Blends and tests scent molecules for perfumes and soaps.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सुगंध रसायनज्ञ / इत्र निर्माता",
+    "ur": "خوشبو کیمسٹ / خوشبو ساز",
+    "gu": "સુગંધ રસાયણશાસ્ત્રી / અત્તર નિર્માતા"
+   }
   },
   {
    "id": "n-corrosion",
    "name": "Corrosion Engineer",
    "cat": "Engineering & Technology",
    "desc": "Finds ways to stop rust and decay of bridges, ships and pipes.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "संक्षारण इंजीनियर",
+    "ur": "زنگ کاری انجینئر",
+    "gu": "કાટ એન્જિનિયર"
+   }
   },
   {
    "id": "n-analytical",
    "name": "Analytical Chemist (Quality Control)",
    "cat": "Research & Basic Sciences",
    "desc": "Tests samples of food, water and medicines to check purity and safety.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "विश्लेषणात्मक रसायनज्ञ(गुणवत्ता नियंत्रण)",
+    "ur": "تجزیاتی کیمسٹ(کوالٹی کنٹرول)",
+    "gu": "વિશ્લેષણાત્મક રસાયણશાસ્ત્રી(ગુણવત્તા નિયંત્રણ)"
+   }
   },
   {
    "id": "n-textile-chem",
    "name": "Textile / Dye Technologist",
    "cat": "Skilled Trades & Vocational",
    "desc": "Works on fibres, dyes and finishing of cloth.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "Textile / रंजक तकनीशियन",
+    "ur": "Textile / ڈائی ٹیکنالوجسٹ",
+    "gu": "Textile / ડાય ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-paint",
    "name": "Paint and Coatings Technologist",
    "cat": "Engineering & Technology",
    "desc": "Develops paints and coatings that last, resist weather and protect surfaces.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "पेंट और कोटिंग तकनीशियन",
+    "ur": "پینٹ اینڈ کوٹنگز ٹیکنالوجسٹ",
+    "gu": "પેઇન્ટ અને કોટિંગ ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-water-treat",
    "name": "Water Treatment Plant Operator",
    "cat": "Skilled Trades & Vocational",
    "desc": "Runs plants that clean drinking water and treat sewage.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "जल उपचार संयंत्र संचालक",
+    "ur": "واٹر ٹریٹمنٹ پلانٹ آپریٹر",
+    "gu": "જળ શુદ્ધિકરણ પ્લાન્ટ ઓપરેટર"
+   }
   },
   {
    "id": "n-ceramic",
    "name": "Ceramics / Glass Technologist",
    "cat": "Engineering & Technology",
    "desc": "Designs ceramics and glass for tiles, bottles, electronics and implants.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "Ceramics / कांच तकनीशियन",
+    "ur": "Ceramics / گلاس ٹیکنالوجسٹ",
+    "gu": "Ceramics / કાચ ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-pharmacovig",
    "name": "Pharmacovigilance Associate",
    "cat": "Health & Allied",
    "desc": "Tracks side effects of medicines after they reach the market.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "फार्माकोविजिलेंस सहयोगी",
+    "ur": "فارماکووجیلنس ایسوسی ایٹ",
+    "gu": "ફાર્માકોવિજિલન્સ એસોસિયેટ"
+   }
   },
   {
    "id": "n-bioinfo",
    "name": "Bioinformatician",
    "cat": "AI & Data",
    "desc": "Uses computers and statistics to study DNA, proteins and disease data.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "बायोइन्फॉर्मेटिशियन",
+    "ur": "بایو انفارمیٹیشن",
+    "gu": "બાયોઇન્ફોર્મેટિશિયન"
+   }
   },
   {
    "id": "n-genetic-couns",
    "name": "Genetic Counsellor",
    "cat": "Health & Allied",
    "desc": "Explains inherited health risks to families and helps them decide what to do.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "आनुवंशिक परामर्शदाता",
+    "ur": "جینیاتی مشیر",
+    "gu": "જિનેટિક કાઉન્સેલર"
+   }
   },
   {
    "id": "n-entomologist",
    "name": "Entomologist (Insect Scientist)",
    "cat": "Life Sciences",
    "desc": "Studies insects, from crop pests to silk and honey bees.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कीट विज्ञानी(कीट वैज्ञानिक)",
+    "ur": "ماہرِ حشریات(حشرات کا سائنسدان)",
+    "gu": "કીટવિજ્ઞાની(કીટ વૈજ્ઞાનિક)"
+   }
   },
   {
    "id": "n-mycologist",
    "name": "Mycologist (Fungi Scientist)",
    "cat": "Life Sciences",
    "desc": "Studies fungi used in medicines and food, and those that cause disease.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कवक विज्ञानी(कवक वैज्ञानिक)",
+    "ur": "ماہرِ فطریات(پھپھوندی کا سائنسدان)",
+    "gu": "ફૂગવિજ્ઞાની(ફૂગ વૈજ્ઞાનિક)"
+   }
   },
   {
    "id": "n-bee",
    "name": "Apiculturist (Bee Farmer)",
    "cat": "Agriculture",
    "desc": "Keeps bees for honey and for pollination of crops.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "मधुमक्खी पालक(मधुमक्खी किसान)",
+    "ur": "شہد کی مکھیاں پالنے والا(شہد کی مکھیوں کا کسان)",
+    "gu": "મધમાખી ઉછેરનાર(મધમાખી ખેડૂત)"
+   }
   },
   {
    "id": "n-sericulture",
    "name": "Sericulturist (Silk Farming Specialist)",
    "cat": "Agriculture",
    "desc": "Raises silkworms and mulberry plants for silk production.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "रेशम कीट पालक(रेशम खेती विशेषज्ञ)",
+    "ur": "ریشم کیڑا پالنے والا(ریشم کی کاشت کا ماہر)",
+    "gu": "રેશમ ઉછેરનાર(રેશમ ખેતી નિષ્ણાત)"
+   }
   },
   {
    "id": "n-ethnobot",
    "name": "Ethnobotanist",
    "cat": "Life Sciences",
    "desc": "Studies how communities use plants for food, medicine and rituals.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "नृजातीय वनस्पति विज्ञानी",
+    "ur": "نسلیاتی ماہرِ نباتات",
+    "gu": "એથનોબોટનિસ્ટ"
+   }
   },
   {
    "id": "n-perfusionist",
    "name": "Perfusionist",
    "cat": "Health & Allied",
    "desc": "Runs the heart-lung machine during heart surgery.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "परफ्यूज़निस्ट",
+    "ur": "پرفیوژنسٹ",
+    "gu": "પરફ્યુઝનિસ્ટ"
+   }
   },
   {
    "id": "n-cytotech",
    "name": "Cytotechnologist / Histotechnologist",
    "cat": "Health & Allied",
    "desc": "Prepares and examines cell and tissue slides to help find disease.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कोशिका तकनीशियन / ऊतक तकनीशियन",
+    "ur": "سائٹو ٹیکنالوجسٹ / ہسٹو ٹیکنالوجسٹ",
+    "gu": "સાયટોટેકનોલોજિસ્ટ / હિસ્ટોટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-bloodbank",
    "name": "Blood Bank Technologist",
    "cat": "Health & Allied",
    "desc": "Tests, stores and matches donated blood for patients.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "रक्त बैंक तकनीशियन",
+    "ur": "بلڈ بینک ٹیکنالوجسٹ",
+    "gu": "બ્લડ બેંક ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-biomed-eng",
    "name": "Biomedical Equipment Technician",
    "cat": "Health & Allied",
    "desc": "Maintains and repairs hospital machines such as ECG, ventilators and scanners.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "बायोमेडिकल उपकरण तकनीशियन",
+    "ur": "بایومیڈیکل آلات ٹیکنیشن",
+    "gu": "બાયોમેડિકલ સાધન ટેકનિશિયન"
+   }
   },
   {
    "id": "n-ecotox",
    "name": "Ecotoxicologist",
    "cat": "Environment",
    "desc": "Studies how pollutants and chemicals harm living things and ecosystems.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "पारिस्थितिक विषविज्ञानी",
+    "ur": "ماحولیاتی زہریات دان",
+    "gu": "ઇકોટોક્સિકોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-conservation-gen",
    "name": "Conservation Geneticist",
    "cat": "Life Sciences",
    "desc": "Uses DNA to protect endangered species and plan breeding.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "संरक्षण आनुवंशिकीविद्",
+    "ur": "تحفظی جینیات دان",
+    "gu": "સંરક્ષણ જિનેટિસિસ્ટ"
+   }
   },
   {
    "id": "n-opsres",
    "name": "Operations Research Analyst",
    "cat": "AI & Data",
    "desc": "Uses maths models to plan routes, schedules and stock for firms.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "संक्रियात्मक शोध विश्लेषक",
+    "ur": "آپریشنز ریسرچ تجزیہ کار",
+    "gu": "ઓપરેશન્સ રિસર્ચ વિશ્લેષક"
+   }
   },
   {
    "id": "n-geodesist",
    "name": "Geodesist",
    "cat": "Earth Sciences",
    "desc": "Measures the size and shape of the Earth very precisely.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "भूगणितज्ञ",
+    "ur": "ماہرِ جیوڈیسی",
+    "gu": "જિયોડેસિસ્ટ"
+   }
   },
   {
    "id": "n-math-model",
    "name": "Mathematical Modeller",
    "cat": "AI & Data",
    "desc": "Builds models of traffic, disease spread or weather using equations.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "गणितीय मॉडलर",
+    "ur": "ریاضیاتی ماڈلر",
+    "gu": "ગાણિતિક મોડેલર"
+   }
   },
   {
    "id": "n-game-theory",
    "name": "Game Theory / Decision Analyst",
    "cat": "AI & Data",
    "desc": "Studies strategic choices in markets, auctions and negotiations.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "गेम थ्योरी / निर्णय विश्लेषक",
+    "ur": "گیم تھیوری / فیصلہ ساز تجزیہ کار",
+    "gu": "ગેમ થિયરી / નિર્ણય વિશ્લેષક"
+   }
   },
   {
    "id": "n-forensic-acc",
    "name": "Forensic Accountant",
    "cat": "Commerce & Finance",
    "desc": "Traces fraud and hidden money using accounting records.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "फोरेंसिक अकाउंटेंट",
+    "ur": "فرانزک اکاؤنٹنٹ",
+    "gu": "ફોરેન્સિક એકાઉન્ટન્ટ"
+   }
   },
   {
    "id": "n-cma",
    "name": "Cost and Management Accountant",
    "cat": "Commerce & Finance",
    "desc": "Works out what products and services really cost to make and sell.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "लागत एवं प्रबंधन लेखाकार",
+    "ur": "کاسٹ اینڈ مینجمنٹ اکاؤنٹنٹ",
+    "gu": "કોસ્ટ એન્ડ મેનેજમેન્ટ એકાઉન્ટન્ટ"
+   }
   },
   {
    "id": "n-insolvency",
    "name": "Insolvency Professional",
    "cat": "Law & Public Service",
    "desc": "Manages the process when a business cannot pay its debts.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "दिवाला पेशेवर",
+    "ur": "دیوالیہ پن پروفیشنل",
+    "gu": "નાદારી વ્યાવસાયિક"
+   }
   },
   {
    "id": "n-customs",
    "name": "Customs and Excise Officer",
    "cat": "Law & Public Service",
    "desc": "Checks goods crossing borders and collects duties.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सीमा शुल्क अधिकारी",
+    "ur": "کسٹمز اینڈ ایکسائز آفیسر",
+    "gu": "કસ્ટમ્સ અધિકારી"
+   }
   },
   {
    "id": "n-agri-econ",
    "name": "Agricultural Economist",
    "cat": "Agriculture",
    "desc": "Studies crop prices, farm incomes and policies.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कृषि अर्थशास्त्री",
+    "ur": "زرعی ماہرِ معاشیات",
+    "gu": "કૃષિ અર્થશાસ્ત્રી"
+   }
   },
   {
    "id": "n-microfinance",
    "name": "Microfinance / Financial Inclusion Officer",
    "cat": "Commerce & Finance",
    "desc": "Helps small borrowers and women's groups get loans and savings services.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सूक्ष्म वित्त / वित्तीय समावेशन अधिकारी",
+    "ur": "مائیکرو فنانس / مالی شمولیت افسر",
+    "gu": "માઇક્રોફાઇનાન્સ / નાણાકીય સમાવેશ અધિકારી"
+   }
   },
   {
    "id": "n-social-ent",
    "name": "Social Entrepreneur",
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Starts ventures that solve community problems and still run sustainably.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सामाजिक उद्यमी",
+    "ur": "سماجی کاروباری",
+    "gu": "સામાજિક ઉદ્યોગસાહસિક"
+   }
   },
   {
    "id": "n-tax",
    "name": "Tax Consultant / Goods and Services Tax Practitioner",
    "cat": "Commerce & Finance",
    "desc": "Helps people and firms file taxes correctly.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कर सलाहकार / जीएसटी व्यवसायी",
+    "ur": "ٹیکس کنسلٹنٹ / جی ایس ٹی پریکٹیشنر",
+    "gu": "ટેક્સ કન્સલ્ટન્ટ / GST પ્રેક્ટિશનર"
+   }
   },
   {
    "id": "n-epigraph",
    "name": "Epigraphist",
    "cat": "Humanities & Social Sciences",
    "desc": "Reads and interprets ancient inscriptions on stone and metal.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "अभिलेखविज्ञानी",
+    "ur": "ماہرِ کتبہ نگاری",
+    "gu": "અભિલેખશાસ્ત્રી"
+   }
   },
   {
    "id": "n-numismatist",
    "name": "Numismatist",
    "cat": "Humanities & Social Sciences",
    "desc": "Studies old coins and what they show about trade and rulers.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "मुद्राशास्त्री",
+    "ur": "ماہرِ سکہ شناسی",
+    "gu": "સિક્કાશાસ્ત્રી"
+   }
   },
   {
    "id": "n-conservator",
    "name": "Art / Heritage Conservator",
    "cat": "Humanities & Social Sciences",
    "desc": "Cleans and repairs paintings, manuscripts and monuments.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "Art / विरासत संरक्षक",
+    "ur": "Art / ورثہ کنزرویٹر",
+    "gu": "Art / વારસો સંરક્ષક"
+   }
   },
   {
    "id": "n-archivist",
    "name": "Archivist / Records Manager",
    "cat": "Humanities & Social Sciences",
    "desc": "Preserves and organises old records, maps and papers.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "पुरालेखपाल / अभिलेख प्रबंधक",
+    "ur": "آرکائیوسٹ / ریکارڈز منیجر",
+    "gu": "આર્કાઇવિસ્ટ / રેકોર્ડ્સ મેનેજર"
+   }
   },
   {
    "id": "n-museologist",
    "name": "Museologist",
    "cat": "Humanities & Social Sciences",
    "desc": "Plans exhibitions and cares for collections in museums.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "संग्रहालय विज्ञानी",
+    "ur": "میوزیالوجسٹ",
+    "gu": "મ્યુઝિયોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-linguist",
    "name": "Computational Linguist",
    "cat": "AI & Data",
    "desc": "Teaches computers to understand languages and speech.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "कम्प्यूटेशनल भाषाविद्",
+    "ur": "کمپیوٹیشنل ماہرِ لسانیات",
+    "gu": "કોમ્પ્યુટેશનલ ભાષાશાસ્ત્રી"
+   }
   },
   {
    "id": "n-forensic-psy",
    "name": "Forensic Psychologist",
    "cat": "Psychology & Social Work",
    "desc": "Applies psychology to legal cases and court work.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "फोरेंसिक मनोवैज्ञानिक",
+    "ur": "فرانزک ماہرِ نفسیات",
+    "gu": "ફોરેન્સિક મનોવૈજ્ઞાનિક"
+   }
   },
   {
    "id": "n-neuropsy",
    "name": "Neuropsychologist",
    "cat": "Psychology & Social Work",
    "desc": "Tests thinking and memory problems linked to brain injury or illness.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "तंत्रिका मनोवैज्ञानिक",
+    "ur": "نیورو ماہرِ نفسیات",
+    "gu": "ન્યુરોસાયકોલોજિસ્ટ"
+   }
   },
   {
    "id": "n-org-psy",
    "name": "Industrial-Organisational Psychologist",
    "cat": "Psychology & Social Work",
    "desc": "Improves hiring, training and teamwork in companies.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "औद्योगिक-संगठनात्मक मनोवैज्ञानिक",
+    "ur": "صنعتی تنظیمی ماہرِ نفسیات",
+    "gu": "ઔદ્યોગિક-સંસ્થાકીય મનોવૈજ્ઞાનિક"
+   }
   },
   {
    "id": "n-sport-psy",
    "name": "Sport Psychologist",
    "cat": "Sports",
    "desc": "Helps athletes with focus, confidence and handling pressure.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "खेल मनोवैज्ञानिक",
+    "ur": "کھیلوں کا ماہرِ نفسیات",
+    "gu": "રમત મનોવૈજ્ઞાનિક"
+   }
   },
   {
    "id": "n-policy-an",
    "name": "Public Policy Analyst",
    "cat": "Law & Public Service",
    "desc": "Studies how laws and schemes work and what they should change.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सार्वजनिक नीति विश्लेषक",
+    "ur": "پبلک پالیسی تجزیہ کار",
+    "gu": "જાહેર નીતિ વિશ્લેષક"
+   }
   },
   {
    "id": "n-election-an",
    "name": "Election and Survey Analyst",
    "cat": "Law & Public Service",
    "desc": "Designs surveys and studies voting data.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "चुनाव और सर्वेक्षण विश्लेषक",
+    "ur": "الیکشن اور سروے تجزیہ کار",
+    "gu": "ચૂંટણી અને સર્વે વિશ્લેષક"
+   }
   },
   {
    "id": "n-legal-aid",
    "name": "Legal Aid / Paralegal Professional",
    "cat": "Law & Public Service",
    "desc": "Helps people understand their rights and prepare legal papers.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "विधिक सहायता / पैरालीगल पेशेवर",
+    "ur": "قانونی امداد / پیرا لیگل پروفیشنل",
+    "gu": "કાનૂની સહાય / પેરાલીગલ વ્યાવસાયિક"
+   }
   },
   {
    "id": "n-consumer",
    "name": "Consumer Rights Counsellor",
    "cat": "Law & Public Service",
    "desc": "Guides consumers on complaints and fair dealing.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "उपभोक्ता अधिकार परामर्शदाता",
+    "ur": "صارف حقوق کا مشیر",
+    "gu": "ગ્રાહક અધિકાર સલાહકાર"
+   }
   },
   {
    "id": "n-urban-eco",
    "name": "Urban Ecologist / Green Infrastructure Planner",
    "cat": "Environment",
    "desc": "Plans parks, wetlands and tree cover inside cities.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "शहरी पारिस्थितिकीविद् / हरित अवसंरचना योजनाकार",
+    "ur": "شہری ماحولیات دان / گرین انفراسٹرکچر پلانر",
+    "gu": "શહેરી ઇકોલોજિસ્ટ / ગ્રીન ઇન્ફ્રાસ્ટ્રક્ચર પ્લાનર"
+   }
   },
   {
    "id": "n-cartography-gis",
    "name": "GIS Developer",
    "cat": "AI & Data",
    "desc": "Builds map-based software for cities, farms and emergency services.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "जीआईएस डेवलपर",
+    "ur": "جی آئی ایس ڈیولپر",
+    "gu": "GIS ડેવલપર"
+   }
   },
   {
    "id": "n-waste",
    "name": "Waste Management / Circular Economy Specialist",
    "cat": "Environment",
    "desc": "Designs ways to cut, reuse and recycle waste.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "Waste Management / Circular Economy Specialist",
+    "ur": "Waste Management / Circular Economy Specialist",
+    "gu": "Waste Management / Circular Economy Specialist"
+   }
   },
   {
    "id": "n-sign-lang",
    "name": "Sign Language Interpreter",
    "cat": "Teaching & Education",
    "desc": "Interprets between deaf and hearing people.",
-   "niche": true
+   "niche": true,
+   "i18n": {
+    "hi": "सांकेतिक भाषा दुभाषिया",
+    "ur": "اشاروں کی زبان کا مترجم",
+    "gu": "ઇશારા ભાષા દુભાષિયો"
+   }
   },
   {
    "id": "t-data-eng",
@@ -1234,7 +2204,12 @@
    "cat": "AI & Data",
    "desc": "Builds the pipelines and databases that bring company data together so analysts and AI can use it.",
    "start": "Learn SQL and Python, then build small data projects. Then try cloud and data-pipeline tools.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "डेटा इंजीनियर",
+    "ur": "ڈیٹا انجینئر",
+    "gu": "ડેટા એન્જિનિયર"
+   }
   },
   {
    "id": "t-data-sci",
@@ -1242,7 +2217,12 @@
    "cat": "AI & Data",
    "desc": "Finds patterns in data to predict, recommend and help decisions.",
    "start": "Maths and statistics, Python, and projects on real public data.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "डेटा वैज्ञानिक",
+    "ur": "ڈیٹا سائنسدان",
+    "gu": "ડેટા વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "t-cloud",
@@ -1250,7 +2230,12 @@
    "cat": "Engineering & Technology",
    "desc": "Sets up and runs the online servers and tools that apps and websites live on.",
    "start": "Learn Linux, networking basics and one cloud platform's free tier.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Cloud / डेवऑप्स इंजीनियर",
+    "ur": "Cloud / ڈیو اوپس انجینئر",
+    "gu": "Cloud / DevOps એન્જિનિયર"
+   }
   },
   {
    "id": "t-influencer",
@@ -1258,7 +2243,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Makes videos, posts and podcasts that build an audience and can earn through ads, brands and products.",
    "start": "Pick a topic you know well, post steadily, learn editing and storytelling, and protect your privacy.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "सामग्री निर्माता / सोशल मीडिया इन्फ्लुएंसर",
+    "ur": "کنٹینٹ کری ایٹر / سوشل میڈیا انفلوئنسر",
+    "gu": "કન્ટેન્ટ ક્રિએટર / સોશિયલ મીડિયા ઈન્ફ્લુએન્સર"
+   }
   },
   {
    "id": "t-digital-mkt",
@@ -1266,7 +2256,12 @@
    "cat": "Commerce & Finance",
    "desc": "Helps businesses get found and chosen online through search, social media and email.",
    "start": "Learn analytics, writing and basic advertising tools through free courses.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "डिजिटल मार्केटर / एसईओ विशेषज्ञ",
+    "ur": "ڈیجیٹل مارکیٹر / ایس ای او ماہر",
+    "gu": "ડિજિટલ માર્કેટર / SEO નિષ્ણાત"
+   }
   },
   {
    "id": "t-web-design",
@@ -1274,7 +2269,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Designs how websites and apps look and feel so they are easy and pleasant to use.",
    "start": "Learn layout, colour and type, then a design tool and basic HTML/CSS. Build a portfolio.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "वेब डिज़ाइनर / यूएक्स-यूआई डिज़ाइनर",
+    "ur": "ویب ڈیزائنر / یو ایکس یو آئی ڈیزائنر",
+    "gu": "વેબ ડિઝાઇનર / UX-UI ડિઝાઇનર"
+   }
   },
   {
    "id": "t-web-dev",
@@ -1282,7 +2282,12 @@
    "cat": "Engineering & Technology",
    "desc": "Writes the code that makes websites and web apps work.",
    "start": "Start with HTML, CSS and JavaScript and publish small projects.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Web / फ्रंट-एंड डेवलपर",
+    "ur": "Web / فرنٹ اینڈ ڈیولپر",
+    "gu": "Web / ફ્રન્ટ-એન્ડ ડેવલપર"
+   }
   },
   {
    "id": "t-interior",
@@ -1290,7 +2295,12 @@
    "cat": "Design & Architecture",
    "desc": "Plans how homes and offices look and work: layout, light, colour, furniture and materials.",
    "start": "Learn drawing, scale and colour; try free design software; study a diploma or degree.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "इंटीरियर डिज़ाइनर(गृह डिज़ाइनर)",
+    "ur": "انٹیریئر ڈیزائنر(گھر کا ڈیزائنر)",
+    "gu": "ઇન્ટિરિયર ડિઝાઇનર(ઘર ડિઝાઇનર)"
+   }
   },
   {
    "id": "t-landscape",
@@ -1298,7 +2308,12 @@
    "cat": "Design & Architecture",
    "desc": "Designs gardens, parks and green spaces.",
    "start": "Learn plants, drawing and site planning; a degree in landscape architecture helps.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "भूदृश्य वास्तुकार / उद्यान डिज़ाइनर",
+    "ur": "لینڈ اسکیپ آرکیٹیکٹ / باغ کا ڈیزائنر",
+    "gu": "લેન્ડસ્કેપ આર્કિટેક્ટ / બગીચા ડિઝાઇનર"
+   }
   },
   {
    "id": "t-chef",
@@ -1306,7 +2321,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Plans and cooks food in restaurants, hotels and catering, and often grows to run a kitchen or brand.",
    "start": "Cook at home daily, learn hygiene and knife skills, then try a hotel-management or culinary diploma.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "शेफ / पाककला पेशेवर",
+    "ur": "شیف / کھانا پکانے کا ماہر",
+    "gu": "શેફ / રસોઈ વ્યાવસાયિક"
+   }
   },
   {
    "id": "t-baker",
@@ -1314,7 +2334,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Bakes breads, cakes and desserts. It is a skilled craft that many turn into a business.",
    "start": "Practise bakes at home, learn food safety and take a short baking course.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "पेस्ट्री शेफ / बेकर",
+    "ur": "پیسٹری شیف / بیکر",
+    "gu": "પેસ્ટ્રી શેફ / બેકર"
+   }
   },
   {
    "id": "t-food-photo",
@@ -1322,7 +2347,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Makes food look appealing in pictures and videos for menus, packs and ads.",
    "start": "Learn basic photography, light and styling; build a portfolio with local cafes.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "फूड स्टाइलिस्ट / फूड फोटोग्राफर",
+    "ur": "فوڈ اسٹائلسٹ / فوڈ فوٹوگرافر",
+    "gu": "ફૂડ સ્ટાઇલિસ્ટ / ફૂડ ફોટોગ્રાફર"
+   }
   },
   {
    "id": "t-photo",
@@ -1330,7 +2360,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Takes photos and videos for events, news, brands and films.",
    "start": "Learn light, composition and editing on a phone or entry camera; build a portfolio.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "फोटोग्राफर / वीडियोग्राफर",
+    "ur": "فوٹوگرافر / ویڈیوگرافر",
+    "gu": "ફોટોગ્રાફર / વિડિયોગ્રાફર"
+   }
   },
   {
    "id": "t-video-edit",
@@ -1338,7 +2373,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Cuts and animates footage for films, ads and online videos.",
    "start": "Learn a free editor, rhythm and storytelling; edit your own projects.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "वीडियो एडिटर / मोशन डिज़ाइनर",
+    "ur": "ویڈیو ایڈیٹر / موشن ڈیزائنر",
+    "gu": "વિડિયો એડિટર / મોશન ડિઝાઇનર"
+   }
   },
   {
    "id": "t-animator",
@@ -1346,7 +2386,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Creates moving characters, effects and worlds for films, games and ads.",
    "start": "Draw daily, learn a 2D/3D tool, and build short animations.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "एनिमेटर / वीएफएक्स आर्टिस्ट",
+    "ur": "اینیمیٹر / وی ایف ایکس آرٹسٹ",
+    "gu": "એનિમેટર / VFX આર્ટિસ્ટ"
+   }
   },
   {
    "id": "t-sound",
@@ -1354,7 +2399,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Records, mixes and produces music and audio for films, songs and podcasts.",
    "start": "Learn an instrument or software, listening skills and basics of sound.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "साउंड इंजीनियर / संगीत निर्माता",
+    "ur": "ساؤنڈ انجینئر / میوزک پروڈیوسر",
+    "gu": "સાઉન્ડ એન્જિનિયર / સંગીત નિર્માતા"
+   }
   },
   {
    "id": "t-craft",
@@ -1362,7 +2412,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Makes and sells handmade goods, often to tourists, home decor shops and online.",
    "start": "Master one craft, price it fairly, photograph it well and sell online.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "शिल्प उद्यमी(Handicrafts, Pottery, Woodwork)",
+    "ur": "دستکاری کاروباری(Handicrafts, Pottery, Woodwork)",
+    "gu": "કારીગરી ઉદ્યોગસાહસિક(Handicrafts, Pottery, Woodwork)"
+   }
   },
   {
    "id": "t-jewellery",
@@ -1370,7 +2425,12 @@
    "cat": "Design & Architecture",
    "desc": "Designs and makes jewellery using metals, stones and fine craft.",
    "start": "Learn drawing, metalwork basics and gem knowledge in a short course.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "आभूषण डिज़ाइनर",
+    "ur": "زیورات ڈیزائنر",
+    "gu": "ઝવેરાત ડિઝાઇનર"
+   }
   },
   {
    "id": "t-fashion",
@@ -1378,7 +2438,12 @@
    "cat": "Design & Architecture",
    "desc": "Designs clothes and fabrics, from sketches to finished garments.",
    "start": "Learn sketching, colour and sewing; build a small collection.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Fashion / वस्त्र डिज़ाइनर",
+    "ur": "Fashion / ٹیکسٹائل ڈیزائنر",
+    "gu": "Fashion / ટેક્સટાઇલ ડિઝાઇનર"
+   }
   },
   {
    "id": "t-event",
@@ -1386,7 +2451,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Plans weddings, shows and corporate events from budget to the last detail.",
    "start": "Volunteer at school and family events, learn budgeting and vendor handling.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Event / विवाह योजनाकार",
+    "ur": "Event / شادی پلانر",
+    "gu": "Event / લગ્ન આયોજક"
+   }
   },
   {
    "id": "t-drone",
@@ -1394,7 +2464,12 @@
    "cat": "Transport & Aviation",
    "desc": "Flies drones for mapping, farming, film and inspection work.",
    "start": "Remote pilot training and certification under the rules of the aviation regulator (DGCA in India).",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "ड्रोन पायलट / हवाई मानचित्रण विशेषज्ञ",
+    "ur": "ڈرون پائلٹ / فضائی نقشہ سازی کا ماہر",
+    "gu": "ડ્રોન પાયલટ / હવાઈ નકશા નિષ્ણાત"
+   }
   },
   {
    "id": "t-additive",
@@ -1402,7 +2477,12 @@
    "cat": "Engineering & Technology",
    "desc": "Designs and prints parts and prototypes for products and medicine.",
    "start": "Learn basic 3D design and printer upkeep, then take an engineering or ITI course.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "3D Printing / एडिटिव मैन्युफैक्चरिंग तकनीशियन",
+    "ur": "3D Printing / ایڈیٹو مینوفیکچرنگ ٹیکنیشن",
+    "gu": "3D Printing / એડિટિવ મેન્યુફેક્ચરિંગ ટેકનિશિયન"
+   }
   },
   {
    "id": "t-ev",
@@ -1410,7 +2490,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Repairs and services electric vehicles, batteries and chargers.",
    "start": "Electrical basics and an ITI or diploma course, then training with a maker or workshop.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Electric Vehicle (EV) Technician",
+    "ur": "Electric Vehicle (EV) Technician",
+    "gu": "Electric Vehicle (EV) Technician"
+   }
   },
   {
    "id": "t-solar",
@@ -1418,7 +2503,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Installs and maintains solar systems for homes, farms and factories.",
    "start": "ITI or skill-course training in electrical work and solar installation.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "सोलर पैनल इंस्टॉलर / Technician",
+    "ur": "سولر پینل انسٹالر / Technician",
+    "gu": "સોલર પેનલ ઇન્સ્ટોલર / Technician"
+   }
   },
   {
    "id": "t-fitness",
@@ -1426,7 +2516,12 @@
    "cat": "Sports",
    "desc": "Trains people to stay strong, flexible and healthy and often runs a studio or online classes.",
    "start": "Get a recognised certificate, learn anatomy basics and gain practice.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "Yoga / फिटनेस प्रशिक्षक",
+    "ur": "Yoga / فٹنس ٹرینر",
+    "gu": "Yoga / ફિટનેસ ટ્રેનર"
+   }
   },
   {
    "id": "t-agripreneur",
@@ -1434,7 +2529,12 @@
    "cat": "Agriculture",
    "desc": "Runs a modern farm business, such as organic, hydroponics, mushrooms or dairy, and sells direct to buyers.",
    "start": "Learn soil and plant care, test on a small plot and learn marketing.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "कृषि उद्यमी(Organic / हाइड्रोपोनिक खेती)",
+    "ur": "زرعی کاروباری(Organic / ہائیڈروپونک کاشتکاری)",
+    "gu": "કૃષિ ઉદ્યોગસાહસિક(Organic / હાઇડ્રોપોનિક ખેતી)"
+   }
   },
   {
    "id": "t-translator",
@@ -1442,7 +2542,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Adapts films, apps and games into other languages and cultures.",
    "start": "Be strong in two or more languages and learn subtitling tools.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "सबटाइटलर / लोकलाइज़ेशन विशेषज्ञ",
+    "ur": "سب ٹائٹلر / لوکلائزیشن ماہر",
+    "gu": "સબટાઇટલર / લોકલાઇઝેશન નિષ્ણાત"
+   }
   },
   {
    "id": "t-esports",
@@ -1450,7 +2555,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Designs games or plays and manages in the esports industry.",
    "start": "Learn game-making tools, maths and storytelling; join school or online teams.",
-   "trend": true
+   "trend": true,
+   "i18n": {
+    "hi": "गेम डिज़ाइनर / ई-स्पोर्ट्स पेशेवर",
+    "ur": "گیم ڈیزائنر / ای اسپورٹس پروفیشنل",
+    "gu": "ગેમ ડિઝાઇનર / ઈ-સ્પોર્ટ્સ પ્રોફેશનલ"
+   }
   },
   {
    "id": "g-defence",
@@ -1458,7 +2568,12 @@
    "cat": "Law & Public Service",
    "desc": "Leads and serves in the defence forces. Entry is by exams such as NDA and CDS and by service selection boards.",
    "start": "Stay fit, build maths and science, and read the official notices for NDA, CDS and technical entries.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "सशस्त्र बल अधिकारी(Army, Navy, Air Force)",
+    "ur": "مسلح افواج کا افسر(Army, Navy, Air Force)",
+    "gu": "સશસ્ત્ર દળ અધિકારી(Army, Navy, Air Force)"
+   }
   },
   {
    "id": "g-police",
@@ -1466,7 +2581,12 @@
    "cat": "Law & Public Service",
    "desc": "Prevents and investigates crime and keeps public order. Entry is through state police exams and the civil services (IPS).",
    "start": "Build fitness, legal knowledge and clear writing; follow state and UPSC notices.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Police / जांच अधिकारी",
+    "ur": "Police / تحقیقاتی افسر",
+    "gu": "Police / તપાસ અધિકારી"
+   }
   },
   {
    "id": "g-fire",
@@ -1474,7 +2594,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Prevents and fights fires and plans safety in buildings and industry.",
    "start": "Take a recognised fire and safety diploma or degree and basic first-aid training.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "अग्नि एवं सुरक्षा अधिकारी",
+    "ur": "فائر اینڈ سیفٹی آفیسر",
+    "gu": "અગ્નિ અને સલામતી અધિકારી"
+   }
   },
   {
    "id": "g-merchant",
@@ -1482,7 +2607,12 @@
    "cat": "Transport & Aviation",
    "desc": "Sails or runs the engines of cargo and passenger ships.",
    "start": "Courses are by approved maritime institutes; check medical and eyesight rules early.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "मर्चेंट नेवी अधिकारी / समुद्री इंजीनियर",
+    "ur": "مرچنٹ نیوی افسر / میرین انجینئر",
+    "gu": "મર્ચન્ટ નેવી અધિકારી / દરિયાઈ એન્જિનિયર"
+   }
   },
   {
    "id": "g-rail",
@@ -1490,7 +2620,12 @@
    "cat": "Transport & Aviation",
    "desc": "Runs and maintains trains, tracks and signals. Entry is mostly through railway recruitment exams.",
    "start": "Build science and maths; follow Railway Recruitment Board notices.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "रेलवे इंजीनियर / लोको पायलट",
+    "ur": "ریلوے انجینئر / لوکو پائلٹ",
+    "gu": "રેલવે એન્જિનિયર / લોકો પાયલટ"
+   }
   },
   {
    "id": "g-dentist",
@@ -1498,7 +2633,12 @@
    "cat": "Medicine",
    "desc": "Diagnoses and treats teeth, gums and mouth problems.",
    "start": "Biology-based pathway through NEET-UG and BDS.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "दंत चिकित्सक",
+    "ur": "دانتوں کا ڈاکٹر",
+    "gu": "દંત ચિકિત્સક"
+   }
   },
   {
    "id": "g-ayush",
@@ -1506,7 +2646,12 @@
    "cat": "Medicine",
    "desc": "Practises traditional systems of medicine after an approved degree.",
    "start": "Biology-based pathway; the entry exam is NEET-UG in India.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "आयुष डॉक्टर(Ayurveda, Homeopathy, Unani, Siddha)",
+    "ur": "آیوش ڈاکٹر(Ayurveda, Homeopathy, Unani, Siddha)",
+    "gu": "આયુષ ડૉક્ટર(Ayurveda, Homeopathy, Unani, Siddha)"
+   }
   },
   {
    "id": "g-radiographer",
@@ -1514,7 +2659,12 @@
    "cat": "Health & Allied",
    "desc": "Operates X-ray, CT and MRI machines to make pictures that help doctors diagnose.",
    "start": "Science diploma or degree in medical imaging technology.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Radiology / इमेजिंग तकनीशियन",
+    "ur": "Radiology / امیجنگ ٹیکنالوجسٹ",
+    "gu": "Radiology / ઇમેજિંગ ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "g-ot-tech",
@@ -1522,7 +2672,12 @@
    "cat": "Health & Allied",
    "desc": "Prepares the operating theatre and supports anaesthetists and surgeons.",
    "start": "Allied-health diploma or degree after Class 12 Science.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Operation Theatre / एनेस्थीसिया तकनीशियन",
+    "ur": "Operation Theatre / انستھیزیا ٹیکنالوجسٹ",
+    "gu": "Operation Theatre / એનેસ્થેસિયા ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "g-ot",
@@ -1530,7 +2685,12 @@
    "cat": "Health & Allied",
    "desc": "Helps people with injury, illness or disability return to daily activities.",
    "start": "Degree in occupational therapy after Class 12 Science.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "व्यावसायिक चिकित्सक",
+    "ur": "پیشہ ورانہ معالج",
+    "gu": "વ્યવસાયિક ચિકિત્સક"
+   }
   },
   {
    "id": "g-med-coder",
@@ -1538,7 +2698,12 @@
    "cat": "Health & Allied",
    "desc": "Turns medical records into standard codes for insurance and hospital data.",
    "start": "Short courses in medical coding with a biology or life-science background.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "मेडिकल कोडर / स्वास्थ्य सूचना विशेषज्ञ",
+    "ur": "میڈیکل کوڈر / ہیلتھ انفارمیشن ماہر",
+    "gu": "મેડિકલ કોડર / આરોગ્ય માહિતી નિષ્ણાત"
+   }
   },
   {
    "id": "g-pet",
@@ -1546,7 +2711,12 @@
    "cat": "Life Sciences",
    "desc": "Trains, grooms and cares for pets and studies animal behaviour.",
    "start": "Volunteer with shelters; courses in animal care or veterinary support.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "पशु व्यवहार विशेषज्ञ / पालतू पशु देखभાલ पेशेवर",
+    "ur": "حیوانی رویے کا ماہر / پالتو جانوروں کی دیکھ بھال کا ماہر",
+    "gu": "પ્રાણી વર્તન નિષ્ણાત / પાલતુ સંભાળ વ્યાવસાયિક"
+   }
   },
   {
    "id": "g-dairy",
@@ -1554,7 +2724,12 @@
    "cat": "Agriculture",
    "desc": "Runs milk processing, dairy farms or poultry units safely and profitably.",
    "start": "Diploma or degree in dairy or animal husbandry, plus farm experience.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Dairy / पोल्ट्री तकनीशियन",
+    "ur": "Dairy / پولٹری ٹیکنالوجسٹ",
+    "gu": "Dairy / પોલ્ટ્રી ટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "g-special-ed",
@@ -1562,7 +2737,12 @@
    "cat": "Teaching & Education",
    "desc": "Teaches children with learning, hearing, vision or movement needs.",
    "start": "Recognised special-education course; patience and communication matter most.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "विशेष शिक्षक",
+    "ur": "اسپیشل ایجوکیٹر",
+    "gu": "વિશેષ શિક્ષક"
+   }
   },
   {
    "id": "g-early-ed",
@@ -1570,7 +2750,12 @@
    "cat": "Teaching & Education",
    "desc": "Teaches and cares for young children in preschool and early primary.",
    "start": "Early-childhood education diploma or degree.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "प्रारंभिक बाल्यावस्था शिक्षक",
+    "ur": "ابتدائی بچپن کا معلم",
+    "gu": "પ્રારંભિક બાળપણ શિક્ષક"
+   }
   },
   {
    "id": "g-career-couns",
@@ -1578,7 +2763,12 @@
    "cat": "Teaching & Education",
    "desc": "Guides students and workers on study and career choices.",
    "start": "Psychology or education degree plus counselling training.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "करियर परामर्शदाता",
+    "ur": "کیریئر مشیر",
+    "gu": "કારકિર્દી કાઉન્સેલર"
+   }
   },
   {
    "id": "g-librarian",
@@ -1586,7 +2776,12 @@
    "cat": "Teaching & Education",
    "desc": "Organises books, journals and online information and helps people find what they need.",
    "start": "Library and information science degree.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "पुस्तकालयाध्यक्ष / सूचना वैज्ञानिक",
+    "ur": "لائبریرین / انفارمیشن سائنسدان",
+    "gu": "ગ્રંથપાલ / માહિતી વૈજ્ઞાનિક"
+   }
   },
   {
    "id": "g-edtech",
@@ -1594,7 +2789,12 @@
    "cat": "Teaching & Education",
    "desc": "Designs online lessons, games and courses.",
    "start": "Teaching experience plus design, video and simple coding.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "शिक्षा तकनीशियन / ई-लर्निंग डिज़ाइनर",
+    "ur": "ایجوکیشن ٹیکنالوجسٹ / ای لرننگ ڈیزائنر",
+    "gu": "શિક્ષણ ટેકનોલોજિસ્ટ / ઈ-લર્નિંગ ડિઝાઇનર"
+   }
   },
   {
    "id": "g-wealth",
@@ -1602,7 +2802,12 @@
    "cat": "Commerce & Finance",
    "desc": "Helps people plan savings, insurance and investments. A certified or registered adviser is needed.",
    "start": "Learn finance basics and the registration and exam rules of the regulator (SEBI, IRDAI, as relevant).",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "वित्तीय योजनाकार / संपत्ति सलाहकાર",
+    "ur": "مالیاتی منصوبہ ساز / ویلتھ ایڈوائزر",
+    "gu": "નાણાકીય આયોજક / વેલ્થ એડવાઇઝર"
+   }
   },
   {
    "id": "g-valuer",
@@ -1610,7 +2815,12 @@
    "cat": "Commerce & Finance",
    "desc": "Values land and buildings and helps buy, sell and plan property projects.",
    "start": "Learn area, costing and local law; courses in valuation or real estate.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "संपत्ति मूल्यांकक / रियल एस्टेट पेशेवर",
+    "ur": "پراپرٹی ویلیوئر / رئیل اسٹیٹ پروفیشنل",
+    "gu": "મિલકત મૂલ્યાંકનકાર / રિયલ એસ્ટેટ વ્યાવસાયિક"
+   }
   },
   {
    "id": "g-business-an",
@@ -1618,7 +2828,12 @@
    "cat": "Commerce & Finance",
    "desc": "Works out what customers need and guides products from idea to launch.",
    "start": "Learn data, communication and a bit of tech; build a small product.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "व्यवसाय विश्लेषक / प्रोडक्ट मैनेजर",
+    "ur": "بزنس تجزیہ کار / پروڈکٹ منیجر",
+    "gu": "વ્યવસાય વિશ્લેષક / પ્રોડક્ટ મેનેજર"
+   }
   },
   {
    "id": "g-ip",
@@ -1626,7 +2841,12 @@
    "cat": "Law & Public Service",
    "desc": "Helps inventors and firms protect inventions and brands.",
    "start": "Science or engineering degree, then legal training in intellectual property.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "पेटेंट वकील / आईपी विश्लेषक",
+    "ur": "پیٹنٹ وکیل / آئی پی تجزیہ کار",
+    "gu": "પેટન્ટ વકીલ / IP વિશ્લેષક"
+   }
   },
   {
    "id": "g-esg",
@@ -1634,7 +2854,12 @@
    "cat": "Environment",
    "desc": "Measures a company's emissions and plans ways to cut them.",
    "start": "Environment, commerce or engineering background plus carbon-accounting courses.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Sustainability / कार्बन लेखांकन विश्लेषक",
+    "ur": "Sustainability / کاربن اکاؤنٹنگ تجزیہ کار",
+    "gu": "Sustainability / કાર્બન એકાઉન્ટિંગ વિશ્લેષક"
+   }
   },
   {
    "id": "g-semi",
@@ -1642,7 +2867,12 @@
    "cat": "Engineering & Technology",
    "desc": "Designs and makes the chips inside phones, cars and computers.",
    "start": "Electronics or physics degree; learn digital design and a hardware language.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "Semiconductor / वीएलएसआई इंजीनियर",
+    "ur": "Semiconductor / وی ایل ایس آئی انجینئر",
+    "gu": "Semiconductor / VLSI એન્જિનિયર"
+   }
   },
   {
    "id": "g-nano",
@@ -1650,7 +2880,12 @@
    "cat": "Research & Basic Sciences",
    "desc": "Works with materials at the scale of atoms and molecules for medicine, energy and electronics.",
    "start": "Science degree, then a master's or research in nanoscience.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "नैनो प्रौद्योगिकीविद्",
+    "ur": "نینو ٹیکنالوجسٹ",
+    "gu": "નેનોટેકનોલોજિસ્ટ"
+   }
   },
   {
    "id": "g-quantum",
@@ -1658,7 +2893,12 @@
    "cat": "Research & Basic Sciences",
    "desc": "Researches quantum computers, sensors and secure communication.",
    "start": "Strong physics and maths; research degree.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "क्वांटम प्रौद्योगिकी शोधकर्ता",
+    "ur": "کوانٹم ٹیکنالوجی ریسرچر",
+    "gu": "ક્વૉન્ટમ ટેકનોલોજી સંશોધક"
+   }
   },
   {
    "id": "g-app-dev",
@@ -1666,7 +2906,12 @@
    "cat": "Engineering & Technology",
    "desc": "Builds apps for phones and tablets.",
    "start": "Learn a programming language and publish a simple app.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "मोबाइल ऐप डेवलपर",
+    "ur": "موبائل ایپ ڈیولپر",
+    "gu": "મોબાઇલ એપ ડેવલપર"
+   }
   },
   {
    "id": "g-tech-writer",
@@ -1674,7 +2919,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Explains complex products in simple words, or studies how users behave.",
    "start": "Clear writing, curiosity and basic tech or psychology.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "तकनीकी लेखक / यूएक्स शोधकर्ता",
+    "ur": "تکنیکی مصنف / یو ایکس ریسرچر",
+    "gu": "ટેકનિકલ લેખક / UX સંશોધક"
+   }
   },
   {
    "id": "g-iot",
@@ -1682,7 +2932,12 @@
    "cat": "Engineering & Technology",
    "desc": "Builds small connected devices such as smart meters and sensors.",
    "start": "Learn electronics and a small-board such as Arduino.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "IoT / एंबेडेड सिस्टम इंजीनियर",
+    "ur": "IoT / ایمبیڈڈ سسٹمز انجینئر",
+    "gu": "IoT / એમ્બેડેડ સિસ્ટમ્સ એન્જિનિયર"
+   }
   },
   {
    "id": "g-writer",
@@ -1690,7 +2945,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Writes books, scripts or advertisements.",
    "start": "Read widely, write daily and build a portfolio.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "लेखक / पटकथा लेखक / कॉपीराइटर",
+    "ur": "مصنف / اسکرین رائٹر / کاپی رائٹر",
+    "gu": "લેખક / સ્ક્રીનરાઇટર / કોપીરાઇટર"
+   }
   },
   {
    "id": "g-rj",
@@ -1698,7 +2958,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Presents shows and news on radio, TV and online.",
    "start": "Clear speech, general knowledge and voice practice; mass-communication courses.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "रेडियो जॉकी / न्यूज़ एंकर / प्रस्तुतकर्ता",
+    "ur": "ریڈیو جوکی / نیوز اینکر / پیش کار",
+    "gu": "રેડિયો જોકી / ન્યૂઝ એન્કર / પ્રસ્તુતકર્તા"
+   }
   },
   {
    "id": "g-film",
@@ -1706,7 +2971,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Directs films or shoots them with cameras and lights.",
    "start": "Make short films; study a film institute course.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "फिल्म निर्देशक / छायाकार",
+    "ur": "فلم ڈائریکٹر / سینماٹوگرافر",
+    "gu": "ફિલ્મ નિર્દેશક / સિનેમેટોગ્રાફર"
+   }
   },
   {
    "id": "g-music",
@@ -1714,7 +2984,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Performs, composes or teaches music.",
    "start": "Train with a teacher, practise daily, and learn recording basics.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "संगीतकार / संगीत शिक्षक",
+    "ur": "موسیقار / موسیقی کا استاد",
+    "gu": "સંગીતકાર / સંગીત શિક્ષક"
+   }
   },
   {
    "id": "g-dance",
@@ -1722,7 +2997,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Performs and designs dance for stage, film and teaching.",
    "start": "Train in a form and learn anatomy and fitness basics.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "नर्तक / नृत्य निर्देशक",
+    "ur": "رقاص / کوریوگرافر",
+    "gu": "નૃત્યકાર / કોરિયોગ્રાફર"
+   }
   },
   {
    "id": "g-artist",
@@ -1730,7 +3010,12 @@
    "cat": "Design, Media & Communication",
    "desc": "Creates pictures for books, news, games and galleries.",
    "start": "Draw daily and build a portfolio; fine-arts or design courses.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "चित्रकार / कार्टूनिस्ट / ललित कलाकार",
+    "ur": "مصور / کارٹونسٹ / فائن آرٹسٹ",
+    "gu": "ચિત્રકાર / કાર્ટૂનિસ્ટ / ફાઇન આર્ટિસ્ટ"
+   }
   },
   {
    "id": "g-pe",
@@ -1738,7 +3023,12 @@
    "cat": "Sports",
    "desc": "Teaches sport and fitness and trains teams.",
    "start": "Degree in physical education and coaching certificates.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "शारीरिक शिक्षा शिक्षक / खेल कोच",
+    "ur": "جسمانی تعلیم کا استاد / کھیلوں کا کوچ",
+    "gu": "શારીરિક શિક્ષણ શિક્ષક / સ્પોર્ટ્સ કોચ"
+   }
   },
   {
    "id": "g-sports-an",
@@ -1746,7 +3036,12 @@
    "cat": "Sports",
    "desc": "Uses data and video to study players and teams.",
    "start": "Learn statistics and a sport in depth; try free match data.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "खेल विश्लेषक",
+    "ur": "کھیلوں کا تجزیہ کار",
+    "gu": "સ્પોર્ટ્સ વિશ્લેષક"
+   }
   },
   {
    "id": "g-referee",
@@ -1754,7 +3049,12 @@
    "cat": "Sports",
    "desc": "Applies rules and keeps games fair.",
    "start": "Learn the rules, gain match experience and take official courses.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "खेल रेफरी / अंपायर / मैच अधिकारी",
+    "ur": "کھیلوں کا ریفری / امپائر / میچ آفیشل",
+    "gu": "સ્પોર્ટ્સ રેફરી / અમ્પાયર / મેચ અધિકારી"
+   }
   },
   {
    "id": "g-plumber",
@@ -1762,7 +3062,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Installs and repairs water and gas pipes.",
    "start": "ITI or skill-course training.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "प्लंबर / पाइपफिटर",
+    "ur": "پلمبر / پائپ فٹر",
+    "gu": "પ્લમ્બર / પાઇપફિટર"
+   }
   },
   {
    "id": "g-carpenter",
@@ -1770,7 +3075,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Makes and fits wooden furniture and structures.",
    "start": "ITI or apprenticeship; learn measuring and drawing.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "बढ़ई / फर्नीचर निर्माता",
+    "ur": "بڑھئی / فرنیچر ساز",
+    "gu": "સુથાર / ફર્નિચર નિર્માતા"
+   }
   },
   {
    "id": "g-welder",
@@ -1778,7 +3088,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Joins metal parts for buildings, vehicles and machines.",
    "start": "ITI or skill-course training with safety certification.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "वेल्डर / फैब्रिकेटर",
+    "ur": "ویلڈر / فیبریکیٹر",
+    "gu": "વેલ્ડર / ફેબ્રિકેટર"
+   }
   },
   {
    "id": "g-auto",
@@ -1786,7 +3101,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Services and repairs cars and bikes.",
    "start": "ITI or diploma in automobile engineering.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "ऑटोमोबाइल तकनीशियन",
+    "ur": "آٹوموبائل ٹیکنیشن",
+    "gu": "ઓટોમોબાઇલ ટેકનિશિયન"
+   }
   },
   {
    "id": "g-lineman",
@@ -1794,7 +3114,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Installs and repairs power lines and transformers.",
    "start": "ITI electrical training with safety certification.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "इलेक्ट्रिकल लाइनमैन / पावर तकनीशियन",
+    "ur": "الیکٹریکل لائن مین / پاور ٹیکنیشن",
+    "gu": "ઇલેક્ટ્રિકલ લાઇનમેન / પાવર ટેકનિશિયન"
+   }
   },
   {
    "id": "g-mason",
@@ -1802,7 +3127,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Builds and supervises buildings and roads.",
    "start": "Skill training and site experience; a diploma opens supervisor roles.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "राजमिस्त्री / निर्माण पर्यवेक्षक",
+    "ur": "راج مستری / تعمیراتی نگران",
+    "gu": "કડિયો / બાંધકામ સુપરવાઇઝર"
+   }
   },
   {
    "id": "g-beauty",
@@ -1810,7 +3140,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Offers hair, skin and make-up services and often runs a salon.",
    "start": "Certified beauty course and a safe, hygienic practice.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "ब्यूटीशियन / हेयर स्टाइलिस्ट",
+    "ur": "بیوٹیشن / ہیئر اسٹائلسٹ",
+    "gu": "બ્યુટિશિયન / વાળ સ્ટાઇલિસ્ટ"
+   }
   },
   {
    "id": "g-tailor",
@@ -1818,7 +3153,12 @@
    "cat": "Skilled Trades & Vocational",
    "desc": "Cuts and stitches clothes, and often runs a boutique.",
    "start": "Practice, pattern-making and basic business skills.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "दर्ज़ी / वस्त्र निर्माता",
+    "ur": "درزی / لباس ساز",
+    "gu": "દરજી / કપડાં નિર્માતા"
+   }
   },
   {
    "id": "g-cabin",
@@ -1826,7 +3166,12 @@
    "cat": "Transport & Aviation",
    "desc": "Looks after passengers and safety on flights and at airports.",
    "start": "Communication, languages and fitness; airline or aviation-institute training.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "केबिन क्रू / हवाई अड्डा सेवाएं",
+    "ur": "کیبن کریو / ایئرپورٹ سروسز",
+    "gu": "કેબિન ક્રૂ / એરપોર્ટ સેવાઓ"
+   }
   },
   {
    "id": "g-hotel",
@@ -1834,7 +3179,12 @@
    "cat": "Hospitality, Tourism, Sports & Entrepreneurship",
    "desc": "Runs hotels, resorts and restaurants.",
    "start": "Hotel-management diploma or degree.",
-   "more": true
+   "more": true,
+   "i18n": {
+    "hi": "होटल प्रबंधक / आतिथ्य पेशेवर",
+    "ur": "ہوٹل منیجر / مہمان نوازی کا ماہر",
+    "gu": "હોટેલ મેનેજર / આતિથ્ય વ્યાવસાયિક"
+   }
   }
  ],
  "books": [
@@ -18564,6 +19914,2001 @@
      "activity": "Compare the modernisation of China and Japan on a timeline."
     }
    ]
+  },
+  {
+   "key": "6-hin",
+   "cls": 6,
+   "subject": "Hindi",
+   "book": "Hindi (Class 6) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "7-hin",
+   "cls": 7,
+   "subject": "Hindi",
+   "book": "Hindi (Class 7) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "8-hin",
+   "cls": 8,
+   "subject": "Hindi",
+   "book": "Hindi (Class 8) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "9-hin",
+   "cls": 9,
+   "subject": "Hindi",
+   "book": "Hindi (Class 9) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "10-hin",
+   "cls": 10,
+   "subject": "Hindi",
+   "book": "Hindi (Class 10) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "6-guj",
+   "cls": 6,
+   "subject": "Gujarati",
+   "book": "Gujarati (Class 6) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "7-guj",
+   "cls": 7,
+   "subject": "Gujarati",
+   "book": "Gujarati (Class 7) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "8-guj",
+   "cls": 8,
+   "subject": "Gujarati",
+   "book": "Gujarati (Class 8) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "9-guj",
+   "cls": 9,
+   "subject": "Gujarati",
+   "book": "Gujarati (Class 9) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "10-guj",
+   "cls": 10,
+   "subject": "Gujarati",
+   "book": "Gujarati (Class 10) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "6-urd",
+   "cls": 6,
+   "subject": "Urdu",
+   "book": "Urdu (Class 6) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "7-urd",
+   "cls": 7,
+   "subject": "Urdu",
+   "book": "Urdu (Class 7) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "8-urd",
+   "cls": 8,
+   "subject": "Urdu",
+   "book": "Urdu (Class 8) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "9-urd",
+   "cls": 9,
+   "subject": "Urdu",
+   "book": "Urdu (Class 9) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "10-urd",
+   "cls": 10,
+   "subject": "Urdu",
+   "book": "Urdu (Class 10) — language-skills overview",
+   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "sources": [
+    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Reading & Comprehension",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "sci-writer",
+       "t": "F"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short passage aloud and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "Grammar & Composition",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "co-sec",
+       "t": "F"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "sci-teacher",
+       "t": "F"
+      }
+     ],
+     "activity": "Write a short letter or application in the language, checking spelling and grammar."
+    },
+    {
+     "n": 3,
+     "title": "Poetry & Prose (Literature)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "F"
+      },
+      {
+       "c": "g-music",
+       "t": "F"
+      },
+      {
+       "c": "g-dance",
+       "t": "F"
+      },
+      {
+       "c": "g-film",
+       "t": "F"
+      }
+     ],
+     "activity": "Read a short poem or story and discuss what it means with classmates."
+    },
+    {
+     "n": 4,
+     "title": "Oral Expression & Creative Writing",
+     "links": [
+      {
+       "c": "g-rj",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "lawyer",
+       "t": "F"
+      },
+      {
+       "c": "psychol",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      }
+     ],
+     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
+    }
+   ],
+   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
   }
  ],
  "pending": [
