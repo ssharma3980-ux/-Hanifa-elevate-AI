@@ -19916,678 +19916,13 @@
    ]
   },
   {
-   "key": "6-hin",
-   "cls": 6,
-   "subject": "Hindi",
-   "book": "Hindi (Class 6) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
-   "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
-   ],
-   "chapters": [
-    {
-     "n": 1,
-     "title": "Reading & Comprehension",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "sci-writer",
-       "t": "F"
-      },
-      {
-       "c": "g-writer",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short passage aloud and summarise it in your own words."
-    },
-    {
-     "n": 2,
-     "title": "Grammar & Composition",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "g-writer",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "F"
-      },
-      {
-       "c": "co-sec",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      },
-      {
-       "c": "sci-teacher",
-       "t": "F"
-      }
-     ],
-     "activity": "Write a short letter or application in the language, checking spelling and grammar."
-    },
-    {
-     "n": 3,
-     "title": "Poetry & Prose (Literature)",
-     "links": [
-      {
-       "c": "historian",
-       "t": "F"
-      },
-      {
-       "c": "curator",
-       "t": "F"
-      },
-      {
-       "c": "g-music",
-       "t": "F"
-      },
-      {
-       "c": "g-dance",
-       "t": "F"
-      },
-      {
-       "c": "g-film",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short poem or story and discuss what it means with classmates."
-    },
-    {
-     "n": 4,
-     "title": "Oral Expression & Creative Writing",
-     "links": [
-      {
-       "c": "g-rj",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "diplomat",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "psychol",
-       "t": "F"
-      },
-      {
-       "c": "translator",
-       "t": "F"
-      }
-     ],
-     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
-    }
-   ],
-   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
-  },
-  {
-   "key": "7-hin",
-   "cls": 7,
-   "subject": "Hindi",
-   "book": "Hindi (Class 7) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
-   "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
-   ],
-   "chapters": [
-    {
-     "n": 1,
-     "title": "Reading & Comprehension",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "sci-writer",
-       "t": "F"
-      },
-      {
-       "c": "g-writer",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short passage aloud and summarise it in your own words."
-    },
-    {
-     "n": 2,
-     "title": "Grammar & Composition",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "g-writer",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "F"
-      },
-      {
-       "c": "co-sec",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      },
-      {
-       "c": "sci-teacher",
-       "t": "F"
-      }
-     ],
-     "activity": "Write a short letter or application in the language, checking spelling and grammar."
-    },
-    {
-     "n": 3,
-     "title": "Poetry & Prose (Literature)",
-     "links": [
-      {
-       "c": "historian",
-       "t": "F"
-      },
-      {
-       "c": "curator",
-       "t": "F"
-      },
-      {
-       "c": "g-music",
-       "t": "F"
-      },
-      {
-       "c": "g-dance",
-       "t": "F"
-      },
-      {
-       "c": "g-film",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short poem or story and discuss what it means with classmates."
-    },
-    {
-     "n": 4,
-     "title": "Oral Expression & Creative Writing",
-     "links": [
-      {
-       "c": "g-rj",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "diplomat",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "psychol",
-       "t": "F"
-      },
-      {
-       "c": "translator",
-       "t": "F"
-      }
-     ],
-     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
-    }
-   ],
-   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
-  },
-  {
-   "key": "8-hin",
-   "cls": 8,
-   "subject": "Hindi",
-   "book": "Hindi (Class 8) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
-   "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
-   ],
-   "chapters": [
-    {
-     "n": 1,
-     "title": "Reading & Comprehension",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "sci-writer",
-       "t": "F"
-      },
-      {
-       "c": "g-writer",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short passage aloud and summarise it in your own words."
-    },
-    {
-     "n": 2,
-     "title": "Grammar & Composition",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "g-writer",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "F"
-      },
-      {
-       "c": "co-sec",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      },
-      {
-       "c": "sci-teacher",
-       "t": "F"
-      }
-     ],
-     "activity": "Write a short letter or application in the language, checking spelling and grammar."
-    },
-    {
-     "n": 3,
-     "title": "Poetry & Prose (Literature)",
-     "links": [
-      {
-       "c": "historian",
-       "t": "F"
-      },
-      {
-       "c": "curator",
-       "t": "F"
-      },
-      {
-       "c": "g-music",
-       "t": "F"
-      },
-      {
-       "c": "g-dance",
-       "t": "F"
-      },
-      {
-       "c": "g-film",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short poem or story and discuss what it means with classmates."
-    },
-    {
-     "n": 4,
-     "title": "Oral Expression & Creative Writing",
-     "links": [
-      {
-       "c": "g-rj",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "diplomat",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "psychol",
-       "t": "F"
-      },
-      {
-       "c": "translator",
-       "t": "F"
-      }
-     ],
-     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
-    }
-   ],
-   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
-  },
-  {
-   "key": "9-hin",
-   "cls": 9,
-   "subject": "Hindi",
-   "book": "Hindi (Class 9) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
-   "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
-   ],
-   "chapters": [
-    {
-     "n": 1,
-     "title": "Reading & Comprehension",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "sci-writer",
-       "t": "F"
-      },
-      {
-       "c": "g-writer",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short passage aloud and summarise it in your own words."
-    },
-    {
-     "n": 2,
-     "title": "Grammar & Composition",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "g-writer",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "F"
-      },
-      {
-       "c": "co-sec",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      },
-      {
-       "c": "sci-teacher",
-       "t": "F"
-      }
-     ],
-     "activity": "Write a short letter or application in the language, checking spelling and grammar."
-    },
-    {
-     "n": 3,
-     "title": "Poetry & Prose (Literature)",
-     "links": [
-      {
-       "c": "historian",
-       "t": "F"
-      },
-      {
-       "c": "curator",
-       "t": "F"
-      },
-      {
-       "c": "g-music",
-       "t": "F"
-      },
-      {
-       "c": "g-dance",
-       "t": "F"
-      },
-      {
-       "c": "g-film",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short poem or story and discuss what it means with classmates."
-    },
-    {
-     "n": 4,
-     "title": "Oral Expression & Creative Writing",
-     "links": [
-      {
-       "c": "g-rj",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "diplomat",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "psychol",
-       "t": "F"
-      },
-      {
-       "c": "translator",
-       "t": "F"
-      }
-     ],
-     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
-    }
-   ],
-   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
-  },
-  {
-   "key": "10-hin",
-   "cls": 10,
-   "subject": "Hindi",
-   "book": "Hindi (Class 10) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
-   "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
-   ],
-   "chapters": [
-    {
-     "n": 1,
-     "title": "Reading & Comprehension",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "sci-writer",
-       "t": "F"
-      },
-      {
-       "c": "g-writer",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short passage aloud and summarise it in your own words."
-    },
-    {
-     "n": 2,
-     "title": "Grammar & Composition",
-     "links": [
-      {
-       "c": "translator",
-       "t": "D"
-      },
-      {
-       "c": "g-writer",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "F"
-      },
-      {
-       "c": "co-sec",
-       "t": "F"
-      },
-      {
-       "c": "civil-serv",
-       "t": "F"
-      },
-      {
-       "c": "sci-teacher",
-       "t": "F"
-      }
-     ],
-     "activity": "Write a short letter or application in the language, checking spelling and grammar."
-    },
-    {
-     "n": 3,
-     "title": "Poetry & Prose (Literature)",
-     "links": [
-      {
-       "c": "historian",
-       "t": "F"
-      },
-      {
-       "c": "curator",
-       "t": "F"
-      },
-      {
-       "c": "g-music",
-       "t": "F"
-      },
-      {
-       "c": "g-dance",
-       "t": "F"
-      },
-      {
-       "c": "g-film",
-       "t": "F"
-      }
-     ],
-     "activity": "Read a short poem or story and discuss what it means with classmates."
-    },
-    {
-     "n": 4,
-     "title": "Oral Expression & Creative Writing",
-     "links": [
-      {
-       "c": "g-rj",
-       "t": "D"
-      },
-      {
-       "c": "journalist",
-       "t": "D"
-      },
-      {
-       "c": "diplomat",
-       "t": "F"
-      },
-      {
-       "c": "lawyer",
-       "t": "F"
-      },
-      {
-       "c": "psychol",
-       "t": "F"
-      },
-      {
-       "c": "translator",
-       "t": "F"
-      }
-     ],
-     "activity": "Prepare and deliver a 2-minute talk or a short skit in the language."
-    }
-   ],
-   "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
-  },
-  {
    "key": "6-guj",
    "cls": 6,
    "subject": "Gujarati",
-   "book": "Gujarati (Class 6) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "book": "Gujarati — Dwitiya Bhasha (Class 6) — language-skills overview",
+   "status": "Skill-based overview, not a chapter list. Gujarati is NOT an NCERT publication: CBSE prescribes the state-board book 'Gujarati (Dwitiya Bhasha)', published by Gujarat Rajya Shala Pathya Pustak Mandal (Vidhyayan), Gandhinagar. Its exact chapter list for each class could not be confirmed here (CBSE curriculum PDFs list only a yearly exam subset of chapters/poems, not the full book, and the list changes periodically).",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "cbseacademic.nic.in CBSE curriculum documents (Gujarati Dwitiya Bhasha, Code 010/110), various years 2019-20 to 2026-27 — list only a partial, year-specific set of chapters/poems."
    ],
    "chapters": [
     {
@@ -20717,10 +20052,10 @@
    "key": "7-guj",
    "cls": 7,
    "subject": "Gujarati",
-   "book": "Gujarati (Class 7) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "book": "Gujarati — Dwitiya Bhasha (Class 7) — language-skills overview",
+   "status": "Skill-based overview, not a chapter list. Gujarati is NOT an NCERT publication: CBSE prescribes the state-board book 'Gujarati (Dwitiya Bhasha)', published by Gujarat Rajya Shala Pathya Pustak Mandal (Vidhyayan), Gandhinagar. Its exact chapter list for each class could not be confirmed here (CBSE curriculum PDFs list only a yearly exam subset of chapters/poems, not the full book, and the list changes periodically).",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "cbseacademic.nic.in CBSE curriculum documents (Gujarati Dwitiya Bhasha, Code 010/110), various years 2019-20 to 2026-27 — list only a partial, year-specific set of chapters/poems."
    ],
    "chapters": [
     {
@@ -20850,10 +20185,10 @@
    "key": "8-guj",
    "cls": 8,
    "subject": "Gujarati",
-   "book": "Gujarati (Class 8) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "book": "Gujarati — Dwitiya Bhasha (Class 8) — language-skills overview",
+   "status": "Skill-based overview, not a chapter list. Gujarati is NOT an NCERT publication: CBSE prescribes the state-board book 'Gujarati (Dwitiya Bhasha)', published by Gujarat Rajya Shala Pathya Pustak Mandal (Vidhyayan), Gandhinagar. Its exact chapter list for each class could not be confirmed here (CBSE curriculum PDFs list only a yearly exam subset of chapters/poems, not the full book, and the list changes periodically).",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "cbseacademic.nic.in CBSE curriculum documents (Gujarati Dwitiya Bhasha, Code 010/110), various years 2019-20 to 2026-27 — list only a partial, year-specific set of chapters/poems."
    ],
    "chapters": [
     {
@@ -20983,10 +20318,10 @@
    "key": "9-guj",
    "cls": 9,
    "subject": "Gujarati",
-   "book": "Gujarati (Class 9) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "book": "Gujarati — Dwitiya Bhasha (Class 9) — language-skills overview",
+   "status": "Skill-based overview, not a chapter list. Gujarati is NOT an NCERT publication: CBSE prescribes the state-board book 'Gujarati (Dwitiya Bhasha)', published by Gujarat Rajya Shala Pathya Pustak Mandal (Vidhyayan), Gandhinagar. Its exact chapter list for each class could not be confirmed here (CBSE curriculum PDFs list only a yearly exam subset of chapters/poems, not the full book, and the list changes periodically).",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "cbseacademic.nic.in CBSE curriculum documents (Gujarati Dwitiya Bhasha, Code 010/110), various years 2019-20 to 2026-27 — list only a partial, year-specific set of chapters/poems."
    ],
    "chapters": [
     {
@@ -21116,10 +20451,10 @@
    "key": "10-guj",
    "cls": 10,
    "subject": "Gujarati",
-   "book": "Gujarati (Class 10) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "book": "Gujarati — Dwitiya Bhasha (Class 10) — language-skills overview",
+   "status": "Skill-based overview, not a chapter list. Gujarati is NOT an NCERT publication: CBSE prescribes the state-board book 'Gujarati (Dwitiya Bhasha)', published by Gujarat Rajya Shala Pathya Pustak Mandal (Vidhyayan), Gandhinagar. Its exact chapter list for each class could not be confirmed here (CBSE curriculum PDFs list only a yearly exam subset of chapters/poems, not the full book, and the list changes periodically).",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "cbseacademic.nic.in CBSE curriculum documents (Gujarati Dwitiya Bhasha, Code 010/110), various years 2019-20 to 2026-27 — list only a partial, year-specific set of chapters/poems."
    ],
    "chapters": [
     {
@@ -21250,9 +20585,9 @@
    "cls": 6,
    "subject": "Urdu",
    "book": "Urdu (Class 6) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "status": "Skill-based overview, not a chapter list. NCERT does publish real Urdu-language textbooks for Class 6 (e.g. Apni Zaban/Apni Zuban, Guldasta, Jaan Pehchan, Door Pass for Class 6; Nawa-e-Urdu for Class 10), but complete, independently-verified chapter-title lists for all of them could not be compiled in this pass, so titles are not shown here to avoid guessing.",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "ciet.ncert.gov.in audio-book listings (book names and chapter counts only); secondary NCERT-book directories for book titles."
    ],
    "chapters": [
     {
@@ -21383,9 +20718,9 @@
    "cls": 7,
    "subject": "Urdu",
    "book": "Urdu (Class 7) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "status": "Skill-based overview, not a chapter list. NCERT does publish real Urdu-language textbooks for Class 7 (e.g. Apni Zaban/Apni Zuban, Guldasta, Jaan Pehchan, Door Pass for Class 6; Nawa-e-Urdu for Class 10), but complete, independently-verified chapter-title lists for all of them could not be compiled in this pass, so titles are not shown here to avoid guessing.",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "ciet.ncert.gov.in audio-book listings (book names and chapter counts only); secondary NCERT-book directories for book titles."
    ],
    "chapters": [
     {
@@ -21516,9 +20851,9 @@
    "cls": 8,
    "subject": "Urdu",
    "book": "Urdu (Class 8) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "status": "Skill-based overview, not a chapter list. NCERT does publish real Urdu-language textbooks for Class 8 (e.g. Apni Zaban/Apni Zuban, Guldasta, Jaan Pehchan, Door Pass for Class 6; Nawa-e-Urdu for Class 10), but complete, independently-verified chapter-title lists for all of them could not be compiled in this pass, so titles are not shown here to avoid guessing.",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "ciet.ncert.gov.in audio-book listings (book names and chapter counts only); secondary NCERT-book directories for book titles."
    ],
    "chapters": [
     {
@@ -21649,9 +20984,9 @@
    "cls": 9,
    "subject": "Urdu",
    "book": "Urdu (Class 9) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "status": "Skill-based overview, not a chapter list. NCERT does publish real Urdu-language textbooks for Class 9 (e.g. Apni Zaban/Apni Zuban, Guldasta, Jaan Pehchan, Door Pass for Class 6; Nawa-e-Urdu for Class 10), but complete, independently-verified chapter-title lists for all of them could not be compiled in this pass, so titles are not shown here to avoid guessing.",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "ciet.ncert.gov.in audio-book listings (book names and chapter counts only); secondary NCERT-book directories for book titles."
    ],
    "chapters": [
     {
@@ -21782,9 +21117,9 @@
    "cls": 10,
    "subject": "Urdu",
    "book": "Urdu (Class 10) — language-skills overview",
-   "status": "Skill-based overview, not matched to one official textbook's chapter numbers (titles vary by board/edition and were not verified here).",
+   "status": "Skill-based overview, not a chapter list. NCERT does publish real Urdu-language textbooks for Class 10 (e.g. Apni Zaban/Apni Zuban, Guldasta, Jaan Pehchan, Door Pass for Class 6; Nawa-e-Urdu for Class 10), but complete, independently-verified chapter-title lists for all of them could not be compiled in this pass, so titles are not shown here to avoid guessing.",
    "sources": [
-    "General NCERT/state-board Hindi, Gujarati and Urdu language curricula for Classes 6-10 (topic areas only)."
+    "ciet.ncert.gov.in audio-book listings (book names and chapter counts only); secondary NCERT-book directories for book titles."
    ],
    "chapters": [
     {
@@ -21909,6 +21244,2429 @@
     }
    ],
    "note": "Shows the kinds of careers that strong language, reading and writing skills lead to."
+  },
+  {
+   "key": "6-hin-vasant",
+   "cls": 6,
+   "subject": "Hindi",
+   "book": "Vasant Bhag 1 (Class 6)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "वह चिड़िया जो (Vah Chidiya Jo)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "बचपन (Bachpan)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 28,
+     "title": "गधा और सियार (Gadha Aur Siyaar)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "3 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "6-hin-durva",
+   "cls": 6,
+   "subject": "Hindi",
+   "book": "Durva Bhag 1 (Class 6)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "कलम (Kalam)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "किताब (Kitaab)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "घर (Ghar)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "पतंग (Patang)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "भालू (Bhaloo)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 6,
+     "title": "झरना (Jharna)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 7,
+     "title": "धनुष (Dhanush)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 8,
+     "title": "रुमाल (Rumaal)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 9,
+     "title": "कक्षा (Kaksha)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 10,
+     "title": "गुब्बारा (Gubbaara)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 11,
+     "title": "पर्वत (Parvat)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 12,
+     "title": "हमारा घर (Hamara Ghar)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 18,
+     "title": "ईश्वरचंद्र विद्यासागर (Eeshwarchandra Vidyasagar)",
+     "links": [
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "13 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "6-hin-balram",
+   "cls": 6,
+   "subject": "Hindi",
+   "book": "Bal Ram Katha (Class 6, supplementary)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "अवधपुरी में राम (Avadhpuri Mein Ram)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "जंगल और जनकपुर (Jangal Aur Janakpur)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "दो वरदान (Do Vardan)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "राम का वन-गमन (Ram Ka Van-Gaman)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "चित्रकूट में भरत (Chitrakoot Mein Bharat)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 6,
+     "title": "दंडक वन में दस वर्ष (Dandak Van Mein Das Varsh)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 7,
+     "title": "सोने का हिरन (Sone Ka Hiran)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 8,
+     "title": "सीता की खोज (Sita Ki Khoj)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 9,
+     "title": "राम और सुग्रीव (Ram Aur Sugreev)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 10,
+     "title": "लंका में हनुमान (Lanka Mein Hanuman)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 11,
+     "title": "लंका विजय (Lanka Vijay)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 12,
+     "title": "राम का राज्याभिषेक (Ram Ka Rajyabhishek)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "12 of 12 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "7-hin-vasant",
+   "cls": 7,
+   "subject": "Hindi",
+   "book": "Vasant Bhag 2 (Class 7)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "हम पंछी उन्मुक्त गगन के (Hum Panchhi Unmukt Gagan Ke)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "दादी माँ (Dadi Maa)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "हिमालय की बेटियाँ (Himalaya Ki Betiyan)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "कठपुतली (Kathputli)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "मिठाईवाला (Mithaiwala)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 10,
+     "title": "अपूर्व अनुभव (Apoorv Anubhav)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 12,
+     "title": "कंचा (Kancha)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 13,
+     "title": "एक तिनका (Ek Tinka)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 15,
+     "title": "नीलकंठ (Neelkanth)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 20,
+     "title": "विप्लव गायन (Viplav Gayan)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "10 of 20 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "7-hin-durva",
+   "cls": 7,
+   "subject": "Hindi",
+   "book": "Durva Bhag 2 (Class 7)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "चिड़िया और चुरुंगुन (Chidiya Aur Churungun)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "सबसे सुंदर लड़की (Sabse Sundar Ladki)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "मैं हूँ रोबोट (Main Hoon Robot)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "गुब्बारे पर चीता (Gubbare Par Cheetah)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "थोड़ी धरती पाऊँ (Thodi Dharti Paun)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 6,
+     "title": "गारो (Garo)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 15,
+     "title": "गीत (Geet)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 16,
+     "title": "मिट्टी की मूर्तियाँ (Mitti Ki Murtiyan)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 17,
+     "title": "मौत का पहाड़ (Maut Ka Pahad)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "9 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "8-hin-vasant",
+   "cls": 8,
+   "subject": "Hindi",
+   "book": "Vasant Bhag 3 (Class 8)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "ध्वनि (Dhwani)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "लाख की चूड़ियाँ (Lakh Ki Chudiyan)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "बस की यात्रा (Bus Ki Yatra)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "दीवानों की हस्ती (Deewano Ki Hasti)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 18,
+     "title": "टोपी (Topi)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "5 of 18 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "8-hin-durva",
+   "cls": 8,
+   "subject": "Hindi",
+   "book": "Durva Bhag 3 (Class 8)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "गुड़िया (Gudiya)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "दो गौरैया (Do Goraiya)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "चिट्ठियों में यूरोप (Chitthiyon Mein Europe)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "ओस (Os)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "4 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "8-hin-bharatkikhoj",
+   "cls": 8,
+   "subject": "Hindi",
+   "book": "Bharat Ki Khoj (Class 8, supplementary)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "अहमदनगर का किला (Ahmadnagar Ka Qila)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "तलाश (Talaash)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "सिंधु घाटी सभ्यता (Sindhu Ghati Sabhyata)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "युगों का दौर (Yugon Ka Daur)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "नयी समस्याएँ (Nayi Samasyaein)",
+     "links": [
+      {
+       "c": "historian",
+       "t": "D"
+      },
+      {
+       "c": "curator",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "diplomat",
+       "t": "F"
+      },
+      {
+       "c": "sst-teacher",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "5 of 9 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "9-hin-kritika",
+   "cls": 9,
+   "subject": "Hindi",
+   "book": "Kritika Bhag 1 (Class 9, Course A)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "इस जल प्रलय में (Is Jal Pralay Mein)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "मेरे संग की औरतें (Mere Sang Ki Aurtein)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "रीढ़ की हड्डी (Reedh Ki Haddi)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "माटी वाली (Maati Wali)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "किस तरह आख़िरकार मैं हिंदी में आया (Kis Tarah Aakhirkar Main Hindi Mein Aaya)",
+     "links": [
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "5 of 5 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "9-hin-sanchayan",
+   "cls": 9,
+   "subject": "Hindi",
+   "book": "Sanchayan Bhag 1 (Class 9, Course B)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "गिल्लू (Gillu)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "स्मृति (Smriti)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "कल्लू कुम्हार की उनाकोटी (Kallu Kumhar Ki Unakoti)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "मेरा छोटा-सा निजी पुस्तकालय (Mera Chhota-sa Niji Pustakalay)",
+     "links": [
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 5,
+     "title": "हामिद खाँ (Hamid Khan)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "5 of 5 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "10-hin-kritika",
+   "cls": 10,
+   "subject": "Hindi",
+   "book": "Kritika Bhag 2 (Class 10, Course A)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "माता का आँचल (Maata Ka Anchal)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "जॉर्ज पंचम की नाक (George Pancham Ki Naak)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "2 of 5 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "10-hin-kshitij",
+   "cls": 10,
+   "subject": "Hindi",
+   "book": "Kshitij Bhag 2 (Class 10, Course A)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 2,
+     "title": "तुलसीदास (Tulsidas — dohe)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "देव (Dev — kavitt/savaiyya)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 14,
+     "title": "कारतूस (Kartoos)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "3 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "10-hin-sanchayan",
+   "cls": 10,
+   "subject": "Hindi",
+   "book": "Sanchayan Bhag 2 (Class 10, Course B)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "हरिहर काका (Harihar Kaka)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "सपनों के-से दिन (Sapno Ke-se Din)",
+     "links": [
+      {
+       "c": "journalist",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "civil-serv",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "translator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "टोपी शुक्ला (Topi Shukla)",
+     "links": [
+      {
+       "c": "translator",
+       "t": "D"
+      },
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "historian",
+       "t": "F"
+      },
+      {
+       "c": "curator",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "3 of 3 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
+  },
+  {
+   "key": "10-hin-sparsh",
+   "cls": 10,
+   "subject": "Hindi",
+   "book": "Sparsh Bhag 2 (Class 10, Course B)",
+   "status": "Real NCERT chapter titles (partial list, cross-checked against 2-3 secondary sources each; not checked against ncert.nic.in directly).",
+   "sources": [
+    "vedantu.com, tiwariacademy.com, successcds.net, studiestoday.com, infinitylearn.com, careers360.com, aglasem.com NCERT/CBSE chapter listings."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "साखी — कबीर (Saakhi — Kabir)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 2,
+     "title": "पद — मीरा (Pad — Meera)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 3,
+     "title": "दोहे — बिहारी (Dohe — Bihari)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    },
+    {
+     "n": 4,
+     "title": "मनुष्यता — मैथिलीशरण गुप्त (Manushyata — Maithilisharan Gupt)",
+     "links": [
+      {
+       "c": "g-writer",
+       "t": "D"
+      },
+      {
+       "c": "g-music",
+       "t": "D"
+      },
+      {
+       "c": "translator",
+       "t": "F"
+      },
+      {
+       "c": "journalist",
+       "t": "F"
+      },
+      {
+       "c": "n-linguist",
+       "t": "E"
+      }
+     ],
+     "activity": "Read the chapter/poem aloud, discuss its theme, and summarise it in your own words."
+    }
+   ],
+   "note": "4 of 17 chapters in this book have titles confirmed here against secondary sources; the rest were not independently verified in this pass."
   }
  ],
  "pending": [
