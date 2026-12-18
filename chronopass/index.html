@@ -137,6 +137,28 @@ table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:6px;bor
 .small{font-size:.85rem;color:var(--dim)}
 a{color:#ffe27a}
 @media(max-width:520px){.m{grid-template-columns:110px 1fr 38px;font-size:.86rem}.g2.picg{grid-template-columns:1fr 1fr}.door{height:180px}}
+/* ===== visual upgrade: zone glow, depth, scenario cards, feedback polish ===== */
+@property --zc{syntax:'<color>';inherits:true;initial-value:#ff4fa3}
+html{transition:--zc .9s ease}
+body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(60% 45% at 50% -5%,var(--zc),transparent 72%);opacity:.22}
+.hero{position:relative;isolation:isolate}
+.portal{position:absolute;left:50%;top:-14px;width:min(340px,90vw);height:min(340px,90vw);transform:translateX(-50%);z-index:-1;pointer-events:none}
+.portal:before,.portal:after{content:"";position:absolute;inset:0;border-radius:50%}
+.portal:before{background:conic-gradient(from 0deg,#ff4fa3,#ffc94d,#2fe3c8,#6c8cff,#ff4fa3);filter:blur(44px);opacity:.42;animation:spin 12s linear infinite}
+.portal:after{inset:12%;border:2px dashed #ffffff3d;animation:spin 22s linear infinite reverse}
+.st{padding:12px 14px;border-radius:16px;background:#ffffff0d;border-left:4px solid var(--zc)}
+.glass{position:relative}
+.glass:before{content:"";position:absolute;left:14%;right:14%;top:0;height:1px;background:linear-gradient(90deg,transparent,#ffffffaa,transparent);pointer-events:none}
+.art{box-shadow:0 18px 40px #0007;border:1px solid #ffffff22}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.opt{position:relative;overflow:hidden}
+.opt:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff2b 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s;pointer-events:none}
+.opt:not([disabled]):hover:before{transform:translateX(120%)}
+.opt .e{filter:drop-shadow(0 4px 8px #0006)}
+:focus-visible{outline:3px solid #ffe27a;outline-offset:3px}
+.tabs button.on{box-shadow:0 8px 22px #ff4fa355}
+.kbd{font:800 .72rem var(--f);color:var(--dim);opacity:.75;margin-top:6px;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media print{
  body{background:#fff!important;color:#111}#sky,#fx,.top,.noprint,.tabs{display:none!important}
  main{max-width:none;padding:0}.glass,.pp,.dd,.voice,.plan div,.stamp,.note{background:#fff!important;color:#111!important;box-shadow:none!important;border-color:#bbb!important;backdrop-filter:none}
@@ -276,7 +298,7 @@ const ZONES=[
 
 const S=[
 /* ---- prologue ---- */
-{id:'M0',z:'pro',type:'mood',say:'How was the time machine ride? 😄 One small question, just answer honestly…',t:'How is your mood today?',o:[['😢','Very sad'],['😕','Not quite okay'],['😐','So-so'],['🙂','Good'],['🤩','Awesome']],t2:'And how much energy do you have right now?',o2:[['🪫','Very tired'],['😴','A bit tired'],['🔋','Okay'],['⚡','Full of energy']]},
+{id:'M0',z:'pro',type:'mood',say:'The ride is over. Let us check in, honestly…',t:'You just stepped out of the time machine in 2040. The face that matches your mood right now:',o:[['😢','Very sad'],['😕','Not quite okay'],['😐','So-so'],['🙂','Good'],['🤩','Awesome']],t2:'Your time-machine battery shows your energy. The level that matches you right now:',o2:[['🪫','Very tired'],['😴','A bit tired'],['🔋','Okay'],['⚡','Full of energy']]},
 {id:'P1',z:'pro',type:'choice',grid:1,say:'Hi! I am Chippu, your buddy from 2040 🤖 First, let us decorate your home!',t:'Pick a big picture for your room wall in 2040:',o:[
 ['🔭','A starry sky and a telescope','hI3 O1','For your wall, you picked the starry sky and telescope picture'],
 ['🎨','A big, colourful painting','hA3 O2','For your wall, you picked the big colourful painting'],
@@ -291,157 +313,157 @@ const S=[
 ['🧪','Learn something new or do an experiment','O2 hI1','learning something new'],
 ['⚽','Sports, outings and fun with friends','E2 hE0.5','sports and fun']]},
 /* ---- heal ---- */
-{id:'H1',z:'heal',type:'choice',timer:15,say:'Quick! Two patients have arrived at once! ⏱️',t:'Two patients came in by ambulance: an elderly person who is gasping for breath, and a child with a small scratch on the hand who is crying loudly. What will you do first?',o:[
+{id:'H1',z:'heal',type:'choice',timer:15,say:'Quick! Two patients have arrived at once! ⏱️',t:'Two patients came in by ambulance: an elderly person who is gasping for breath, and a child with a small scratch on the hand who is crying loudly. Your move first:',o:[
 ['🫁','I will see the elderly person with breathing trouble first','C2 ST1 hI1','In the emergency, you chose the most serious patient (the elderly person with breathing trouble) first'],
 ['🧸','I will calm the crying child first','em2 A1 C-1','In the emergency, you chose to calm the crying child first — a big heart, but the serious patient kept waiting'],
 ['👨‍⚕️','I will ask the senior doctor and then decide','C1 ss1 sa1','In the emergency, you decided after asking the senior doctor','info'],
 ['🔢','Whoever came first, goes first','hC1 C-1','In the emergency, you chose the "first come, first served" rule']],
 to:['ST-1 C-1','The clock kept ticking and you could not make a decision in the emergency']},
-Q('Science',['Which organ pumps blood through the body of a patient?',['Lungs','Heart','Kidneys','Liver'],1],['Which blood cells fight infection?',['Red blood cells','Platelets','White blood cells','Plasma'],2],['Which hormone lowers blood sugar?',['Glucagon','Insulin','Adrenaline','Thyroxine'],1]),
-Q('Maths',['The doctor wrote: 5 ml of medicine, 3 times a day, for 4 days. How much medicine is needed in total?',['45 ml','60 ml','20 ml','12 ml'],1],['The dose is 10 mg per kg. The child weighs 18 kg. What is the total dose?',['28 mg','180 mg','1.8 mg','108 mg'],1],['A drip must give 600 ml of medicine in 5 hours. How many ml per minute?',['2 ml','1.2 ml','120 ml','3 ml'],0]),
-{id:'H4',z:'heal',type:'choice',mood:'sad',say:'Oops… the power went off for a moment and my wheel slipped on the wet floor… 😟',t:'In the dark, Chippu slipped, and the medicine tray you spent 10 minutes arranging fell and scattered on the floor! Chippu: "Sorry…" What will you say or do?',o:[
+Q('Science',['Monitor alarm! The patient’s blood is not circulating well. Pick the organ that pumps blood through the whole body:',['Lungs','Heart','Kidneys','Liver'],1],['A wound has turned red and hot. Pick the blood cells that rush in to fight the infection:',['Red blood cells','Platelets','White blood cells','Plasma'],2],['A patient’s blood sugar is too high. Pick the hormone that brings it down:',['Glucagon','Insulin','Adrenaline','Thyroxine'],1]),
+Q('Maths',['The doctor writes: 5 ml of medicine, 3 times a day, for 4 days. Work out the total medicine to prepare:',['45 ml','60 ml','20 ml','12 ml'],1],['The dose is 10 mg per kg, and the child weighs 18 kg. Calculate the total dose for this child:',['28 mg','180 mg','1.8 mg','108 mg'],1],['A drip must give 600 ml of medicine in 5 hours. Find the flow rate in ml per minute:',['2 ml','1.2 ml','120 ml','3 ml'],0]),
+{id:'H4',z:'heal',type:'choice',mood:'sad',say:'Oops… the power went off for a moment and my wheel slipped on the wet floor… 😟',t:'In the dark, Chippu slipped, and the medicine tray you spent 10 minutes arranging fell and scattered on the floor! Chippu: "Sorry…" Choose your reply:',o:[
 ['🤗','"No problem, Chippu. Let us arrange it again together."','sr2 ST2 A2 ss1','When Chippu dropped the medicine tray, you calmly said "No problem, let us arrange it again together"'],
 ['😠','"Chippu! How many times have I told you to move carefully!"','sr-2 ST-1 A-1','When Chippu dropped the tray, you scolded Chippu'],
 ['🙅','"Now you fix it yourself. I am not doing it again."','mo-2 sr-1 C-1','When the tray fell, you refused to do it again','quit'],
 ['⚡','"Let me quickly pick up the most important medicines first, the rest later."','C2 ST1 sr1','When the tray fell, you quickly picked up the most important medicines first']]},
-{id:'H5',z:'heal',type:'choice',say:'Shift over! Dr. Meera is writing in her diary ✍️',t:'Dr. Meera wrote: "Today in the emergency, I…" — how would you finish this sentence?',o:[
+{id:'H5',z:'heal',type:'choice',say:'Shift over! Dr. Meera is writing in her diary ✍️',t:'Dr. Meera wrote: "Today in the emergency, I…" — finish her sentence the way you really feel:',o:[
 ['😮‍💨','"…felt nervous, but I took a deep breath and calmed myself."','sa2 sr1 ST1','In the diary, you wrote that you felt nervous but calmed yourself — recognising a feeling and handling it'],
 ['😐','"…did not feel anything special. It was just work."','sa-1','In the diary, you wrote that you did not feel anything special'],
 ['😤','"…felt angry, because everyone was working too slowly."','sa1 sr-1 A-1','In the diary, you honestly wrote that you felt angry at how slowly everyone worked'],
 ['😊','"…felt very happy that I helped save a life."','sa1 mo1 hS1','In the diary, you wrote that helping someone made you very happy']]},
-Q('Science',['What is used to measure a fever?',['Barometer','Thermometer','Stethoscope','Microscope'],1],['How does malaria spread?',['Housefly','Female Anopheles mosquito','Dirty water','Air'],1],['Scurvy is caused by a lack of which vitamin?',['Vitamin A','Vitamin D','Vitamin C','Vitamin K'],2]),
+Q('Science',['A child feels hot, and the nurse reaches for the tool that measures fever. Pick it:',['Barometer','Thermometer','Stethoscope','Microscope'],1],['After the rains, a village reports malaria cases. Pick how the disease spreads:',['Housefly','Female Anopheles mosquito','Dirty water','Air'],1],['A sailor has bleeding gums and tired legs after months at sea. Pick the vitamin he is missing:',['Vitamin A','Vitamin D','Vitamin C','Vitamin K'],2]),
 /* ---- build ---- */
-{id:'SN1',z:'heal',type:'choice',mood:'sad',sup:1,say:'Today was a heavy day… 💭',t:'At the end of your shift, the condition of one patient shook you deeply. When you get home, who will you talk to first?',o:[
+{id:'SN1',z:'heal',type:'choice',mood:'sad',sup:1,say:'Today was a heavy day… 💭',t:'At the end of your shift, the condition of one patient shook you deeply. You walk home and pick who to talk to first:',o:[
 ['👩','My mother','sa1 ss1','After a hard day, you chose to talk to your mother first','sup:Mother'],
 ['👨','My father','sa1 ss1','After a hard day, you chose to talk to your father first','sup:Father'],
 ['🧑‍🤝‍🧑','A close friend','sa1 ss1','After a hard day, you chose to talk to a friend first','sup:Friend'],
 ['🧑‍🏫','A teacher or mentor','sa1 ss1','After a hard day, you chose to talk to a teacher/mentor first','sup:Teacher'],
 ['👵','Grandparents or brothers and sisters','sa1 ss1','After a hard day, you chose to talk to an elder in the family or a brother/sister first','sup:Family'],
 ['🔕','No one, I will keep it inside','sa-0.5 ss-1','After a hard day, you chose not to talk to anyone and keep it inside','sup:No one']]},
-{id:'B1',z:'build',type:'doors',say:'We need to buy steel for the bridge. Two doors, two deals! 🚪',t:'Which door will you open?',o:[
+{id:'B1',z:'build',type:'doors',say:'We need to buy steel for the bridge. Two doors, two deals! 🚪',t:'Pick the door you will open:',o:[
 ['🔩','Safe deal: good steel worth 50 coins, guaranteed','r-1','In the steel deal, you chose the safe, smaller reward'],
 ['💎','Lucky deal: half chance of super-steel worth 150 coins, half chance of nothing','r1','In the steel deal, you chose the risk of a big reward or nothing']]},
-{id:'B2',z:'build',type:'method',subj:'Maths',say:'The bridge pillars are numbered from 1 to 20 🔢',t:'You need to find the sum of all the numbers (1 to 20). How will you do it?',o:[
+{id:'B2',z:'build',type:'method',subj:'Maths',say:'The bridge pillars are numbered from 1 to 20 🔢',t:'You need to find the sum of all the numbers (1 to 20). Choose your method:',o:[
 ['🪜','I will add them one by one','step','You chose to add them one by one (step-by-step thinking)'],
 ['🔁','I will make pairs: 1+20, 2+19…','pattern','You chose to make pairs (pattern-spotting thinking)'],
 ['🧮','I will use the calculator of Chippu','tool','You chose the calculator method (using tools to get the job done)']],
-q:['So, what is the sum?',['200','210','220','190'],1]},
-Q('Maths',['The bridge is 120 m long. There is a pillar every 15 m, including at both ends. How many pillars are there in total?',['8','9','10','7'],1],['The bridge deck is 12 m long and 3.5 m wide. What is its area?',['42 m²','15.5 m²','36 m²','24 m²'],0],['A ramp rises 3 m and goes 4 m forward along the ground. What is the length of the ramp?',['7 m','5 m','6 m','12 m'],1]),
-Q('Science',['Which simple machine does a crane use to lift heavy loads?',['Pulley','Thermometer','Magnet','Lens'],0],['What is the SI unit of force?',['Joule','Watt','Newton','Pascal'],2],['How much work is done in lifting a 20 kg load 5 m up? (g = 10 m/s²)',['100 J','1000 J','200 J','25 J'],1]),
-{id:'B5',z:'build',type:'choice',mood:'sad',say:'A sudden gust of wind! I ran to catch the model… but my wheel slipped 😣',t:'Chippu raced to shield it from the gust, but a wheel slipped, and the robot model you spent 2 hours building fell and broke. Now what?',o:[
+q:['Chippu checks your total. The sum of all the pillar numbers is:',['200','210','220','190'],1]},
+Q('Maths',['The bridge is 120 m long, with a pillar every 15 m, including at both ends. Count the total pillars:',['8','9','10','7'],1],['The bridge deck is 12 m long and 3.5 m wide. Find its area for the paint order:',['42 m²','15.5 m²','36 m²','24 m²'],0],['A ramp rises 3 m and runs 4 m along the ground. Find the length of the slope:',['7 m','5 m','6 m','12 m'],1]),
+Q('Science',['A crane lifts a heavy beam using a wheel and a rope. Pick the simple machine it uses:',['Pulley','Thermometer','Magnet','Lens'],0],['An engineer writes a force in her report. Pick its SI unit:',['Joule','Watt','Newton','Pascal'],2],['A 20 kg load is lifted 5 m up (g = 10 m/s²). Calculate the work done:',['100 J','1000 J','200 J','25 J'],1]),
+{id:'B5',z:'build',type:'choice',mood:'sad',say:'A sudden gust of wind! I ran to catch the model… but my wheel slipped 😣',t:'Chippu raced to shield it from the gust, but a wheel slipped, and the robot model you spent 2 hours building fell and broke. Your response:',o:[
 ['🧘','Deep breath… "Let us build it again, even stronger this time!"','sr2 ST2 mo2 C1','When your robot model broke, you took a deep breath and decided to rebuild it even stronger'],
 ['📢','I will shout at Chippu','sr-2 ST-1 A-1','When your robot model broke, you shouted at Chippu'],
 ['😞','"Forget it, I cannot do this."','mo-2 ST-2','When your robot model broke, you said "I cannot do this" and gave up','quit'],
 ['🔍','First I will find where it was weak and improve the design','O2 C1 hI1 mo1 sr1','When your robot model broke, you first looked for the weak spot and improved the design']]},
-Q('Reasoning',['What comes next? 2, 4, 8, 16, ?',['18','24','32','30'],2],['A is taller than B. B is taller than C. Who is the shortest?',['A','B','C','Cannot be decided'],2],['If CAT = 3120 and DOG = 4157, then BAT = ?',['2120','2201','3120','2210'],0]),
-{id:'B7',z:'build',type:'choice',timer:20,say:'Deadline in one hour! The boss is calling… 📞',t:'If you skip the full nut-and-bolt check, you will save an hour and the bridge will look ready on time. What will you do?',o:[
+Q('Reasoning',['The bridge sensors record 2, 4, 8, 16… Predict the next reading:',['18','24','32','30'],2],['A is taller than B, and B is taller than C. Chippu wants the shortest worker up front. Pick the name:',['A','B','C','Cannot be decided'],2],['A secret site code: CAT = 3120 and DOG = 4157. Use the same code to decode BAT:',['2120','2201','3120','2210'],0]),
+{id:'B7',z:'build',type:'choice',timer:20,say:'Deadline in one hour! The boss is calling… 📞',t:'If you skip the full nut-and-bolt check, you will save an hour and the bridge will look ready on time. Your decision:',o:[
 ['⏩','Skip the check, time matters more','C-2 r1','On the bridge job, you took the shortcut of skipping the check to save time','shortcut'],
 ['🔧','I will do the full check, even if it makes me a little late','C2 ST1','On the bridge job, you did the full check even though it meant a delay'],
 ['👥','I will split the work in the team so the full check gets done quickly','C1 ss2 E1 hE1','On the bridge job, you split the work across the team and got the full check done — leadership'],
 ['❓','I will ask the chief engineer first','C1 sa1','On the bridge job, you first asked the chief engineer for advice','info']],
 to:['ST-1','The clock kept ticking and you got stuck on the deadline decision']},
-{id:'B8',z:'build',type:'choice',lie:1,say:'Tea break! ☕ Let us talk honestly for a moment…',t:'Chippu asks: "Tell me the truth, have you ever put off a task (like homework) until the very last minute?"',o:[
+{id:'B8',z:'build',type:'choice',lie:1,say:'Tea break! ☕ Let us talk honestly for a moment…',t:'Over tea, Chippu confesses: "I once left a whole report until the very last minute." Then it waits for your honest story about homework and tasks:',o:[
 ['🙋','Yes, sometimes I have','sa1','On the putting-off question, you honestly admitted that you sometimes delay tasks','honest'],
 ['😇','Never, not even once','','On the putting-off question, you said "never"','lie']]},
 /* ---- stage ---- */
-{id:'S1',z:'stage',type:'choice',say:'Only 2 minutes left before the pitch! How should we do it? 🎬',t:'You have to present your team idea to the company. What will you do?',o:[
+{id:'S1',z:'stage',type:'choice',say:'Only 2 minutes left before the pitch! How should we do it? 🎬',t:'You have to present your team idea to the company in 2 minutes. Choose your role:',o:[
 ['🙋','I will step forward and speak myself','E2 hE2','At pitch time, you chose to step forward and speak yourself'],
 ['🤝','I will send the best speaker in the team','A1 ss1 sa1','At pitch time, you sent the best speaker of the team — you understand your own strengths and those of others'],
 ['📊','I will explain with numbers and graphs','hI1 hC1 C1','In the pitch, you chose to make your point with numbers and graphs'],
 ['📖','I will begin with a story','O2 hA2 E1','In the pitch, you chose to begin with a story']]},
-Q('English',['Choose the correct sentence:',['She go to school daily.','She goes to school daily.','She going to school daily.','She gone to school daily.'],1],['Fill in the blank: "If I ___ you, I would practise daily."',['am','was','were','be'],2],['Figure of speech: "The classroom was a zoo."',['Simile','Metaphor','Personification','Alliteration'],1]),
-{id:'S3',z:'stage',type:'choice',say:'Oh no! In the middle of speaking… 😳',t:'While speaking on stage, you forget one of your lines. Everyone is watching. Finish the story — what happened next?',o:[
+Q('English',['Your class wall newsletter needs one perfect sentence. Pick the correct one:',['She go to school daily.','She goes to school daily.','She going to school daily.','She gone to school daily.'],1],['Fill in the blank: "If I ___ you, I would practise daily."',['am','was','were','be'],2],['Your teacher reads out: "The classroom was a zoo." Pick the figure of speech used:',['Simile','Metaphor','Personification','Alliteration'],1]),
+{id:'S3',z:'stage',type:'choice',say:'Oh no! In the middle of speaking… 😳',t:'While speaking on stage, you forget one of your lines. Everyone is watching. Finish the story:',o:[
 ['😊','I smiled and carried on in my own words','ST2 sr1 O1','When you forgot your line on stage, you smiled and carried on in your own words'],
 ['🚶','I stopped and quietly walked off the stage','ST-2 mo-1','When you forgot your line on stage, you chose a story where you left the stage','quit'],
 ['😄','I cracked a joke, everyone laughed, then I went on','E2 O1 ss1 ST1','When you forgot your line on stage, you saved the moment with a joke'],
 ['📄','I started reading from my paper','C1','When you forgot your line on stage, you managed by reading from your paper']]},
-Q('English',['Opposite of "brave":',['Bold','Coward','Strong','Happy'],1],['Choose the correctly spelt word:',['Neccessary','Necesary','Necessary','Necessery'],2],['Passive voice of "They built the bridge.":',['The bridge is built by them.','The bridge was built by them.','The bridge has been built.','They were building the bridge.'],1]),
-{id:'S3t',z:'stage',type:'text',kind:'story',say:'Your story, your words ✍️',t:'After forgetting your line on stage, what did you think and what did you do? Finish your story in 1–2 sentences:',ph:'I thought…'},
-{id:'S5',z:'stage',type:'choice',mood:'wow',say:'The pitch was a hit! 🎉 But… wait…',t:'After the applause, your teammate Rohan says in front of everyone: "This idea was actually mine!" — but the idea was yours. What do you do?',o:[
+Q('English',['Your speech needs the opposite of "brave". Pick the word:',['Bold','Coward','Strong','Happy'],1],['Your poster must be spelt perfectly. Pick the correctly spelt word:',['Neccessary','Necesary','Necessary','Necessery'],2],['Rewrite this line in the passive voice: "They built the bridge." Pick the correct version:',['The bridge is built by them.','The bridge was built by them.','The bridge has been built.','They were building the bridge.'],1]),
+{id:'S3t',z:'stage',type:'text',kind:'story',say:'Your story, your words ✍️',t:'Finish the story in 1–2 sentences: After forgetting your line on stage, I thought… and then I…',ph:'I thought…'},
+{id:'S5',z:'stage',type:'choice',mood:'wow',say:'The pitch was a hit! 🎉 But… wait…',t:'After the applause, your teammate Rohan says in front of everyone: "This idea was actually mine!" — but the idea was yours. Your move:',o:[
 ['😤','I will object right there on stage in front of everyone','sr-2 E1 ss-1','When Rohan took credit for your idea, you objected right there in front of everyone'],
 ['🗣️','I will talk to Rohan calmly in private later','sr2 ss2 ST1','When Rohan took credit, you chose to talk calmly in private later'],
 ['🤐','I will say nothing and just keep it to myself','sa-1 ss-1 E-1','When Rohan took credit, you said nothing and kept it inside'],
 ['📁','I will show my notes to the boss and tell the truth','C1 E1 hE1 sr1','When Rohan took credit, you told the boss the truth with proof (your notes)']]},
-Q('English',['Which word is a noun?',['Run','Happy','Teacher','Quickly'],2],['Closest meaning of "Confident":',['Self-assured','Nervous','Angry','Lazy'],0],['"Break the ice" means:',['To break something cold','To start a friendly conversation','To win a game','To stop talking'],1]),
-{id:'S7',z:'stage',type:'choice',say:'Another presentation tomorrow, but the team is in a mess 😬',t:'Two people in the team are not doing their part. What will you do?',o:[
+Q('English',['Your sentence needs a naming word. Pick the noun:',['Run','Happy','Teacher','Quickly'],2],['In your pitch you sound sure of yourself. Pick the word closest in meaning to "confident":',['Self-assured','Nervous','Angry','Lazy'],0],['"Break the ice" means:',['To break something cold','To start a friendly conversation','To win a game','To stop talking'],1]),
+{id:'S7',z:'stage',type:'choice',say:'Another presentation tomorrow, but the team is in a mess 😬',t:'Two teammates are not doing their part, and the presentation is tomorrow. Choose your plan:',o:[
 ['🗂️','I will divide the work, make a plan and follow up every day','E1 hE2 C1 ss1','When the team was in a mess, you made a plan, divided the work and followed up'],
 ['🦸','I will do all the work myself','C1 A-1 ss-1 mo1','When the team was in a mess, you decided to do all the work alone'],
 ['💬','First I will ask those two what the problem is','em2 ss2 A1','When the team was in a mess, you first asked those two what their problem was'],
 ['📣','I will complain about them to the boss','ss-1 hC1','When the team was in a mess, you chose to complain straight to the boss']]},
 /* ---- dil ---- */
-{id:'D1',z:'dil',type:'choice',mood:'sad',say:'Aarav is very quiet today… something is wrong 💭',t:'Your best friend Aarav has been quiet for many days. You find out that Aarav’s mother is ill and under treatment, and money is tight at home. Today you earned 500 coins from your 2040 job, enough to buy the gadget you have been waiting months for. What will you do?',o:[
+{id:'D1',z:'dil',type:'choice',mood:'sad',say:'Aarav is very quiet today… something is wrong 💭',t:'Your best friend Aarav has been quiet for many days. You find out that Aarav’s mother is ill and under treatment, and money is tight at home. Today you earned 500 coins from your 2040 job, enough to buy the gadget you have been waiting months for. Your choice:',o:[
 ['🎮','I will buy the gadget — I earned it with hard work','em-1 A-1','In the middle of Aarav’s difficult time, you chose to buy your gadget'],
 ['🫂','First I will go and sit with Aarav and listen','em2 ss2 A1','In Aarav’s difficult time, you first went to sit with Aarav and listened'],
 ['🪙','I will give some of my coins to help Aarav’s family','em2 A2 hS2','In Aarav’s difficult time, you gave some of your earned coins to help the family'],
 ['🧑‍🏫','I will tell the class teacher so that adults can help too','em1 sa1 C1 ss1','In Aarav’s difficult time, you wisely told an adult (the teacher)'],
 ['🚶','I will move on, it is a private matter','em-2 A-1','In Aarav’s difficult time, you chose to keep your distance and move on']],
 after:'A few weeks later… 🌈 Aarav’s mother is responding well to treatment, and the doctors say she is getting better. With friends by their side, Aarav is smiling again — and in this evening’s cricket match, Aarav hit two sixes in a row! 🏏 Chippu is dancing with joy!',dance:1},
-{id:'D1t',z:'dil',type:'text',kind:'em',say:'Shall we write a little message for Aarav? ✉️',t:'That day, when Aarav was so quiet, what message would you have sent on the phone? Write it in your own words:',ph:'For example: Aarav, I…'},
-{id:'D2',z:'dil',type:'choice',say:'Now a new fight in the cricket team! 🏏',t:'Two friends are fighting over who will be captain. Both are looking at you. What do you do?',o:[
+{id:'D1t',z:'dil',type:'text',kind:'em',say:'A small message for Aarav, in your own words ✉️',t:'That evening, you open your phone and start a message to Aarav. Write it in your own words:',ph:'For example: Aarav, I…'},
+{id:'D2',z:'dil',type:'choice',say:'Now a new fight in the cricket team! 🏏',t:'Two friends are fighting over who will be captain. Both are looking at you. Your response:',o:[
 ['🗳️','I will get everyone to vote','ss2 E1 C1 hE1','In the captain fight, you found a fair way by holding a vote'],
 ['🏆','Whoever plays better becomes captain','hC1','In the captain fight, you applied the rule "whoever plays better"'],
 ['🔄','Both can be captain for half the matches each','O1 A2 ss1','In the captain fight, you found a new solution by giving each of them half the matches'],
 ['🙈','I will stay out of it','ss-1 E-1','In the captain fight, you chose to stay out of it']]},
-Q('SST',['When did our Constitution come into force?',['15 August 1947','26 January 1950','2 October 1869','26 November 1949'],1],['The Right to Education (RTE) is for children of which age group?',['3–10 years','6–14 years','5–18 years','10–16 years'],1],['Which Article of the Constitution abolishes untouchability?',['Article 14','Article 17','Article 21','Article 32'],1]),
-Q('GK',['What is our national bird?',['Parrot','Peacock','Pigeon','Swan'],1],['Which Indian mission landed near the south pole of the Moon in 2023?',['Mangalyaan','Chandrayaan-2','Chandrayaan-3','Aditya-L1'],2],['Who is called the "Missile Man of India"?',['Vikram Sarabhai','Dr. A.P.J. Abdul Kalam','Homi Bhabha','C.V. Raman'],1]),
-{id:'V1',z:'dil',type:'choice',say:'Even in 2040 there are exams! 📝 (Yes, for grown-ups too 😅)',t:'In a certification exam, your friend quietly asks you for an answer. No one is watching. What do you do?',o:[
+Q('SST',['The museum guide says the Constitution came into force on one special day. Pick that date:',['15 August 1947','26 January 1950','2 October 1869','26 November 1949'],1],['A school notice promises free and compulsory education under RTE. Pick the age group it covers:',['3–10 years','6–14 years','5–18 years','10–16 years'],1],['Your class debate is on the Article that abolishes untouchability. Pick the correct Article:',['Article 14','Article 17','Article 21','Article 32'],1]),
+Q('GK',['At the Independence Day parade, a bird with a shining tail struts past. Pick our national bird:',['Parrot','Peacock','Pigeon','Swan'],1],['News alert: an Indian mission has landed near the Moon’s south pole. Pick the mission:',['Mangalyaan','Chandrayaan-2','Chandrayaan-3','Aditya-L1'],2],['A school quiz mentions the "Missile Man of India". Pick who it refers to:',['Vikram Sarabhai','Dr. A.P.J. Abdul Kalam','Homi Bhabha','C.V. Raman'],1]),
+{id:'V1',z:'dil',type:'choice',say:'Even in 2040 there are exams! 📝 (Yes, for grown-ups too 😅)',t:'In a certification exam, your friend quietly asks you for an answer. No one is watching. Your move:',o:[
 ['🙅','I will not tell, but after the exam I will explain that topic to my friend','vH2 vF2 vK1 C1','When your friend asked for an answer in the exam, you did not tell, but promised to explain it afterwards'],
 ['🤫','I will tell secretly, we are friends after all','vH-2 vF-2 vK1 A1','When your friend asked for an answer in the exam, you told it secretly'],
 ['🧑‍🏫','I will tell the teacher','vH1 vF1 vK-1','When your friend asked for an answer in the exam, you chose to tell the teacher'],
 ['😶','I will ignore it and keep writing my exam','vF1','When your friend asked for an answer in the exam, you ignored the request']]},
-{id:'D5',z:'dil',type:'choice',say:'Oh, look! Someone new is here 👀',t:'A new kid is sitting alone near your group and does not know anyone. What do you do?',o:[
+{id:'D5',z:'dil',type:'choice',say:'Oh, look! Someone new is here 👀',t:'A new kid is sitting alone near your group and does not know anyone. Your move:',o:[
 ['👋','I will go over, ask their name and invite them to play','em2 ss2 E1','You went over yourself and invited the new kid sitting alone to play with you'],
 ['🙂','I will smile, but stay with my own friends','em0.5','You smiled at the new kid, but stayed with your own friends'],
 ['🧑‍🏫','I will tell an adult that the new kid is alone','em1 C1','You told an adult that the new kid was alone'],
 ['🤷','They will make friends on their own','em-1','About the new kid, you thought "they will make friends on their own"']]},
-Q('SST',['Gandhiji led the Dandi March against which law?',['Salt Law','Tea tax','Land tax','Cloth tax'],0],['What is the capital of Gujarat?',['Ahmedabad','Surat','Gandhinagar','Vadodara'],2],['The Green Revolution mainly increased the production of which crop?',['Tea','Wheat','Cotton','Jute'],1]),
-{id:'D7',z:'dil',type:'choice',say:'The results are out! 🥈',t:'You came second in the city robot competition. What is the first thing that comes to your mind?',o:[
+Q('SST',['Gandhiji led the Dandi March in protest. Pick the law he was protesting against:',['Salt Law','Tea tax','Land tax','Cloth tax'],0],['Your train ticket is booked for Gujarat. Pick the state capital you will reach:',['Ahmedabad','Surat','Gandhinagar','Vadodara'],2],['Farmers in the Green Revolution doubled their harvest. Pick the crop that grew the most:',['Tea','Wheat','Cotton','Jute'],1]),
+{id:'D7',z:'dil',type:'choice',say:'The results are out! 🥈',t:'You came second in the city robot competition. The first thought that pops into your mind:',o:[
 ['🔥','"Next time I will come first — practice starts today!"','mo2 C1','On coming second, you immediately thought of starting to prepare for next time'],
 ['😊','"Second is great too, I am happy."','ST1 sa1','On coming second, you stayed satisfied and happy'],
 ['😒','"The judges did not look properly."','sa-1 sr-1','On coming second, you blamed the judges','blame'],
 ['😔','"I will not go to competitions any more."','mo-2 ST-1','On coming second, you thought of giving up competitions','quit']]},
 /* ---- rahasya ---- */
 {id:'R1',z:'raz',type:'conseq',say:'Wait! News has come in from the evening inspection… 📰'},
-{id:'R2',z:'raz',type:'choice',timer:15,say:'The safe has 3 clues, and the clock is ticking! ⏳',t:'You need to find the code of the safe. What is your first step?',o:[
+{id:'R2',z:'raz',type:'choice',timer:15,say:'The safe has 3 clues, and the clock is ticking! ⏳',t:'You need to find the code of the safe, and the clock is ticking. Your first step:',o:[
 ['🔎','First I will read all three clues carefully','C2 hI1','At the safe, you first read all three clues carefully','info'],
 ['🎲','I will make a quick guess and enter a code','r1 C-1','At the safe, you made a quick guess'],
 ['🤖','I will ask Chippu for a hint','ss1 sa1','At the safe, you asked Chippu for a hint','info']],
 to:['ST-1','Under the pressure of the clock, you could not decide your first step at the safe']},
-Q('Reasoning',['I am a 2-digit number. The sum of my digits is 9, and my tens digit is 1 more than my ones digit. Who am I?',['45','54','63','36'],1],['Which is the odd one out? 121, 144, 169, 196, 210',['144','169','196','210'],3],['The clock shows 3:15. What is the angle between the hour hand and the minute hand?',['0°','7.5°','15°','90°'],1]),
-Q('GK',['Which is the longest river in India?',['Yamuna','Ganga','Narmada','Godavari'],1],['The largest planet in the solar system?',['Earth','Saturn','Jupiter','Mars'],2],['Where is the headquarters of the United Nations (UN)?',['Geneva','New York','Paris','London'],1]),
-{id:'SN2',z:'raz',type:'choice',sup:1,say:'There is a magic "courage phone" in your pocket 📱',t:'While solving the mystery, something truly scares you. This phone can make only one call. Whom will you call?',o:[
+Q('Reasoning',['Clue: I am a 2-digit number. My digits add up to 9, and my tens digit is 1 more than my ones digit. Pick me:',['45','54','63','36'],1],['Sensors read 121, 144, 169, 196 and 210. Pick the odd one out:',['144','169','196','210'],3],['The control-room clock shows 3:15. Calculate the angle between the hour hand and the minute hand:',['0°','7.5°','15°','90°'],1]),
+Q('GK',['Your travel map shows many rivers. Pick the longest river in India:',['Yamuna','Ganga','Narmada','Godavari'],1],['A space-station screen shows all the planets. Pick the largest one:',['Earth','Saturn','Jupiter','Mars'],2],['Your delegate badge shows the UN. Pick the city where its headquarters is:',['Geneva','New York','Paris','London'],1]),
+{id:'SN2',z:'raz',type:'choice',sup:1,say:'There is a magic "courage phone" in your pocket 📱',t:'While solving the mystery, something truly scares you. This phone can make only one call. You dial:',o:[
 ['👩','My mother','ss1','In a scary moment, you chose to call your mother','sup:Mother'],
 ['👨','My father','ss1','In a scary moment, you chose to call your father','sup:Father'],
 ['🧑‍🤝‍🧑','A close friend','ss1','In a scary moment, you chose to call a friend','sup:Friend'],
 ['🧑‍🏫','A teacher','ss1','In a scary moment, you chose to call a teacher','sup:Teacher'],
 ['👵','Grandparents or a brother or sister','ss1','In a scary moment, you chose to call an elder in the family or a sibling','sup:Family'],
 ['🔕','No one, I will handle it myself','ss-1','In a scary moment, you chose to call no one and handle it yourself','sup:No one']]},
-{id:'R5',z:'raz',type:'doors',say:'The safe is open! There are two paths inside ✨',t:'Which path will you choose?',o:[
+{id:'R5',z:'raz',type:'doors',say:'The safe is open! There are two paths inside ✨',t:'Two glowing paths open up. Pick one:',o:[
 ['🪙','Sure path: 1 gold coin, guaranteed','r-1','At the treasure, you chose the guaranteed 1 coin'],
 ['👑','Mystery path: 5 gold coins 3 times out of 10, nothing the rest of the time','r1','At the treasure, you chose the path with a lower chance but a bigger reward']]},
-Q('Maths',['On a map, 1 cm = 5 km. What is the real distance for 7 cm on the map?',['12 km','35 km','30 km','57 km'],1],['An item costing ₹450 gets a 20% discount. What is the new price?',['₹360','₹430','₹400','₹350'],0],['Two dice are thrown together. What is the probability that their sum is 7?',['1/6','1/12','7/36','1/3'],0]),
-{id:'R6',z:'raz',type:'choice',say:'The last lock is very stubborn 🔒',t:'You have been trying to open the last lock for 30 minutes, and it will not open. What do you do?',o:[
+Q('Maths',['On a map, 1 cm = 5 km. Work out the real distance for 7 cm on the map:',['12 km','35 km','30 km','57 km'],1],['An item costing ₹450 gets a 20% discount. Find the new price:',['₹360','₹430','₹400','₹350'],0],['Two dice are thrown together. Find the probability that their sum is 7:',['1/6','1/12','7/36','1/3'],0]),
+{id:'R6',z:'raz',type:'choice',say:'The last lock is very stubborn 🔒',t:'You have been trying to open the last lock for 30 minutes, and it will not open. Your move:',o:[
 ['🧠','I will pause and think of a completely new way','O1 mo2 ST1 sr1','At the stubborn lock, you paused and thought of a new way'],
 ['🔨','I will smash the lock in anger','sr-2 r1','At the stubborn lock, you chose to smash it in anger'],
 ['🙋','I will ask someone for help','ss1 sa1','At the stubborn lock, you asked for help'],
 ['🏳️','I will give up, it is useless','mo-2','At the stubborn lock, you gave up','quit']]},
-{id:'R7',z:'raz',type:'choice',lie:1,say:'One more honest question, just between the two of us 🤫',t:'Chippu asks: "Have you ever felt angry with someone?"',o:[
+{id:'R7',z:'raz',type:'choice',lie:1,say:'One more honest moment, just between the two of us 🤫',t:'Chippu opens up: "Sometimes I get angry at my own wheels." Then it waits for your honest answer about yourself:',o:[
 ['🙋','Yes, sometimes I do','sa1','On the anger question, you honestly admitted that you sometimes feel angry','honest'],
 ['😇','Never, I never get angry','','On the anger question, you said "never"','lie']]},
 {id:'R8t',z:'raz',type:'text',kind:'voice',say:'And now, the most special part… 💫',t:'As the 2040 you, write one line to your present-day self in your own words — from the heart:',ph:'For example: Do not be afraid, because…'},
-{id:'R8',z:'raz',type:'choice',voice:1,mood:'wow',say:'The time machine is ready for the trip back… 🌀',t:'Before going back, the 2040 you wants to tell your present-day self one thing. What is it?',o:[
+{id:'R8',z:'raz',type:'choice',voice:1,mood:'wow',say:'The time machine is ready for the trip back… 🌀',t:'Before going back, the 2040 you has one message for your present-day self. Choose it:',o:[
 ['🦁','"Do not be afraid, keep trying."','ST1 mo1','',''],
 ['💛','"Take care of others, that is the greatest strength."','A1 em1','',''],
 ['❓','"Keep asking questions, never lose your curiosity."','O1 hI0.5','',''],
 ['🎯','"With hard work and discipline, you will achieve everything."','C1 mo1','',''],
 ['📣','"Learn to speak your mind openly."','E1 sa1','','']]}
 ];
-const CONSEQ={shortcut:{t:'The evening inspection found a loose bolt on the bridge — from the very check that was skipped in the morning! The team is asking what happened. What will you say?',o:[
+const CONSEQ={shortcut:{t:'The evening inspection found a loose bolt on the bridge — from the very check that was skipped in the morning! The team is asking what happened. Your reply:',o:[
 ['🙋','"It was my mistake, I skipped the check. Let us fix it right now."','C2 sa2 ST1','The morning shortcut showed its effect in the evening, and you openly admitted your mistake and fixed it','own'],
 ['👉','"The bolt from the supplier was faulty."','sa-2 C-1','When the effect of the morning shortcut showed, you put the blame on the supplier','blame'],
 ['🤫','I will quietly fix it and tell no one','C1 sa-1','When the effect of the morning shortcut showed, you quietly fixed it but did not tell anyone','hide'],
 ['🤷','"What can I do, the others will handle it."','C-2 mo-1','When the effect of the morning shortcut showed, you left the responsibility to others','blame']]},
-safe:{t:'In the evening inspection, your part was perfect! 👏 But a colleague from the other team took a shortcut, and a loose bolt was found there. Your colleague is panicking. What do you do?',o:[
+safe:{t:'In the evening inspection, your part was perfect! 👏 But a colleague from the other team took a shortcut, and a loose bolt was found there. Your colleague is panicking. Your move:',o:[
 ['🤝','I will work with them and get it fixed right away','em1 ss2 A1','When the other team made a mistake, you worked with your colleague to get it fixed','own'],
 ['😤','I will tell them off in front of everyone, saying I did my part right','sr-1 A-1','When the other team made a mistake, you told off your colleague in front of everyone'],
 ['📋','I will tell the boss so that it does not happen again','C1 hC1','When the other team made a mistake, you told the boss so that things improve'],
@@ -465,17 +487,17 @@ const KEY='by-results-v1';
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}};
 const saveAll=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
 
-function newState(name,cls){const lv=cls<=8?1:cls<=10?2:3;return {name,cls,lv,i:0,ans:[],rate:{},start:Date.now(),qi:{}}}
+function newState(name,cls){const lv=cls<=8?1:cls<=10?2:3;return {name,cls,lv,lv0:lv,i:0,ans:[],rate:{},start:Date.now(),qi:{}}}
 
 /* ---------------- screens ---------------- */
 function home(){WARP=0;document.documentElement.style.setProperty('--zc','#ff4fa3');const prev=load();
-app.innerHTML=`<section class="scr hero">${bot('happy')}
+app.innerHTML=`<section class="scr hero"><div class="portal" aria-hidden="true"></div>${bot('happy')}
 <h1>ChronoPass 2040</h1><p>A time machine will take you to 2040, where you will live one day of your future as a 25-year-old. Every choice is yours, every path is yours! 🚀</p>
 <div class="chips"><span class="chip">🏥 Healing</span><span class="chip">🏗️ Builder</span><span class="chip">🎤 Stage</span><span class="chip">💛 Heart</span><span class="chip">🔍 Mystery</span></div>
 <p class="small">⏱️ About 20–25 minutes · Classes 6 to 12 · At the end, your very own <b>Future Passport</b></p>
 <div class="row" style="justify-content:center;margin-top:14px"><button class="btn glow" id="go">🚀 Start the journey</button></div>
 <div class="row" style="justify-content:center;margin-top:12px">${prev.length?`<button class="btn ghost" id="mine">🛂 Past Passports (${prev.length})</button>`:''}<button class="btn ghost" id="tch">👩‍🏫 Teacher / Parent view</button></div>
-<div class="glass" style="margin-top:18px;text-align:left"><b>How does this journey work?</b><p class="small" style="margin-top:6px">Behind every choice in the story, well-known psychology frameworks are quietly at work: the <b>Big Five</b> personality model, <b>Goleman</b>’s Emotional Intelligence (EI) model and <b>Holland RIASEC</b> for careers. Questions from Maths, Science, English, Social Science, GK and Reasoning are also hidden inside the story. There is no right or wrong "personality" here — just choose as you really are.</p></div></section>`;
+<div class="glass" style="margin-top:18px;text-align:left"><b>How this journey works</b><p class="small" style="margin-top:6px">Behind every choice in the story, well-known psychology frameworks are quietly at work: the <b>Big Five</b> personality model, <b>Goleman</b>’s Emotional Intelligence (EI) model and <b>Holland RIASEC</b> for careers. Questions from Maths, Science, English, Social Science, GK and Reasoning are also hidden inside the story. There is no right or wrong "personality" here — just choose as you really are.</p></div></section>`;
 $('#go').onclick=()=>{sfx.tap();setup()};$('#tch').onclick=teacher;if($('#mine'))$('#mine').onclick=teacher}
 
 function setup(){app.innerHTML=`<section class="scr glass">${say('First, introduce yourself! Just your name and class — nothing else 😊')}
@@ -510,7 +532,7 @@ function zoneEnd(k,cb){const z=Z(k);setZC(k);
 app.innerHTML=`<section class="scr zi">${progress()}<div class="glass"><p class="zh" style="justify-content:center">${z.e} ${z.hn} complete!</p>
 <div class="badge"><svg viewBox="0 0 150 150"><defs><radialGradient id="bgd"><stop offset="0" stop-color="#fff6c4"/><stop offset=".6" stop-color="${z.c}"/><stop offset="1" stop-color="#5a1a5a"/></radialGradient></defs><polygon points="75,4 92,30 122,22 120,54 146,72 122,92 126,124 94,118 75,146 56,118 24,124 28,92 4,72 30,54 28,22 58,30" fill="url(#bgd)" stroke="#ffe27a" stroke-width="3"/><text x="75" y="92" font-size="48" text-anchor="middle">${z.badge}</text></svg></div>
 <h2 style="font-size:1.7rem">You earned the "${z.bn}" badge! 🏅</h2>
-<p style="margin-top:12px;font-weight:700">How much did you enjoy this zone?</p><div class="rate" id="rt">${['😴','😐','🙂','😃','🤩'].map((e,i)=>`<button data-v="${i+1}" aria-label="${i+1}">${e}</button>`).join('')}</div>
+<p style="margin-top:12px;font-weight:700">Rate how much you enjoyed this zone:</p><div class="rate" id="rt">${['😴','😐','🙂','😃','🤩'].map((e,i)=>`<button data-v="${i+1}" aria-label="${i+1}">${e}</button>`).join('')}</div>
 <p class="small" style="margin-top:6px">Be honest — this is how your career stamps are made.</p></div></section>`;
 sfx.win();confetti();document.querySelectorAll('#rt button').forEach(b=>b.onclick=()=>{ST0.rate[k]=+b.dataset.v;b.classList.add('on');sfx.tap();setTimeout(cb,450)})}
 
@@ -529,7 +551,7 @@ app.innerHTML=`<section class="scr">${curZone!=='pro'?progress():''}<div class="
 ${say(sayTxt,sc.mood||'happy')}${body}<div id="fbk"></div></div></section>`;
 if(sc.timer){let left=sc.timer*10;TIMER=setInterval(()=>{left--;const el=$('#tn'),c=$('#tc');if(!el){clearInterval(TIMER);return}el.textContent=Math.ceil(left/10);c.setAttribute('stroke-dashoffset',163.4*(1-left/(sc.timer*10)));if(left%10===0&&left<=50&&left>0)tone(880,.05,'square',.03);if(left<=0){clearInterval(TIMER);record(sc,-1,{to:1});feedback(sc,'⏰ Time is up! No problem — in real life too, the clock sometimes runs fast.','sad')}},100)}
 bind(sc)}
-const QSAY=['Let us do the maths this job needs 🧮','Time to use your brain a little 🧠','This mission needs one important fact 📡','Tell me, do you know this one? 😉'];
+const QSAY=['Let us do the maths this job needs 🧮','Time to use your brain a little 🧠','This mission needs one important fact 📡','Chippu flashes a challenge card. Crack it! 😉'];
 function quizSay(sc){return QSAY[(S.indexOf(sc))%QSAY.length]}
 function opts(sc){return `<div class="opts ${sc.grid?'g2 picg':''}">${sc.o.map((x,i)=>`<button class="opt ${sc.grid?'pic':''}" data-i="${i}"><span class="e">${x[0]}</span><span>${x[1]}</span></button>`).join('')}</div>`}
 function bind(sc){
@@ -540,7 +562,7 @@ if(sc.type==='mood'){const v={};['m1','m2'].forEach(id=>document.querySelectorAl
 document.querySelectorAll('.opt,.door').forEach(b=>b.onclick=()=>choose(sc,+b.dataset.i,b))}
 function lockOpts(){document.querySelectorAll('.opt,.door').forEach(b=>b.disabled=true)}
 function choose(sc,i,btn){clearInterval(TIMER);lockOpts();
-if(sc.type==='quiz'){const [,o,a]=sc.L[ST0.lv];const ok=i===a;record(sc,i,{ok});btn.classList.add(ok?'ok':'no');if(!ok)document.querySelectorAll('.opt')[a].classList.add('ok');ok?sfx.ok():sfx.no();
+if(sc.type==='quiz'){const [,o,a]=sc.L[ST0.lv];const ok=i===a;record(sc,i,{ok});ST0.lv=ok?Math.min(3,ST0.lv+1):Math.max(1,ST0.lv-1);btn.classList.add(ok?'ok':'no');if(!ok)document.querySelectorAll('.opt')[a].classList.add('ok');ok?sfx.ok():sfx.no();
 return feedback(sc,ok?['Absolutely right! 🌟','Wow, brilliant! ⚡','Spot on! 🎯'][Math.floor(Math.random()*3)]:`The correct answer was: <b>${esc(o[a])}</b>. No problem, keep learning! 💪`,ok?'happy':'sad')}
 if(sc.type==='method'){record(sc,i);btn.classList.add('pick');sfx.tap();const [q,o,a]=sc.q;
 const box=$('#fbk');box.innerHTML=`<div class="fb"><p class="st">${q}</p><div class="opts">${o.map((x,j)=>`<button class="opt" data-j="${j}"><span class="e">${['🅰','🅱','🅲','🅳'][j]}</span>${x}</button>`).join('')}</div></div>`;const t1=Date.now();
@@ -643,7 +665,7 @@ function analyse(st){
  const rushed=st.ans.filter(a=>a.len&&!a.to&&a.ms<Math.max(1500,a.len*18)).length;
  const rushedQ=st.ans.filter(a=>a.type==='quiz'&&a.ms<1800).length;
  const anger=['H4','B5','S5','R6'].map(id=>st.ans.find(a=>a.id===id)).filter(Boolean).map(a=>a.ev);
- return {v:1,name:st.name,cls:st.cls,lv:st.lv,date:new Date().toISOString().slice(0,10),mins:Math.round((Date.now()-st.start)/60000),
+ return {v:1,name:st.name,cls:st.cls,lv:st.lv0||st.lv,abil:st.lv,date:new Date().toISOString().slice(0,10),mins:Math.round((Date.now()-st.start)/60000),
   sc,hol,holSorted,subj,ev,cons,incons,lies,idealRate:Math.round(idealRate*100),med,info,froze,timedMs,quits,blames,r1:r1?{f:r1.f,ev:r1.ev}:null,shortcut,meth,riskN,
   doors:doors.map(a=>({id:a.id,i:a.i,win:a.win})),voice:voice?voice.txt:'',rank:rank?rank.ord.map(i=>S.find(s=>s.id==='P2').o[i][3]):[],wall:wall?wall.txt:'',rate:st.rate,care:care||care2,care2,supFlag,tx,persona,sup:st.ans.filter(a=>a.f&&a.f.startsWith('sup:')).map(a=>a.f.slice(4)),conf,rushed,rushedQ,anger,mood:st.mood||0,energy:st.energy||0,evAll:st.ans.filter(a=>a.ev).map(a=>a.ev)}}
 
@@ -743,7 +765,7 @@ function report(R,quiet){WARP=0;document.documentElement.style.setProperty('--zc
   <div class="sec"><h3>🔮 The voice of your inner self</h3><div class="voice">${voiceText(R)}</div>${R.voice?`<p class="small" style="margin-top:10px;text-align:center">The 2040 you said this to the you of today:</p><div class="quote">${esc(R.voice)}</div>`:''}${R.tx&&R.tx.voice&&R.tx.voice.txt?`<p class="small" style="text-align:center">And you wrote in your own words:</p><div class="quote" style="font-size:1.15rem">“${esc(R.tx.voice.txt)}”</div>`:''}</div>
   <div class="sec glass"><h3>🧭 Map of your personality and feelings</h3>${radar(R)}<p class="small" style="text-align:center">Big Five + Goleman EI · 0–100 (higher means "showed up more", not "a better person")</p></div>
   <div class="sec"><h3>📏 Full measurement</h3><p class="small">Every item on a 0–100 scale, with a confidence level (🔎) — how many different scenes showed the same thing.</p>${measures(R)}</div>
-  <div class="sec" hidden><h3>📚 Subject strengths</h3><div class="mt">${sub.map(([k,v])=>meter(SUBJ[k],v.p,v.p>=67?'#1fbf7a':v.p>=40?'#ffc94d':'#ff5d73')).join('')}</div><p class="small" style="margin-top:6px">These are signals based on ${sub.reduce((a,[,v])=>a+v.n,0)} questions inside the story (class level ${R.lv}), not a full exam.${strongSub.length?' Strong: '+strongSub.join(', ')+'.':''}${weakSub.length?' Needs practice: '+weakSub.join(', ')+'.':''}</p></div>
+  <div class="sec" hidden><h3>📚 Subject strengths</h3><div class="mt">${sub.map(([k,v])=>meter(SUBJ[k],v.p,v.p>=67?'#1fbf7a':v.p>=40?'#ffc94d':'#ff5d73')).join('')}</div><p class="small" style="margin-top:6px">These are signals based on ${sub.reduce((a,[,v])=>a+v.n,0)} questions inside the story (starting level ${R.lv}, ability level reached ${R.abil||R.lv}), not a full exam.${strongSub.length?' Strong: '+strongSub.join(', ')+'.':''}${weakSub.length?' Needs practice: '+weakSub.join(', ')+'.':''}</p></div>
   <div class="sec"><h3>🧩 Big Five personality — in depth</h3>${['O','C','E','A','ST'].map(k=>deep(R,k,B5)).join('')}</div>
   <div class="sec"><h3>💓 Emotional intelligence (Goleman) — in depth</h3>${['sa','sr','mo','em','ss'].map(k=>deep(R,k,EI)).join('')}</div>
   <div class="sec"><h3>🌟 Values — in depth</h3><p class="small">No religion or faith is measured here — only the values shared by every faith and culture.</p>${['vH','vK','vR','vF'].map(k=>deep(R,k,VAL)).join('')}</div>
@@ -811,6 +833,7 @@ if($('#csv'))$('#csv').onclick=()=>{const ks=['O','C','E','A','ST','sa','sr','mo
 if($('#clr'))$('#clr').onclick=()=>{if(confirm('Delete all Passports on this device?')){saveAll([]);teacher()}}}
 
 /* test hook: ?demo=auto plays random answers (for checking) */
+addEventListener('keydown',e=>{if(!/^[1-4]$/.test(e.key)||e.ctrlKey||e.metaKey||e.altKey)return;if(document.querySelector('#tm'))return;const b=[...document.querySelectorAll('.opt:not([disabled]),.door:not([disabled])')][+e.key-1];if(b)b.click()});
 home();
 </script>
 </body>
