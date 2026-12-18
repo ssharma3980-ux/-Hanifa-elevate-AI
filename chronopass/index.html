@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120726">
+<title>ChronoPass 2040 · Hanifa Elevate AI</title>
+<meta name="description" content="ChronoPass 2040: a time-travel story where a student lives one day of their future and gets a Future Passport report.">
+<link rel="icon" href="../logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg1:#0b0420;--bg2:#2a0b4a;--plum:#7A2E6C;--purple:#9C3587;--pink:#ff4fa3;--gold:#ffc94d;--teal:#2fe3c8;--blue:#6c8cff;--ink:#fff;--dim:#cbbfe0;--glass:rgba(255,255,255,.08);--gb:rgba(255,255,255,.18);--zc:#ff4fa3;--f:"Baloo 2","Nunito",system-ui,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(120% 90% at 50% 0%,#3a0f5c 0%,var(--bg2) 35%,var(--bg1) 100%) fixed;color:var(--ink);font:17px/1.5 var(--f);overflow-x:hidden}
+#sky{position:fixed;inset:0;z-index:0;pointer-events:none}
+#fx{position:fixed;inset:0;z-index:50;pointer-events:none}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:10px 14px;background:linear-gradient(180deg,#0b0420ee,#0b042000)}
+.top img{height:34px;border-radius:8px;background:#fff;padding:2px}
+.top .b{font-weight:800;line-height:1;font-size:1rem}.top .b small{display:block;font:600 .7rem var(--f);color:var(--dim)}
+.top .sp{flex:1}
+.ib{background:var(--glass);border:1px solid var(--gb);color:#fff;border-radius:999px;padding:6px 12px;font:700 .85rem var(--f);cursor:pointer;text-decoration:none}
+main{position:relative;z-index:2;max-width:760px;margin:0 auto;padding:6px 16px 90px}
+.scr{animation:in .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+h1,h2,h3{margin:0;line-height:1.15}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid var(--gb);border-radius:24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 60px #0007,inset 0 1px 0 #fff3;padding:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 26px;font:800 1.1rem var(--f);color:#2a0b2a;background:linear-gradient(135deg,#ffe27a,#ff9f43);box-shadow:0 10px 30px #ff9f4366,inset 0 -3px 0 #0002;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.96)}.btn.ghost{background:var(--glass);color:#fff;border:1px solid var(--gb);box-shadow:none}
+.btn.glow{animation:glow 2s infinite}@keyframes glow{50%{box-shadow:0 0 0 10px #ffc94d00,0 0 40px #ffc94d88}}
+.hero{text-align:center;padding:18px 0 6px}
+.hero h1{font-size:clamp(2.6rem,11vw,4.4rem);font-weight:800;background:linear-gradient(90deg,#ffe27a,#ff7ac6,#8ab4ff,#2fe3c8,#ffe27a);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite;filter:drop-shadow(0 4px 24px #ff7ac655)}
+@keyframes sh{to{background-position:300% 0}}
+.hero p{color:var(--dim);max-width:520px;margin:8px auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.chip{background:var(--glass);border:1px solid var(--gb);border-radius:999px;padding:5px 12px;font-weight:700;font-size:.9rem}
+/* robot */
+.bot{width:120px;height:140px;display:block;margin:0 auto;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 12px 24px #2fe3c855)}
+.bot.sm{width:70px;height:82px;margin:0}
+@keyframes float{50%{transform:translateY(-10px) rotate(-2deg)}}
+.bot .eye{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.bot .ant{animation:pulseA 1.4s infinite}@keyframes pulseA{50%{fill:#fff;r:7}}
+.bot .m{display:none}.bot[data-m=happy] .m-happy,.bot[data-m=sad] .m-sad,.bot[data-m=wow] .m-wow,.bot:not([data-m]) .m-happy{display:block}
+.bot.dance{animation:dance .5s ease-in-out 6}@keyframes dance{25%{transform:rotate(-14deg) translateY(-8px)}75%{transform:rotate(14deg) translateY(-8px)}}
+.say{display:flex;gap:10px;align-items:flex-end;margin:6px 0 12px}
+.bub{position:relative;background:#fff;color:#2a0b4a;border-radius:18px 18px 18px 4px;padding:10px 14px;font-weight:700;font-size:.98rem;box-shadow:0 8px 24px #0005;animation:pop .4s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+/* forms */
+label.f{display:block;font-weight:700;margin:12px 0 4px}
+input[type=text],select{width:100%;padding:13px 14px;border-radius:14px;border:1px solid var(--gb);background:#ffffff14;color:#fff;font:700 1.05rem var(--f)}
+select option{color:#2a0b4a}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-size:.95rem;color:var(--dim)}
+.ck input{width:22px;height:22px;accent-color:var(--pink);flex:none;margin-top:3px}
+/* progress */
+.prog{display:flex;gap:6px;align-items:center;justify-content:center;margin:4px 0 12px}
+.prog i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:#ffffff12;border:1px solid var(--gb);font-size:1rem;transition:.3s}
+.prog i.on{background:var(--zc);box-shadow:0 0 18px var(--zc);transform:scale(1.15)}.prog i.done{background:#ffffff30}
+.bar{height:6px;border-radius:9px;background:#ffffff18;overflow:hidden;margin-bottom:12px}.bar b{display:block;height:100%;background:linear-gradient(90deg,var(--zc),#ffe27a);transition:width .5s}
+/* scene */
+.zh{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--zc);font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
+.st{font-size:1.18rem;font-weight:700;margin:8px 0 4px}
+.sub{color:var(--dim);font-size:.95rem}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:14px 16px;border-radius:18px;border:1px solid var(--gb);background:linear-gradient(135deg,#ffffff16,#ffffff06);color:#fff;font:700 1.02rem var(--f);cursor:pointer;transition:.18s;animation:in .5s both}
+.opt:nth-child(2){animation-delay:.07s}.opt:nth-child(3){animation-delay:.14s}.opt:nth-child(4){animation-delay:.21s}.opt:nth-child(5){animation-delay:.28s}.opt:nth-child(6){animation-delay:.35s}
+.opt:hover{border-color:var(--zc);box-shadow:0 0 0 2px var(--zc) inset,0 8px 24px #0004;transform:translateY(-2px)}
+.opt .e{font-size:1.6rem;flex:none;width:40px;text-align:center}
+.opt.ok{background:linear-gradient(135deg,#1fbf7a,#0e8f5a)}.opt.no{background:linear-gradient(135deg,#ff5d73,#b8324a);opacity:.85}.opt.pick{box-shadow:0 0 0 3px #ffe27a inset}
+.opt[disabled]{cursor:default}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pic{flex-direction:column;text-align:center;padding:16px 10px}.pic .e{font-size:2.6rem;width:auto}
+.timer{position:relative;width:62px;height:62px;margin-left:auto}
+.timer svg{transform:rotate(-90deg)}.timer span{position:absolute;inset:0;display:grid;place-items:center;font-weight:800}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;perspective:900px}
+.door{position:relative;height:210px;border-radius:18px 18px 6px 6px;border:0;cursor:pointer;color:#fff;font:800 1rem var(--f);padding:14px;background:linear-gradient(180deg,#5a2a8a,#2a0b4a);box-shadow:inset 0 0 0 4px #ffffff22,0 14px 30px #0006;transition:.5s;transform-origin:left;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.door:before{content:"";position:absolute;right:16px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.door .big{font-size:2.8rem;position:absolute;top:22px;left:0;right:0;text-align:center}
+.door.b2{background:linear-gradient(180deg,#a0336f,#3a0b2a)}
+.door.open{transform:rotateY(-70deg);opacity:.4}
+.rank{display:grid;gap:8px;margin-top:12px}
+.rk{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;border:1px solid var(--gb);background:#ffffff10;color:#fff;font:700 1rem var(--f);cursor:pointer;text-align:left}
+.rk b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#ffffff18;flex:none}
+.rk.sel b{background:var(--zc);box-shadow:0 0 12px var(--zc)}
+.fb{margin-top:14px;padding:14px;border-radius:18px;background:#ffffff12;border:1px solid var(--gb);animation:in .4s}
+.next{margin-top:14px;display:flex;justify-content:flex-end}
+/* zone intro */
+.zi{text-align:center}
+.art{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;border-radius:22px}
+.zi h2{font-size:2.2rem;margin-top:10px;color:var(--zc);text-shadow:0 0 30px var(--zc)}
+.badge{width:150px;height:150px;margin:10px auto;position:relative;animation:flip 1.2s cubic-bezier(.2,.8,.2,1)}
+@keyframes flip{from{transform:rotateY(540deg) scale(.2);opacity:0}}
+.rate{display:flex;gap:6px;justify-content:center;margin-top:10px}.rate button{font-size:2.2rem;background:none;border:0;cursor:pointer;transition:.2s;filter:grayscale(.6)}.rate button:hover,.rate button.on{transform:scale(1.3);filter:none}
+/* time machine */
+#tm{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:radial-gradient(circle,#2b0b55 0%,#05010f 70%);overflow:hidden}
+#tm .rings{position:absolute;width:min(130vw,900px);height:min(130vw,900px)}
+#tm .r1{animation:spin 6s linear infinite}#tm .r2{animation:spin 9s linear infinite reverse}#tm .r3{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#tm .yr{position:relative;font:800 clamp(4rem,22vw,9rem)/1 var(--f);color:#fff;text-shadow:0 0 40px #8ab4ff,0 0 80px #ff7ac6;letter-spacing:.04em}
+#tm .msg{position:absolute;bottom:16%;left:0;right:0;text-align:center;font-size:clamp(1.3rem,5vw,2rem);font-weight:800;padding:0 20px;min-height:2em}
+#tm .skip{position:absolute;top:16px;right:16px}
+#tm .core{position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#9ad0ff 20%,#ff7ac688 45%,transparent 70%);animation:core 1.6s ease-in-out infinite}
+@keyframes core{50%{transform:scale(1.25);opacity:.7}}
+/* report */
+.pp{background:linear-gradient(160deg,#4b1550,#1d0636);border:2px solid #ffc94d66;border-radius:26px;padding:22px;position:relative;overflow:hidden}
+.pp:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff05 0 2px,transparent 2px 12px);pointer-events:none}
+.pph{display:flex;gap:14px;align-items:center}.pph img{width:56px;border-radius:12px;background:#fff;padding:3px}
+.pp .seal{font-size:.8rem;letter-spacing:.2em;color:var(--gold);font-weight:800}
+.persona{font-size:2rem;font-weight:800;background:linear-gradient(90deg,#ffe27a,#ff7ac6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.badges span{font-size:1.5rem;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#ffffff14;border:1px solid #ffc94d55}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
+.tabs button{flex:1;min-width:110px;padding:10px;border-radius:14px;border:1px solid var(--gb);background:#ffffff10;color:#fff;font:800 .95rem var(--f);cursor:pointer}.tabs button.on{background:linear-gradient(135deg,var(--pink),var(--purple));border-color:transparent}
+.sec{margin-top:16px}.sec h3{font-size:1.25rem;margin-bottom:8px;color:#ffe27a}
+.voice{font-size:1.08rem;line-height:1.7;background:linear-gradient(135deg,#ffffff14,#ffffff06);border-left:4px solid var(--pink);border-radius:14px;padding:14px 16px}
+.quote{font-size:1.3rem;font-weight:800;text-align:center;padding:12px;color:#ffe27a}
+.mt{display:grid;gap:10px}
+.m{display:grid;grid-template-columns:150px 1fr 44px;gap:10px;align-items:center;font-weight:700;font-size:.95rem}
+.m .tr{height:12px;border-radius:9px;background:#ffffff18;overflow:hidden}.m .tr b{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--c,#ff7ac6),#ffe27a);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.dd{border:1px solid var(--gb);border-radius:18px;padding:14px;background:#ffffff0c;margin-top:10px}
+.dd h4{margin:0 0 4px;font-size:1.08rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lvl{font-size:.75rem;padding:2px 10px;border-radius:999px;background:#ffffff20}
+.lvl.h{background:#1fbf7a}.lvl.m{background:#d89a1e}.lvl.l{background:#c2416a}
+.dd ul{margin:6px 0 0;padding-left:20px;color:var(--dim);font-size:.94rem}
+.dd p{margin:4px 0}
+.stamps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.stamp{border:3px dashed var(--c);border-radius:18px;padding:14px;text-align:center;transform:rotate(var(--r));animation:stampIn .7s cubic-bezier(.2,1.6,.4,1) both;background:#ffffff08}
+@keyframes stampIn{from{transform:scale(2.4) rotate(0);opacity:0}}
+.stamp .code{font-size:2rem;font-weight:800;color:var(--c)}
+.stamp a{color:#ffe27a}
+.plan{display:grid;gap:8px}.plan div{display:flex;gap:10px;padding:10px 12px;border-radius:14px;background:#ffffff0e}.plan b{color:#ffe27a;flex:none}
+.note{border-radius:14px;padding:12px 14px;background:#2fe3c81a;border:1px solid #2fe3c855;font-size:.93rem}
+.warn{background:#ffc94d1a;border-color:#ffc94d66}
+table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:6px;border-bottom:1px solid var(--gb);text-align:left}th{color:#ffe27a}
+.tw{overflow-x:auto}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.small{font-size:.85rem;color:var(--dim)}
+a{color:#ffe27a}
+@media(max-width:520px){.m{grid-template-columns:110px 1fr 38px;font-size:.86rem}.g2.picg{grid-template-columns:1fr 1fr}.door{height:180px}}
+@media print{
+ body{background:#fff!important;color:#111}#sky,#fx,.top,.noprint,.tabs{display:none!important}
+ main{max-width:none;padding:0}.glass,.pp,.dd,.voice,.plan div,.stamp,.note{background:#fff!important;color:#111!important;box-shadow:none!important;border-color:#bbb!important;backdrop-filter:none}
+ .persona,.hero h1{color:#7A2E6C!important;-webkit-text-fill-color:#7A2E6C}.sec h3,.pp .seal,.quote,.stamp .code{color:#7A2E6C!important}
+ .dd ul,.small,.sub{color:#333!important}.m .tr{background:#eee}.pane{display:block!important;break-inside:auto}.pane+.pane{break-before:page}
+ .stamp{transform:none;animation:none}
+}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas><canvas id="fx"></canvas>
+<div class="top noprint">
+ <a href="../#home" title="Hanifa Elevate AI"><img src="../logo.webp" alt="Hanifa School"></a>
+ <div class="b">ChronoPass 2040<small>Hanifa Elevate AI</small></div>
+ <div class="sp"></div>
+ <button class="ib" id="snd" aria-pressed="true">🔊</button>
+ <a class="ib" href="../#home">← Site</a>
+</div>
+<main id="app"></main>
+<script>
+/* =========================================================================
+   ChronoPass 2040 (formerly Bhavishya Yatra) · Hanifa Elevate AI
+   A story-based discovery test. All results stay in this browser only.
+   Scoring framework:
+    - Big Five (OCEAN): O Openness, C Conscientiousness, E Extraversion,
+      A Agreeableness, ST Emotional stability (inverse of Neuroticism)
+    - Goleman Emotional Intelligence: sa self-awareness, sr self-regulation,
+      mo motivation, em empathy, ss social skills
+    - Holland RIASEC interests: hR hI hA hS hE hC  -> career visa stamps
+    - r: risk style (a style, not a virtue)
+    - Subjects: Maths, Science, English, SST, GK, Reasoning (level-wise)
+   Every option carries weights + an evidence line used in the report.
+   ========================================================================= */
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const W=s=>{const o={};(s||'').trim().split(/\s+/).filter(Boolean).forEach(p=>{const m=p.match(/^([a-zA-Z]+)(-?\d+(?:\.\d+)?)$/);if(m)o[m[1]]=(o[m[1]]||0)+ +m[2]});return o};
+
+/* ---------------- sound ---------------- */
+let SOUND=true,AC=null;
+function tone(f=660,d=.12,type='sine',v=.08){if(!SOUND)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);const t=AC.currentTime;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.start(t);o.stop(t+d)}catch(e){}}
+const sfx={tap:()=>tone(720,.08,'triangle'),ok:()=>{tone(660,.1);setTimeout(()=>tone(990,.15),90)},no:()=>tone(220,.2,'sawtooth',.05),win:()=>[523,659,784,1046].forEach((f,i)=>setTimeout(()=>tone(f,.18,'triangle'),i*110)),warp:()=>{for(let i=0;i<14;i++)setTimeout(()=>tone(200+i*70,.12,'sine',.04),i*120)}};
+$('#snd').onclick=e=>{SOUND=!SOUND;e.currentTarget.textContent=SOUND?'🔊':'🔇';e.currentTarget.setAttribute('aria-pressed',SOUND)};
+
+/* ---------------- starfield ---------------- */
+const sky=$('#sky'),sx=sky.getContext('2d');let STARS=[],WARP=0;
+function sizeSky(){sky.width=innerWidth*devicePixelRatio;sky.height=innerHeight*devicePixelRatio;fx.width=sky.width;fx.height=sky.height}
+const fx=$('#fx'),fxc=fx.getContext('2d');
+function initStars(){sizeSky();STARS=Array.from({length:Math.min(220,innerWidth/4)},()=>({x:Math.random()-.5,y:Math.random()-.5,z:Math.random()*.9+.1,h:Math.random()<.2?'#ffb3e6':(Math.random()<.3?'#a9c8ff':'#fff')}))}
+function drawSky(){const w=sky.width,h=sky.height;sx.clearRect(0,0,w,h);const sp=.0006+WARP*.02;for(const s of STARS){const pz=s.z;s.z-=sp;if(s.z<=.02){s.z=1;s.x=Math.random()-.5;s.y=Math.random()-.5}const k=1/s.z,X=w/2+s.x*w*k*.6,Y=h/2+s.y*h*k*.6;const r=Math.max(.4,(1-s.z)*2.2)*devicePixelRatio;sx.strokeStyle=sx.fillStyle=s.h;sx.globalAlpha=Math.min(1,(1-s.z)*1.4);if(WARP>.05){const k0=1/pz,X0=w/2+s.x*w*k0*.6,Y0=h/2+s.y*h*k0*.6;sx.lineWidth=r;sx.beginPath();sx.moveTo(X0,Y0);sx.lineTo(X,Y);sx.stroke()}else{sx.beginPath();sx.arc(X,Y,r,0,7);sx.fill()}}sx.globalAlpha=1;requestAnimationFrame(drawSky)}
+addEventListener('resize',sizeSky);initStars();drawSky();
+
+/* ---------------- confetti ---------------- */
+let CONF=[];function confetti(n=140){const w=fx.width,h=fx.height;for(let i=0;i<n;i++)CONF.push({x:w/2,y:h*.35,vx:(Math.random()-.5)*18*devicePixelRatio,vy:(-Math.random()*16-4)*devicePixelRatio,s:(Math.random()*8+5)*devicePixelRatio,c:['#ffe27a','#ff7ac6','#8ab4ff','#2fe3c8','#ff9f43'][i%5],r:Math.random()*6,vr:Math.random()*.3-.15,l:160});if(CONF.length===n)stepConf()}
+function stepConf(){fxc.clearRect(0,0,fx.width,fx.height);CONF=CONF.filter(p=>p.l-->0);for(const p of CONF){p.vy+=.45*devicePixelRatio;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.r+=p.vr;fxc.save();fxc.translate(p.x,p.y);fxc.rotate(p.r);fxc.fillStyle=p.c;fxc.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);fxc.restore()}if(CONF.length)requestAnimationFrame(stepConf);else fxc.clearRect(0,0,fx.width,fx.height)}
+
+/* ---------------- robot Chippu ---------------- */
+function bot(mood='happy',cls=''){return `<svg class="bot ${cls}" data-m="${mood}" viewBox="0 0 120 140" aria-label="Chippu the robot">
+<defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c7ff"/></linearGradient><radialGradient id="scr"><stop offset="0" stop-color="#1a2a6a"/><stop offset="1" stop-color="#0a0f33"/></radialGradient></defs>
+<line x1="60" y1="8" x2="60" y2="26" stroke="#b9c7ff" stroke-width="4"/><circle class="ant" cx="60" cy="8" r="6" fill="#2fe3c8"/>
+<rect x="18" y="24" width="84" height="66" rx="24" fill="url(#bg1)"/><rect x="28" y="34" width="64" height="44" rx="16" fill="url(#scr)"/>
+<ellipse class="eye" cx="46" cy="52" rx="7" ry="9" fill="#2fe3c8"/><ellipse class="eye" cx="74" cy="52" rx="7" ry="9" fill="#2fe3c8"/>
+<path class="m m-happy" d="M48 66 Q60 76 72 66" stroke="#2fe3c8" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path class="m m-sad" d="M48 71 Q60 62 72 71" stroke="#8ab4ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle class="m m-wow" cx="60" cy="68" r="5" fill="#2fe3c8"/>
+<circle cx="34" cy="64" r="4" fill="#ff7ac6" opacity=".6"/><circle cx="86" cy="64" r="4" fill="#ff7ac6" opacity=".6"/>
+<rect x="34" y="92" width="52" height="32" rx="14" fill="url(#bg1)"/><circle cx="60" cy="108" r="7" fill="#ff7ac6"/>
+<rect x="8" y="96" width="20" height="10" rx="5" fill="#b9c7ff" transform="rotate(-25 18 101)"/><rect x="92" y="96" width="20" height="10" rx="5" fill="#b9c7ff" transform="rotate(25 102 101)"/>
+<ellipse cx="60" cy="134" rx="22" ry="4" fill="#2fe3c8" opacity=".35"/></svg>`}
+const say=(t,m='happy')=>`<div class="say">${bot(m,'sm')}<div class="bub">${t}</div></div>`;
+
+/* ---------------- zone art (inline SVG, animated) ---------------- */
+const ART={
+heal:`<svg class="art" viewBox="0 0 520 260"><defs><linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5f6a"/><stop offset="1" stop-color="#082a3a"/></linearGradient></defs><rect width="520" height="260" rx="22" fill="url(#h1)"/>
+<g opacity=".25" fill="#2fe3c8">${Array.from({length:12},(_,i)=>`<rect x="${20+i*42}" y="${180-((i*37)%60)}" width="30" height="${80+((i*37)%60)}"/>`).join('')}</g>
+<rect x="160" y="70" width="200" height="160" rx="10" fill="#e9fbff"/><rect x="235" y="40" width="50" height="50" rx="8" fill="#ff5d73"/><rect x="254" y="48" width="12" height="34" fill="#fff"/><rect x="243" y="59" width="34" height="12" fill="#fff"/>
+${[0,1,2].map(r=>[0,1,2,3].map(c=>`<rect x="${178+c*44}" y="${96+r*38}" width="30" height="24" rx="4" fill="#8be9ff"><animate attributeName="fill" values="#8be9ff;#ffe27a;#8be9ff" dur="${2+((r+c)%3)}s" repeatCount="indefinite"/></rect>`).join('')).join('')}
+<polyline points="20,40 90,40 105,20 120,62 135,10 150,40 500,40" fill="none" stroke="#2fe3c8" stroke-width="4" stroke-dasharray="600" stroke-dashoffset="600"><animate attributeName="stroke-dashoffset" values="600;0;-600" dur="2.4s" repeatCount="indefinite"/></polyline>
+<g><rect x="380" y="185" width="110" height="48" rx="10" fill="#fff"/><rect x="380" y="185" width="110" height="10" fill="#ff5d73"/><circle cx="405" cy="236" r="10" fill="#222"/><circle cx="465" cy="236" r="10" fill="#222"/><circle cx="470" cy="180" r="7" fill="#ff5d73"><animate attributeName="fill" values="#ff5d73;#6c8cff;#ff5d73" dur=".6s" repeatCount="indefinite"/></circle><animateTransform attributeName="transform" type="translate" values="60 0;0 0;0 0" dur="3s" repeatCount="indefinite"/></g></svg>`,
+build:`<svg class="art" viewBox="0 0 520 260"><defs><linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9f43"/><stop offset=".6" stop-color="#7a2e6c"/><stop offset="1" stop-color="#2a0b4a"/></linearGradient></defs><rect width="520" height="260" rx="22" fill="url(#b1)"/>
+<circle cx="420" cy="70" r="34" fill="#ffe27a" opacity=".9"/><rect y="200" width="520" height="60" fill="#1c3f7a"/><path d="M0 214 Q130 204 260 214 T520 214" stroke="#8ab4ff" stroke-width="3" fill="none" opacity=".5"><animate attributeName="d" values="M0 214 Q130 204 260 214 T520 214;M0 214 Q130 224 260 214 T520 214;M0 214 Q130 204 260 214 T520 214" dur="3s" repeatCount="indefinite"/></path>
+<path d="M40 190 Q260 60 480 190" stroke="#ffe27a" stroke-width="8" fill="none"/>${Array.from({length:11},(_,i)=>{const x=60+i*40,y=190-Math.sin(Math.PI*(x-40)/440)*130*0.95;return `<line x1="${x}" y1="${y}" x2="${x}" y2="190" stroke="#ffe27a" stroke-width="3"/>`}).join('')}
+<rect x="30" y="186" width="460" height="12" fill="#fff"/><rect x="40" y="198" width="14" height="40" fill="#ddd"/><rect x="466" y="198" width="14" height="40" fill="#ddd"/>
+<g><rect x="96" y="40" width="8" height="150" fill="#ffc94d"/><g><rect x="100" y="40" width="130" height="8" fill="#ffc94d"/><line x1="200" y1="48" x2="200" y2="110" stroke="#fff" stroke-width="2"/><rect x="186" y="110" width="28" height="18" fill="#ff7ac6"/><animateTransform attributeName="transform" type="rotate" values="-8 100 44;8 100 44;-8 100 44" dur="4s" repeatCount="indefinite"/></g></g></svg>`,
+stage:`<svg class="art" viewBox="0 0 520 260"><rect width="520" height="260" rx="22" fill="#1a0630"/><path d="M0 0 H70 Q60 130 0 260Z M520 0 H450 Q460 130 520 260Z" fill="#a0336f"/>
+<g opacity=".5"><polygon points="140,0 200,0 300,230 120,230" fill="#ffe27a"><animateTransform attributeName="transform" type="rotate" values="-10 170 0;10 170 0;-10 170 0" dur="5s" repeatCount="indefinite"/></polygon><polygon points="330,0 390,0 400,230 220,230" fill="#ff7ac6"><animateTransform attributeName="transform" type="rotate" values="10 360 0;-10 360 0;10 360 0" dur="6s" repeatCount="indefinite"/></polygon></g>
+<ellipse cx="260" cy="232" rx="210" ry="20" fill="#3a0b4a"/><rect x="254" y="140" width="10" height="90" fill="#ccc"/><rect x="246" y="120" width="26" height="36" rx="13" fill="#555"/><circle cx="259" cy="128" r="9" fill="#888"/>
+${Array.from({length:9},(_,i)=>`<circle cx="${50+i*52}" cy="256" r="18" fill="#0b0420"/>`).join('')}
+${Array.from({length:6},(_,i)=>`<text x="${80+i*70}" y="${60+(i%2)*30}" font-size="22" fill="#ffe27a">★<animate attributeName="opacity" values="0;1;0" dur="${1.5+i*.3}s" repeatCount="indefinite"/></text>`).join('')}</svg>`,
+dil:`<svg class="art" viewBox="0 0 520 260"><defs><linearGradient id="d1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ac6"/><stop offset="1" stop-color="#6c3a9c"/></linearGradient></defs><rect width="520" height="260" rx="22" fill="url(#d1)"/>
+<rect y="200" width="520" height="60" fill="#3a8a5a"/><circle cx="90" cy="120" r="50" fill="#2f7a4a"/><rect x="84" y="150" width="12" height="55" fill="#6b3a1a"/>
+<g><circle cx="220" cy="140" r="20" fill="#ffd2a8"/><rect x="200" y="160" width="40" height="45" rx="14" fill="#6c8cff"/></g><g><circle cx="300" cy="140" r="20" fill="#e8b48a"/><rect x="280" y="160" width="40" height="45" rx="14" fill="#ffc94d"/></g>
+<path d="M240 175 Q260 165 280 175" stroke="#ffd2a8" stroke-width="8" fill="none" stroke-linecap="round"/>
+${Array.from({length:7},(_,i)=>`<text x="${150+i*40}" y="120" font-size="${16+(i%3)*6}" fill="#fff">❤<animateTransform attributeName="transform" type="translate" values="0 0;${(i%2?8:-8)} -90" dur="${3+i*.4}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="${3+i*.4}s" repeatCount="indefinite"/></text>`).join('')}</svg>`,
+raz:`<svg class="art" viewBox="0 0 520 260"><rect width="520" height="260" rx="22" fill="#0b1a4a"/>
+<g opacity=".35" stroke="#6c8cff">${Array.from({length:12},(_,i)=>`<line x1="${i*45}" y1="0" x2="${i*45}" y2="260"/><line x1="0" y1="${i*24}" x2="520" y2="${i*24}"/>`).join('')}</g>
+<path d="M60 200 C120 120 180 220 240 150 S360 60 450 110" stroke="#ffe27a" stroke-width="4" stroke-dasharray="10 8" fill="none"/><text x="440" y="100" font-size="34">❌</text>
+<rect x="210" y="70" width="110" height="100" rx="14" fill="#2b3a7a" stroke="#ffc94d" stroke-width="4"/><circle cx="265" cy="120" r="26" fill="none" stroke="#ffc94d" stroke-width="5"/><line x1="265" y1="120" x2="265" y2="98" stroke="#ffc94d" stroke-width="5"><animateTransform attributeName="transform" type="rotate" values="0 265 120;360 265 120" dur="5s" repeatCount="indefinite"/></line>
+<g><circle cx="120" cy="90" r="34" fill="#8ab4ff33" stroke="#fff" stroke-width="6"/><line x1="144" y1="114" x2="180" y2="150" stroke="#fff" stroke-width="10" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;260 20;120 80;0 0" dur="7s" repeatCount="indefinite"/></g>
+${['?','7','∑','π','?'].map((c,i)=>`<text x="${40+i*100}" y="${40+(i%2)*190}" font-size="26" fill="#ff7ac6">${c}<animate attributeName="opacity" values=".2;1;.2" dur="${2+i*.5}s" repeatCount="indefinite"/></text>`).join('')}</svg>`};
+
+/* ---------------- frameworks ---------------- */
+const B5={O:['Openness','curious mind','💡'],C:['Conscientiousness','careful and organised','📋'],E:['Extraversion','outgoing energy','📣'],A:['Agreeableness','team spirit','🤝'],ST:['Emotional stability','calm under pressure','🧘']};
+const EI={sa:['Self-awareness','knowing your feelings','🪞'],sr:['Self-regulation (anger control)','staying in control','🌊'],mo:['Motivation (never giving up)','keep-going power','🔥'],em:['Empathy','feeling for others','💛'],ss:['Social skills','getting along with people','🗣️']};
+const HOL={hR:['R','Realistic','Hands-on learners: machines, building, tools','#ff9f43',['Civil / Mechanical Engineer','Robotics Technician','Pilot','Agriculture Scientist']],
+hI:['I','Investigative','Explorers: science, questions, experiments','#6c8cff',['Doctor','Scientist / Researcher','Data Scientist','Forensic Expert']],
+hA:['A','Artistic','Creators: art, design, stories','#ff7ac6',['Designer','Animator / Game Artist','Architect','Writer / Film-maker']],
+hS:['S','Social','Helpers: teaching, service, caring','#2fe3c8',['Teacher','Psychologist / Counsellor','Nurse / Physiotherapist','Social Worker']],
+hE:['E','Enterprising','Leaders: running a team, persuading, starting things','#ffc94d',['Entrepreneur','Lawyer','IAS / IPS Officer','Manager / Anchor']],
+hC:['C','Conventional','Organisers: data, rules, accuracy','#b98aff',['Chartered Accountant','Banker','Data Analyst','Pharmacist']]};
+const DESC={
+O:{h:'Your mind is open to new ideas, imagination and experiments.',m:'You try new things, but you also like familiar paths.',l:'You prefer familiar, proven paths.',kid:'Try something new every week: a new game, a new recipe, a video on a new topic.',par:'Do not brush off the unusual questions and new hobbies of your child; share one "new experience" together every week.'},
+C:{h:'You plan your work and do it carefully and responsibly.',m:'You do most work properly, but sometimes you rush or put things off.',l:'Taking a shortcut in a hurry or leaving work half-done comes easily to you.',kid:'Every night, make a short list of 3 tasks, and do the most important one first thing in the morning.',par:'Set a fixed daily study time and put a "checklist" on the wall; praise your child when it is done.'},
+E:{h:'You get energy from being with people, and you enjoy stepping forward to speak.',m:'You speak up when needed, and you can also work alone.',l:'You like to stay calm and think things through inside before acting — that is a strength too.',kid:'Once a week, ask a question in class or share your idea with someone.',par:'At the dinner table, ask your child to tell one story from the day; listen without interrupting.'},
+A:{h:'You are cooperative, kind-hearted and good at working together.',m:'You support others, but you also stand up for your own view.',l:'You focus more on your own goals; listening to others and learning from them will make you even stronger.',kid:'This week, in a group task, listen to the ideas of others first, then share yours.',par:'Let your child do household chores as a team with siblings/family.'},
+ST:{h:'You stay calm even under pressure and when things go wrong.',m:'Mostly you manage, but sudden trouble can shake you.',l:'When things go wrong or there is pressure, you quickly feel nervous or want to give up.',kid:'When you feel nervous: "breathe in for 4 counts, out for 4" — do it 5 times, then start the task.',par:'Before scolding a mistake, ask "What should we do now?"; set an example of staying calm at home yourself.'},
+sa:{h:'You can recognise your feelings and talk about them honestly.',m:'You understand your feelings to some extent.',l:'Putting your feelings into words is something you are still learning.',kid:'Every night before sleeping, write one line: "Today I felt ___ because ___".',par:'Ask "How did you feel?", and accept the answer without calling it right or wrong.'},
+sr:{h:'Even in moments of anger or irritation, you stay in control of yourself.',m:'You mostly manage, but sometimes irritation slips out.',l:'In moments of irritation or anger, you react quickly; practising to pause and think will help.',kid:'When you get angry, "Stop-Breathe-Think": count to 10, then speak.',par:'When your child is angry, do not get angry back; once things are calm, talk about what they could do next time.'},
+mo:{h:'Even when things get hard, you do not give up; you try again.',m:'You often try, but failing again and again can make you lose heart.',l:'When things get hard, you quickly feel like quitting; small goals will help you move forward.',kid:'Break one big task into 3 small parts, and put a ✔ when each part is done.',par:'Praise effort more than results: "You did not give up, that is great."'},
+em:{h:'You feel the pain of others and step forward to help.',m:'You care about others, but sometimes you get lost in your own work.',l:'Noticing how others feel is something you are still learning.',kid:'Every day, ask one person "Are you okay?" — and listen carefully.',par:'After a story/film, ask "How do you think that character felt?"'},
+ss:{h:'You know how to talk to people, settle arguments and build a team.',m:'You get along fine with people, and in some situations you could speak more openly.',l:'You tend to avoid or put off difficult conversations (disagreements, arguments); practise talking calmly.',kid:'When you disagree, start with "I think… because…", not with blame.',par:'Show how to settle disagreements calmly at home; include your child in decisions.'}};
+const SUBJ={Maths:'🔢 Maths',Science:'🔬 Science',English:'🔤 English',SST:'🌏 Social Science',GK:'🧠 GK',Reasoning:'🧩 Reasoning'};
+const SUBTIP={Maths:'15 minutes of mental maths daily: 10 questions (percentages, fractions, units). Solve the NCERT examples again.',Science:'After each chapter, make 5 "why?" questions and do a small experiment with things at home.',English:'Read 1 page of English daily, write 5 new words in a diary, and make 3 sentences out loud.',SST:'Read 1 news story from the newspaper daily and find the place on a map; make a timeline for the Constitution/history.',GK:'10 minutes of current affairs, 3 days a week; keep a "GK notebook".',Reasoning:'5 puzzles daily (series, coding, puzzles) — try them yourself first, then check the solution.'};
+
+/* ---------------- level questions ---------------- */
+const Q=(subj,l1,l2,l3)=>({type:'quiz',subj,L:{1:l1,2:l2,3:l3}});
+/* each level item: [question, options, answerIndex] */
+
+/* ---------------- STORY ---------------- */
+const ZONES=[
+{k:'pro',n:'Home in 2040',e:'🏠',c:'#8ab4ff'},
+{k:'heal',n:'Healing Zone',hn:'Healing Zone',e:'🏥',c:'#2fe3c8',badge:'🩺',bn:'Life Saver',hol:'hI1 hS1',art:'heal',intro:'8 AM. You are in the most modern hospital of 2040. Today, emergency duty is yours!'},
+{k:'build',n:'Builder Zone',hn:'Builder Zone',e:'🏗️',c:'#ffb03a',badge:'🛠️',bn:'Master Builder',hol:'hR2',art:'build',intro:'11 AM. A new city bridge is being built over the river, and today you are in charge of the design team.'},
+{k:'stage',n:'Stage Zone',hn:'Stage Zone',e:'🎤',c:'#ff4fa3',badge:'🌟',bn:'Stage Star',hol:'hE1 hA1',art:'stage',intro:'2 PM. Your team has to pitch its idea to a big company. The lights are ready!'},
+{k:'dil',n:'Heart Zone',hn:'Heart Zone',e:'💛',c:'#ff8fb1',badge:'💖',bn:'True Friend',hol:'hS2',art:'dil',intro:'5 PM. You have met your childhood friends in the park. But today, some things will touch your heart…'},
+{k:'raz',n:'Mystery Zone',hn:'Mystery Zone',e:'🔍',c:'#7f9cff',badge:'🗝️',bn:'Mystery Solver',hol:'hI1 hC1',art:'raz',intro:'8 PM. A mysterious safe has been found in the old city museum. The clues are waiting for you!'}];
+
+const S=[
+/* ---- prologue ---- */
+{id:'M0',z:'pro',type:'mood',say:'How was the time machine ride? 😄 One small question, just answer honestly…',t:'How is your mood today?',o:[['😢','Very sad'],['😕','Not quite okay'],['😐','So-so'],['🙂','Good'],['🤩','Awesome']],t2:'And how much energy do you have right now?',o2:[['🪫','Very tired'],['😴','A bit tired'],['🔋','Okay'],['⚡','Full of energy']]},
+{id:'P1',z:'pro',type:'choice',grid:1,say:'Hi! I am Chippu, your buddy from 2040 🤖 First, let us decorate your home!',t:'Pick a big picture for your room wall in 2040:',o:[
+['🔭','A starry sky and a telescope','hI3 O1','For your wall, you picked the starry sky and telescope picture'],
+['🎨','A big, colourful painting','hA3 O2','For your wall, you picked the big colourful painting'],
+['🤖','A workshop full of tools and robots','hR3 O1','For your wall, you picked the workshop full of tools and robots'],
+['👩‍🏫','People teaching village children','hS3 em1','For your wall, you picked the picture of people teaching children'],
+['🚀','Celebrating the launch of your own company','hE3 E1','For your wall, you picked the launch of your own company'],
+['📚','A neat library, everything in its place','hC3 C1','For your wall, you picked the neat library picture']]},
+{id:'P2',z:'pro',type:'rank',say:'After today, you have a holiday! 🎉',t:'Here are 5 things to do on your holiday. Tap them in the order you would do them (first = do it first):',o:[
+['🤝','Help a friend with their work','A2 em1 hS1','helping a friend on the holiday'],
+['📐','Finish your unfinished project','C2 mo1','your unfinished project'],
+['👨‍👩‍👧','Time with family','A1 sa1','time with family'],
+['🧪','Learn something new or do an experiment','O2 hI1','learning something new'],
+['⚽','Sports, outings and fun with friends','E2 hE0.5','sports and fun']]},
+/* ---- heal ---- */
+{id:'H1',z:'heal',type:'choice',timer:15,say:'Quick! Two patients have arrived at once! ⏱️',t:'Two patients came in by ambulance: an elderly person who is gasping for breath, and a child with a small scratch on the hand who is crying loudly. What will you do first?',o:[
+['🫁','I will see the elderly person with breathing trouble first','C2 ST1 hI1','In the emergency, you chose the most serious patient (the elderly person with breathing trouble) first'],
+['🧸','I will calm the crying child first','em2 A1 C-1','In the emergency, you chose to calm the crying child first — a big heart, but the serious patient kept waiting'],
+['👨‍⚕️','I will ask the senior doctor and then decide','C1 ss1 sa1','In the emergency, you decided after asking the senior doctor','info'],
+['🔢','Whoever came first, goes first','hC1 C-1','In the emergency, you chose the "first come, first served" rule']],
+to:['ST-1 C-1','The clock kept ticking and you could not make a decision in the emergency']},
+Q('Science',['Which organ pumps blood through the body of a patient?',['Lungs','Heart','Kidneys','Liver'],1],['Which blood cells fight infection?',['Red blood cells','Platelets','White blood cells','Plasma'],2],['Which hormone lowers blood sugar?',['Glucagon','Insulin','Adrenaline','Thyroxine'],1]),
+Q('Maths',['The doctor wrote: 5 ml of medicine, 3 times a day, for 4 days. How much medicine is needed in total?',['45 ml','60 ml','20 ml','12 ml'],1],['The dose is 10 mg per kg. The child weighs 18 kg. What is the total dose?',['28 mg','180 mg','1.8 mg','108 mg'],1],['A drip must give 600 ml of medicine in 5 hours. How many ml per minute?',['2 ml','1.2 ml','120 ml','3 ml'],0]),
+{id:'H4',z:'heal',type:'choice',mood:'sad',say:'Oops… the power went off for a moment and my wheel slipped on the wet floor… 😟',t:'In the dark, Chippu slipped, and the medicine tray you spent 10 minutes arranging fell and scattered on the floor! Chippu: "Sorry…" What will you say or do?',o:[
+['🤗','"No problem, Chippu. Let us arrange it again together."','sr2 ST2 A2 ss1','When Chippu dropped the medicine tray, you calmly said "No problem, let us arrange it again together"'],
+['😠','"Chippu! How many times have I told you to move carefully!"','sr-2 ST-1 A-1','When Chippu dropped the tray, you scolded Chippu'],
+['🙅','"Now you fix it yourself. I am not doing it again."','mo-2 sr-1 C-1','When the tray fell, you refused to do it again','quit'],
+['⚡','"Let me quickly pick up the most important medicines first, the rest later."','C2 ST1 sr1','When the tray fell, you quickly picked up the most important medicines first']]},
+{id:'H5',z:'heal',type:'choice',say:'Shift over! Dr. Meera is writing in her diary ✍️',t:'Dr. Meera wrote: "Today in the emergency, I…" — how would you finish this sentence?',o:[
+['😮‍💨','"…felt nervous, but I took a deep breath and calmed myself."','sa2 sr1 ST1','In the diary, you wrote that you felt nervous but calmed yourself — recognising a feeling and handling it'],
+['😐','"…did not feel anything special. It was just work."','sa-1','In the diary, you wrote that you did not feel anything special'],
+['😤','"…felt angry, because everyone was working too slowly."','sa1 sr-1 A-1','In the diary, you honestly wrote that you felt angry at how slowly everyone worked'],
+['😊','"…felt very happy that I helped save a life."','sa1 mo1 hS1','In the diary, you wrote that helping someone made you very happy']]},
+Q('Science',['What is used to measure a fever?',['Barometer','Thermometer','Stethoscope','Microscope'],1],['How does malaria spread?',['Housefly','Female Anopheles mosquito','Dirty water','Air'],1],['Scurvy is caused by a lack of which vitamin?',['Vitamin A','Vitamin D','Vitamin C','Vitamin K'],2]),
+/* ---- build ---- */
+{id:'SN1',z:'heal',type:'choice',mood:'sad',sup:1,say:'Today was a heavy day… 💭',t:'At the end of your shift, the condition of one patient shook you deeply. When you get home, who will you talk to first?',o:[
+['👩','My mother','sa1 ss1','After a hard day, you chose to talk to your mother first','sup:Mother'],
+['👨','My father','sa1 ss1','After a hard day, you chose to talk to your father first','sup:Father'],
+['🧑‍🤝‍🧑','A close friend','sa1 ss1','After a hard day, you chose to talk to a friend first','sup:Friend'],
+['🧑‍🏫','A teacher or mentor','sa1 ss1','After a hard day, you chose to talk to a teacher/mentor first','sup:Teacher'],
+['👵','Grandparents or brothers and sisters','sa1 ss1','After a hard day, you chose to talk to an elder in the family or a brother/sister first','sup:Family'],
+['🔕','No one, I will keep it inside','sa-0.5 ss-1','After a hard day, you chose not to talk to anyone and keep it inside','sup:No one']]},
+{id:'B1',z:'build',type:'doors',say:'We need to buy steel for the bridge. Two doors, two deals! 🚪',t:'Which door will you open?',o:[
+['🔩','Safe deal: good steel worth 50 coins, guaranteed','r-1','In the steel deal, you chose the safe, smaller reward'],
+['💎','Lucky deal: half chance of super-steel worth 150 coins, half chance of nothing','r1','In the steel deal, you chose the risk of a big reward or nothing']]},
+{id:'B2',z:'build',type:'method',subj:'Maths',say:'The bridge pillars are numbered from 1 to 20 🔢',t:'You need to find the sum of all the numbers (1 to 20). How will you do it?',o:[
+['🪜','I will add them one by one','step','You chose to add them one by one (step-by-step thinking)'],
+['🔁','I will make pairs: 1+20, 2+19…','pattern','You chose to make pairs (pattern-spotting thinking)'],
+['🧮','I will use the calculator of Chippu','tool','You chose the calculator method (using tools to get the job done)']],
+q:['So, what is the sum?',['200','210','220','190'],1]},
+Q('Maths',['The bridge is 120 m long. There is a pillar every 15 m, including at both ends. How many pillars are there in total?',['8','9','10','7'],1],['The bridge deck is 12 m long and 3.5 m wide. What is its area?',['42 m²','15.5 m²','36 m²','24 m²'],0],['A ramp rises 3 m and goes 4 m forward along the ground. What is the length of the ramp?',['7 m','5 m','6 m','12 m'],1]),
+Q('Science',['Which simple machine does a crane use to lift heavy loads?',['Pulley','Thermometer','Magnet','Lens'],0],['What is the SI unit of force?',['Joule','Watt','Newton','Pascal'],2],['How much work is done in lifting a 20 kg load 5 m up? (g = 10 m/s²)',['100 J','1000 J','200 J','25 J'],1]),
+{id:'B5',z:'build',type:'choice',mood:'sad',say:'A sudden gust of wind! I ran to catch the model… but my wheel slipped 😣',t:'Chippu raced to shield it from the gust, but a wheel slipped, and the robot model you spent 2 hours building fell and broke. Now what?',o:[
+['🧘','Deep breath… "Let us build it again, even stronger this time!"','sr2 ST2 mo2 C1','When your robot model broke, you took a deep breath and decided to rebuild it even stronger'],
+['📢','I will shout at Chippu','sr-2 ST-1 A-1','When your robot model broke, you shouted at Chippu'],
+['😞','"Forget it, I cannot do this."','mo-2 ST-2','When your robot model broke, you said "I cannot do this" and gave up','quit'],
+['🔍','First I will find where it was weak and improve the design','O2 C1 hI1 mo1 sr1','When your robot model broke, you first looked for the weak spot and improved the design']]},
+Q('Reasoning',['What comes next? 2, 4, 8, 16, ?',['18','24','32','30'],2],['A is taller than B. B is taller than C. Who is the shortest?',['A','B','C','Cannot be decided'],2],['If CAT = 3120 and DOG = 4157, then BAT = ?',['2120','2201','3120','2210'],0]),
+{id:'B7',z:'build',type:'choice',timer:20,say:'Deadline in one hour! The boss is calling… 📞',t:'If you skip the full nut-and-bolt check, you will save an hour and the bridge will look ready on time. What will you do?',o:[
+['⏩','Skip the check, time matters more','C-2 r1','On the bridge job, you took the shortcut of skipping the check to save time','shortcut'],
+['🔧','I will do the full check, even if it makes me a little late','C2 ST1','On the bridge job, you did the full check even though it meant a delay'],
+['👥','I will split the work in the team so the full check gets done quickly','C1 ss2 E1 hE1','On the bridge job, you split the work across the team and got the full check done — leadership'],
+['❓','I will ask the chief engineer first','C1 sa1','On the bridge job, you first asked the chief engineer for advice','info']],
+to:['ST-1','The clock kept ticking and you got stuck on the deadline decision']},
+{id:'B8',z:'build',type:'choice',lie:1,say:'Tea break! ☕ Let us talk honestly for a moment…',t:'Chippu asks: "Tell me the truth, have you ever put off a task (like homework) until the very last minute?"',o:[
+['🙋','Yes, sometimes I have','sa1','On the putting-off question, you honestly admitted that you sometimes delay tasks','honest'],
+['😇','Never, not even once','','On the putting-off question, you said "never"','lie']]},
+/* ---- stage ---- */
+{id:'S1',z:'stage',type:'choice',say:'Only 2 minutes left before the pitch! How should we do it? 🎬',t:'You have to present your team idea to the company. What will you do?',o:[
+['🙋','I will step forward and speak myself','E2 hE2','At pitch time, you chose to step forward and speak yourself'],
+['🤝','I will send the best speaker in the team','A1 ss1 sa1','At pitch time, you sent the best speaker of the team — you understand your own strengths and those of others'],
+['📊','I will explain with numbers and graphs','hI1 hC1 C1','In the pitch, you chose to make your point with numbers and graphs'],
+['📖','I will begin with a story','O2 hA2 E1','In the pitch, you chose to begin with a story']]},
+Q('English',['Choose the correct sentence:',['She go to school daily.','She goes to school daily.','She going to school daily.','She gone to school daily.'],1],['Fill in the blank: "If I ___ you, I would practise daily."',['am','was','were','be'],2],['Figure of speech: "The classroom was a zoo."',['Simile','Metaphor','Personification','Alliteration'],1]),
+{id:'S3',z:'stage',type:'choice',say:'Oh no! In the middle of speaking… 😳',t:'While speaking on stage, you forget one of your lines. Everyone is watching. Finish the story — what happened next?',o:[
+['😊','I smiled and carried on in my own words','ST2 sr1 O1','When you forgot your line on stage, you smiled and carried on in your own words'],
+['🚶','I stopped and quietly walked off the stage','ST-2 mo-1','When you forgot your line on stage, you chose a story where you left the stage','quit'],
+['😄','I cracked a joke, everyone laughed, then I went on','E2 O1 ss1 ST1','When you forgot your line on stage, you saved the moment with a joke'],
+['📄','I started reading from my paper','C1','When you forgot your line on stage, you managed by reading from your paper']]},
+Q('English',['Opposite of "brave":',['Bold','Coward','Strong','Happy'],1],['Choose the correctly spelt word:',['Neccessary','Necesary','Necessary','Necessery'],2],['Passive voice of "They built the bridge.":',['The bridge is built by them.','The bridge was built by them.','The bridge has been built.','They were building the bridge.'],1]),
+{id:'S3t',z:'stage',type:'text',kind:'story',say:'Your story, your words ✍️',t:'After forgetting your line on stage, what did you think and what did you do? Finish your story in 1–2 sentences:',ph:'I thought…'},
+{id:'S5',z:'stage',type:'choice',mood:'wow',say:'The pitch was a hit! 🎉 But… wait…',t:'After the applause, your teammate Rohan says in front of everyone: "This idea was actually mine!" — but the idea was yours. What do you do?',o:[
+['😤','I will object right there on stage in front of everyone','sr-2 E1 ss-1','When Rohan took credit for your idea, you objected right there in front of everyone'],
+['🗣️','I will talk to Rohan calmly in private later','sr2 ss2 ST1','When Rohan took credit, you chose to talk calmly in private later'],
+['🤐','I will say nothing and just keep it to myself','sa-1 ss-1 E-1','When Rohan took credit, you said nothing and kept it inside'],
+['📁','I will show my notes to the boss and tell the truth','C1 E1 hE1 sr1','When Rohan took credit, you told the boss the truth with proof (your notes)']]},
+Q('English',['Which word is a noun?',['Run','Happy','Teacher','Quickly'],2],['Closest meaning of "Confident":',['Self-assured','Nervous','Angry','Lazy'],0],['"Break the ice" means:',['To break something cold','To start a friendly conversation','To win a game','To stop talking'],1]),
+{id:'S7',z:'stage',type:'choice',say:'Another presentation tomorrow, but the team is in a mess 😬',t:'Two people in the team are not doing their part. What will you do?',o:[
+['🗂️','I will divide the work, make a plan and follow up every day','E1 hE2 C1 ss1','When the team was in a mess, you made a plan, divided the work and followed up'],
+['🦸','I will do all the work myself','C1 A-1 ss-1 mo1','When the team was in a mess, you decided to do all the work alone'],
+['💬','First I will ask those two what the problem is','em2 ss2 A1','When the team was in a mess, you first asked those two what their problem was'],
+['📣','I will complain about them to the boss','ss-1 hC1','When the team was in a mess, you chose to complain straight to the boss']]},
+/* ---- dil ---- */
+{id:'D1',z:'dil',type:'choice',mood:'sad',say:'Aarav is very quiet today… something is wrong 💭',t:'Your best friend Aarav has been quiet for many days. You find out that Aarav’s mother is ill and under treatment, and money is tight at home. Today you earned 500 coins from your 2040 job, enough to buy the gadget you have been waiting months for. What will you do?',o:[
+['🎮','I will buy the gadget — I earned it with hard work','em-1 A-1','In the middle of Aarav’s difficult time, you chose to buy your gadget'],
+['🫂','First I will go and sit with Aarav and listen','em2 ss2 A1','In Aarav’s difficult time, you first went to sit with Aarav and listened'],
+['🪙','I will give some of my coins to help Aarav’s family','em2 A2 hS2','In Aarav’s difficult time, you gave some of your earned coins to help the family'],
+['🧑‍🏫','I will tell the class teacher so that adults can help too','em1 sa1 C1 ss1','In Aarav’s difficult time, you wisely told an adult (the teacher)'],
+['🚶','I will move on, it is a private matter','em-2 A-1','In Aarav’s difficult time, you chose to keep your distance and move on']],
+after:'A few weeks later… 🌈 Aarav’s mother is responding well to treatment, and the doctors say she is getting better. With friends by their side, Aarav is smiling again — and in this evening’s cricket match, Aarav hit two sixes in a row! 🏏 Chippu is dancing with joy!',dance:1},
+{id:'D1t',z:'dil',type:'text',kind:'em',say:'Shall we write a little message for Aarav? ✉️',t:'That day, when Aarav was so quiet, what message would you have sent on the phone? Write it in your own words:',ph:'For example: Aarav, I…'},
+{id:'D2',z:'dil',type:'choice',say:'Now a new fight in the cricket team! 🏏',t:'Two friends are fighting over who will be captain. Both are looking at you. What do you do?',o:[
+['🗳️','I will get everyone to vote','ss2 E1 C1 hE1','In the captain fight, you found a fair way by holding a vote'],
+['🏆','Whoever plays better becomes captain','hC1','In the captain fight, you applied the rule "whoever plays better"'],
+['🔄','Both can be captain for half the matches each','O1 A2 ss1','In the captain fight, you found a new solution by giving each of them half the matches'],
+['🙈','I will stay out of it','ss-1 E-1','In the captain fight, you chose to stay out of it']]},
+Q('SST',['When did our Constitution come into force?',['15 August 1947','26 January 1950','2 October 1869','26 November 1949'],1],['The Right to Education (RTE) is for children of which age group?',['3–10 years','6–14 years','5–18 years','10–16 years'],1],['Which Article of the Constitution abolishes untouchability?',['Article 14','Article 17','Article 21','Article 32'],1]),
+Q('GK',['What is our national bird?',['Parrot','Peacock','Pigeon','Swan'],1],['Which Indian mission landed near the south pole of the Moon in 2023?',['Mangalyaan','Chandrayaan-2','Chandrayaan-3','Aditya-L1'],2],['Who is called the "Missile Man of India"?',['Vikram Sarabhai','Dr. A.P.J. Abdul Kalam','Homi Bhabha','C.V. Raman'],1]),
+{id:'V1',z:'dil',type:'choice',say:'Even in 2040 there are exams! 📝 (Yes, for grown-ups too 😅)',t:'In a certification exam, your friend quietly asks you for an answer. No one is watching. What do you do?',o:[
+['🙅','I will not tell, but after the exam I will explain that topic to my friend','vH2 vF2 vK1 C1','When your friend asked for an answer in the exam, you did not tell, but promised to explain it afterwards'],
+['🤫','I will tell secretly, we are friends after all','vH-2 vF-2 vK1 A1','When your friend asked for an answer in the exam, you told it secretly'],
+['🧑‍🏫','I will tell the teacher','vH1 vF1 vK-1','When your friend asked for an answer in the exam, you chose to tell the teacher'],
+['😶','I will ignore it and keep writing my exam','vF1','When your friend asked for an answer in the exam, you ignored the request']]},
+{id:'D5',z:'dil',type:'choice',say:'Oh, look! Someone new is here 👀',t:'A new kid is sitting alone near your group and does not know anyone. What do you do?',o:[
+['👋','I will go over, ask their name and invite them to play','em2 ss2 E1','You went over yourself and invited the new kid sitting alone to play with you'],
+['🙂','I will smile, but stay with my own friends','em0.5','You smiled at the new kid, but stayed with your own friends'],
+['🧑‍🏫','I will tell an adult that the new kid is alone','em1 C1','You told an adult that the new kid was alone'],
+['🤷','They will make friends on their own','em-1','About the new kid, you thought "they will make friends on their own"']]},
+Q('SST',['Gandhiji led the Dandi March against which law?',['Salt Law','Tea tax','Land tax','Cloth tax'],0],['What is the capital of Gujarat?',['Ahmedabad','Surat','Gandhinagar','Vadodara'],2],['The Green Revolution mainly increased the production of which crop?',['Tea','Wheat','Cotton','Jute'],1]),
+{id:'D7',z:'dil',type:'choice',say:'The results are out! 🥈',t:'You came second in the city robot competition. What is the first thing that comes to your mind?',o:[
+['🔥','"Next time I will come first — practice starts today!"','mo2 C1','On coming second, you immediately thought of starting to prepare for next time'],
+['😊','"Second is great too, I am happy."','ST1 sa1','On coming second, you stayed satisfied and happy'],
+['😒','"The judges did not look properly."','sa-1 sr-1','On coming second, you blamed the judges','blame'],
+['😔','"I will not go to competitions any more."','mo-2 ST-1','On coming second, you thought of giving up competitions','quit']]},
+/* ---- rahasya ---- */
+{id:'R1',z:'raz',type:'conseq',say:'Wait! News has come in from the evening inspection… 📰'},
+{id:'R2',z:'raz',type:'choice',timer:15,say:'The safe has 3 clues, and the clock is ticking! ⏳',t:'You need to find the code of the safe. What is your first step?',o:[
+['🔎','First I will read all three clues carefully','C2 hI1','At the safe, you first read all three clues carefully','info'],
+['🎲','I will make a quick guess and enter a code','r1 C-1','At the safe, you made a quick guess'],
+['🤖','I will ask Chippu for a hint','ss1 sa1','At the safe, you asked Chippu for a hint','info']],
+to:['ST-1','Under the pressure of the clock, you could not decide your first step at the safe']},
+Q('Reasoning',['I am a 2-digit number. The sum of my digits is 9, and my tens digit is 1 more than my ones digit. Who am I?',['45','54','63','36'],1],['Which is the odd one out? 121, 144, 169, 196, 210',['144','169','196','210'],3],['The clock shows 3:15. What is the angle between the hour hand and the minute hand?',['0°','7.5°','15°','90°'],1]),
+Q('GK',['Which is the longest river in India?',['Yamuna','Ganga','Narmada','Godavari'],1],['The largest planet in the solar system?',['Earth','Saturn','Jupiter','Mars'],2],['Where is the headquarters of the United Nations (UN)?',['Geneva','New York','Paris','London'],1]),
+{id:'SN2',z:'raz',type:'choice',sup:1,say:'There is a magic "courage phone" in your pocket 📱',t:'While solving the mystery, something truly scares you. This phone can make only one call. Whom will you call?',o:[
+['👩','My mother','ss1','In a scary moment, you chose to call your mother','sup:Mother'],
+['👨','My father','ss1','In a scary moment, you chose to call your father','sup:Father'],
+['🧑‍🤝‍🧑','A close friend','ss1','In a scary moment, you chose to call a friend','sup:Friend'],
+['🧑‍🏫','A teacher','ss1','In a scary moment, you chose to call a teacher','sup:Teacher'],
+['👵','Grandparents or a brother or sister','ss1','In a scary moment, you chose to call an elder in the family or a sibling','sup:Family'],
+['🔕','No one, I will handle it myself','ss-1','In a scary moment, you chose to call no one and handle it yourself','sup:No one']]},
+{id:'R5',z:'raz',type:'doors',say:'The safe is open! There are two paths inside ✨',t:'Which path will you choose?',o:[
+['🪙','Sure path: 1 gold coin, guaranteed','r-1','At the treasure, you chose the guaranteed 1 coin'],
+['👑','Mystery path: 5 gold coins 3 times out of 10, nothing the rest of the time','r1','At the treasure, you chose the path with a lower chance but a bigger reward']]},
+Q('Maths',['On a map, 1 cm = 5 km. What is the real distance for 7 cm on the map?',['12 km','35 km','30 km','57 km'],1],['An item costing ₹450 gets a 20% discount. What is the new price?',['₹360','₹430','₹400','₹350'],0],['Two dice are thrown together. What is the probability that their sum is 7?',['1/6','1/12','7/36','1/3'],0]),
+{id:'R6',z:'raz',type:'choice',say:'The last lock is very stubborn 🔒',t:'You have been trying to open the last lock for 30 minutes, and it will not open. What do you do?',o:[
+['🧠','I will pause and think of a completely new way','O1 mo2 ST1 sr1','At the stubborn lock, you paused and thought of a new way'],
+['🔨','I will smash the lock in anger','sr-2 r1','At the stubborn lock, you chose to smash it in anger'],
+['🙋','I will ask someone for help','ss1 sa1','At the stubborn lock, you asked for help'],
+['🏳️','I will give up, it is useless','mo-2','At the stubborn lock, you gave up','quit']]},
+{id:'R7',z:'raz',type:'choice',lie:1,say:'One more honest question, just between the two of us 🤫',t:'Chippu asks: "Have you ever felt angry with someone?"',o:[
+['🙋','Yes, sometimes I do','sa1','On the anger question, you honestly admitted that you sometimes feel angry','honest'],
+['😇','Never, I never get angry','','On the anger question, you said "never"','lie']]},
+{id:'R8t',z:'raz',type:'text',kind:'voice',say:'And now, the most special part… 💫',t:'As the 2040 you, write one line to your present-day self in your own words — from the heart:',ph:'For example: Do not be afraid, because…'},
+{id:'R8',z:'raz',type:'choice',voice:1,mood:'wow',say:'The time machine is ready for the trip back… 🌀',t:'Before going back, the 2040 you wants to tell your present-day self one thing. What is it?',o:[
+['🦁','"Do not be afraid, keep trying."','ST1 mo1','',''],
+['💛','"Take care of others, that is the greatest strength."','A1 em1','',''],
+['❓','"Keep asking questions, never lose your curiosity."','O1 hI0.5','',''],
+['🎯','"With hard work and discipline, you will achieve everything."','C1 mo1','',''],
+['📣','"Learn to speak your mind openly."','E1 sa1','','']]}
+];
+const CONSEQ={shortcut:{t:'The evening inspection found a loose bolt on the bridge — from the very check that was skipped in the morning! The team is asking what happened. What will you say?',o:[
+['🙋','"It was my mistake, I skipped the check. Let us fix it right now."','C2 sa2 ST1','The morning shortcut showed its effect in the evening, and you openly admitted your mistake and fixed it','own'],
+['👉','"The bolt from the supplier was faulty."','sa-2 C-1','When the effect of the morning shortcut showed, you put the blame on the supplier','blame'],
+['🤫','I will quietly fix it and tell no one','C1 sa-1','When the effect of the morning shortcut showed, you quietly fixed it but did not tell anyone','hide'],
+['🤷','"What can I do, the others will handle it."','C-2 mo-1','When the effect of the morning shortcut showed, you left the responsibility to others','blame']]},
+safe:{t:'In the evening inspection, your part was perfect! 👏 But a colleague from the other team took a shortcut, and a loose bolt was found there. Your colleague is panicking. What do you do?',o:[
+['🤝','I will work with them and get it fixed right away','em1 ss2 A1','When the other team made a mistake, you worked with your colleague to get it fixed','own'],
+['😤','I will tell them off in front of everyone, saying I did my part right','sr-1 A-1','When the other team made a mistake, you told off your colleague in front of everyone'],
+['📋','I will tell the boss so that it does not happen again','C1 hC1','When the other team made a mistake, you told the boss so that things improve'],
+['🙈','My work is fine, why should I care','em-1 A-1','When the other team made a mistake, you thought "why should I care"']]}};
+
+/* ---------------- universal values (no religion measured) ---------------- */
+const VAL={vH:['Honesty','truthful heart','🪞'],vK:['Kindness','caring heart','🌸'],vR:['Responsibility','owning your actions','🎒'],vF:['Fairness','one rule for all','⚖️']};
+const VDESC={vH:{h:'You stand by the truth, even when it is hard.',m:'Most of the time you choose the truth, but sometimes the easy way too.',l:'In tough moments you leaned away from the truth; the courage to be honest grows with practice.',kid:'This week, own up to one small mistake on your own and notice how it feels.',par:'When your child tells the truth, first praise the courage, then talk about the mistake.'},
+vK:{h:'Gentleness and kindness towards others show clearly in your choices.',m:'You are kind, but sometimes you get busy with your own work and forget others.',l:'Noticing what others need and helping them is something to grow now.',kid:'Do one "quiet good deed" every day — help someone without telling anyone.',par:'As a family, do one small act of help for someone in need every week.'},
+vR:{h:'You take responsibility for your work and your mistakes.',m:'You are responsible, but sometimes slip up when rushed or under pressure.',l:'The habit of finishing tasks and admitting mistakes still needs to get stronger.',kid:'Pick one task each day that is only yours (like watering the plants), and do it without being reminded.',par:'Give your child one permanent household task and let them complete it.'},
+vF:{h:'You care about equality and fair rules for everyone.',m:'You are fair most of the time.',l:'You showed a tendency to bend rules for friendship or gain; think about "one rule for everyone".',kid:'When sharing in a game, give the youngest player the first turn.',par:'In fights between siblings or friends, ask your child "What would be fair for everyone?"'}};
+Object.assign(DESC,VDESC);
+const VADD={H1:['vR1','vK1','vR1',''],H4:['vK2','vK-1','vR-2','vR1'],B7:['vR-2','vR2','vR2','vR1'],B8:['vH2','vH-2'],S5:['vF-1','vF1 vH1','','vH2 vF2'],S7:['vR2','vR1','vK2','vR-1'],D1:['vK-1','vK2','vK2','vK1 vR1','vK-2'],D2:['vF2','vF1','vF2','vF-1'],D5:['vK2','vK0.5','vK1','vK-1'],D7:['','','vH-1',''],R7:['vH2','vH-2']};
+S.forEach(s=>{if(VADD[s.id])s.o.forEach((o,i)=>o[2]=(o[2]+' '+(VADD[s.id][i]||'')).trim())});
+[['shortcut',['vH2 vR2','vH-2','vH-1 vR1','vR-2']],['safe',['vK1 vR1','vK-1','vR1 vF1','vR-1 vK-1']]].forEach(([k,a])=>CONSEQ[k].o.forEach((o,i)=>o[2]=(o[2]+' '+a[i]).trim()));
+const NM=k=>B5[k]||EI[k]||VAL[k];
+
+/* ---------------- state ---------------- */
+let ST0=null;
+const KEY='by-results-v1';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}};
+const saveAll=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
+
+function newState(name,cls){const lv=cls<=8?1:cls<=10?2:3;return {name,cls,lv,i:0,ans:[],rate:{},start:Date.now(),qi:{}}}
+
+/* ---------------- screens ---------------- */
+function home(){WARP=0;document.documentElement.style.setProperty('--zc','#ff4fa3');const prev=load();
+app.innerHTML=`<section class="scr hero">${bot('happy')}
+<h1>ChronoPass 2040</h1><p>A time machine will take you to 2040, where you will live one day of your future as a 25-year-old. Every choice is yours, every path is yours! 🚀</p>
+<div class="chips"><span class="chip">🏥 Healing</span><span class="chip">🏗️ Builder</span><span class="chip">🎤 Stage</span><span class="chip">💛 Heart</span><span class="chip">🔍 Mystery</span></div>
+<p class="small">⏱️ About 20–25 minutes · Classes 6 to 12 · At the end, your very own <b>Future Passport</b></p>
+<div class="row" style="justify-content:center;margin-top:14px"><button class="btn glow" id="go">🚀 Start the journey</button></div>
+<div class="row" style="justify-content:center;margin-top:12px">${prev.length?`<button class="btn ghost" id="mine">🛂 Past Passports (${prev.length})</button>`:''}<button class="btn ghost" id="tch">👩‍🏫 Teacher / Parent view</button></div>
+<div class="glass" style="margin-top:18px;text-align:left"><b>How does this journey work?</b><p class="small" style="margin-top:6px">Behind every choice in the story, well-known psychology frameworks are quietly at work: the <b>Big Five</b> personality model, <b>Goleman</b>’s Emotional Intelligence (EI) model and <b>Holland RIASEC</b> for careers. Questions from Maths, Science, English, Social Science, GK and Reasoning are also hidden inside the story. There is no right or wrong "personality" here — just choose as you really are.</p></div></section>`;
+$('#go').onclick=()=>{sfx.tap();setup()};$('#tch').onclick=teacher;if($('#mine'))$('#mine').onclick=teacher}
+
+function setup(){app.innerHTML=`<section class="scr glass">${say('First, introduce yourself! Just your name and class — nothing else 😊')}
+<label class="f" for="nm">Your name</label><input id="nm" type="text" maxlength="40" autocomplete="off" placeholder="e.g. Ayesha">
+<label class="f" for="cl">Class</label><select id="cl">${[6,7,8,9,10,11,12].map(c=>`<option value="${c}">Class ${c}</option>`).join('')}</select>
+<label class="ck"><input type="checkbox" id="ok"><span>My parents or teacher know that I am taking this journey. My answers stay only on this phone/computer and are not sent anywhere.</span></label>
+<p class="small">💡 Choose what you would really do. You do not need the answer that "looks good" — every answer is okay here.</p>
+<div class="next"><button class="btn" id="go" disabled style="opacity:.5">Start the time machine ⚡</button></div></section>`;
+const chk=()=>{const ok=$('#nm').value.trim().length>1&&$('#ok').checked;$('#go').disabled=!ok;$('#go').style.opacity=ok?1:.5};
+$('#nm').oninput=chk;$('#ok').onchange=chk;
+$('#go').onclick=()=>{ST0=newState($('#nm').value.trim(),+$('#cl').value);timeMachine()}}
+
+function timeMachine(){sfx.warp();const d=document.createElement('div');d.id='tm';
+d.innerHTML=`<svg class="rings" viewBox="0 0 400 400"><g class="r1" style="transform-origin:200px 200px"><circle cx="200" cy="200" r="190" fill="none" stroke="#8ab4ff" stroke-width="2" stroke-dasharray="4 14"/></g><g class="r2" style="transform-origin:200px 200px"><circle cx="200" cy="200" r="150" fill="none" stroke="#ff7ac6" stroke-width="5" stroke-dasharray="60 30"/></g><g class="r3" style="transform-origin:200px 200px"><circle cx="200" cy="200" r="110" fill="none" stroke="#ffe27a" stroke-width="3" stroke-dasharray="2 10"/></g></svg><div class="core"></div><div class="yr" id="yr">2026</div><div class="msg" id="tmm"></div><button class="ib skip">Skip ⏭</button>`;
+document.body.appendChild(d);WARP=0;let y=2026,done=false;const end=()=>{if(done)return;done=true;clearInterval(iv);d.style.transition='opacity .6s';d.style.opacity=0;setTimeout(()=>d.remove(),600);WARP=0;next()};
+d.querySelector('.skip').onclick=end;
+const ramp=setInterval(()=>{WARP=Math.min(1,WARP+.05)},60);
+const iv=setInterval(()=>{y++;$('#yr').textContent=y;tone(300+(y-2026)*40,.06,'square',.03);if(y>=2040){clearInterval(iv);clearInterval(ramp);WARP=.1;sfx.win();confetti(80);typeMsg('Welcome, this is your 2040! ✨',()=>setTimeout(end,1400))}},230)}
+function typeMsg(t,cb){const el=$('#tmm');if(!el)return cb&&cb();let i=0;const a=[...t];const iv=setInterval(()=>{el.textContent=a.slice(0,++i).join('');if(i>=a.length){clearInterval(iv);cb&&cb()}},55)}
+
+let curZone=null;
+function next(){const sc=S[ST0.i];if(!sc)return finish();
+if(sc.z!==curZone){const prevZ=curZone;curZone=sc.z;if(prevZ&&prevZ!=='pro'){return zoneEnd(prevZ,()=>zoneStart(sc.z))}if(sc.z!=='pro')return zoneStart(sc.z)}
+render(sc)}
+const Z=k=>ZONES.find(z=>z.k===k);
+function progress(){const zi=ZONES.findIndex(z=>z.k===curZone);const pct=Math.round(ST0.i/S.length*100);
+return `<div class="prog">${ZONES.slice(1).map((z,i)=>`<i class="${i+1===zi?'on':i+1<zi?'done':''}" title="${z.n}">${i+1<zi?ZONES[i+1].badge:z.e}</i>`).join('')}</div><div class="bar"><b style="width:${pct}%"></b></div>`}
+function setZC(k){document.documentElement.style.setProperty('--zc',Z(k).c)}
+function zoneStart(k){const z=Z(k);setZC(k);sfx.ok();
+app.innerHTML=`<section class="scr zi">${progress()}<div class="glass">${ART[z.art]}<p class="small" style="margin-top:12px">Zone ${ZONES.indexOf(z)} / 5</p><h2>${z.e} ${z.hn}</h2><p style="margin-top:6px">${z.intro}</p>${say('I am right here with you! Let us go 🚀')}<div class="next"><button class="btn" id="go">Enter the zone →</button></div></div></section>`;$('#go').onclick=()=>render(S[ST0.i])}
+function zoneEnd(k,cb){const z=Z(k);setZC(k);
+app.innerHTML=`<section class="scr zi">${progress()}<div class="glass"><p class="zh" style="justify-content:center">${z.e} ${z.hn} complete!</p>
+<div class="badge"><svg viewBox="0 0 150 150"><defs><radialGradient id="bgd"><stop offset="0" stop-color="#fff6c4"/><stop offset=".6" stop-color="${z.c}"/><stop offset="1" stop-color="#5a1a5a"/></radialGradient></defs><polygon points="75,4 92,30 122,22 120,54 146,72 122,92 126,124 94,118 75,146 56,118 24,124 28,92 4,72 30,54 28,22 58,30" fill="url(#bgd)" stroke="#ffe27a" stroke-width="3"/><text x="75" y="92" font-size="48" text-anchor="middle">${z.badge}</text></svg></div>
+<h2 style="font-size:1.7rem">You earned the "${z.bn}" badge! 🏅</h2>
+<p style="margin-top:12px;font-weight:700">How much did you enjoy this zone?</p><div class="rate" id="rt">${['😴','😐','🙂','😃','🤩'].map((e,i)=>`<button data-v="${i+1}" aria-label="${i+1}">${e}</button>`).join('')}</div>
+<p class="small" style="margin-top:6px">Be honest — this is how your career stamps are made.</p></div></section>`;
+sfx.win();confetti();document.querySelectorAll('#rt button').forEach(b=>b.onclick=()=>{ST0.rate[k]=+b.dataset.v;b.classList.add('on');sfx.tap();setTimeout(cb,450)})}
+
+let T0=0,TIMER=null;
+function render(sc){clearInterval(TIMER);T0=Date.now();setZC(sc.z);
+const z=Z(sc.z);let body='';
+if(sc.type==='quiz'){const [q,o]=sc.L[ST0.lv];body=`<p class="st">${q}</p><div class="opts">${o.map((x,i)=>`<button class="opt" data-i="${i}"><span class="e">${['🅰','🅱','🅲','🅳'][i]}</span>${esc(x)}</button>`).join('')}</div>`}
+else if(sc.type==='rank'){body=`<p class="st">${sc.t}</p><div class="rank">${sc.o.map((x,i)=>`<button class="rk" data-i="${i}"><b></b><span style="font-size:1.4rem">${x[0]}</span>${x[1]}</button>`).join('')}</div><div class="next"><button class="btn ghost" id="rz">↺ Start over</button>&nbsp;<button class="btn" id="go" disabled style="opacity:.5">Confirm →</button></div>`}
+else if(sc.type==='mood'){body=`<p class="st">${sc.t}</p><div class="rate" id="m1">${sc.o.map((x,i)=>`<button data-v="${i+1}" title="${x[1]}" aria-label="${x[1]}">${x[0]}</button>`).join('')}</div><p class="st" style="margin-top:14px">${sc.t2}</p><div class="rate" id="m2">${sc.o2.map((x,i)=>`<button data-v="${i+1}" title="${x[1]}" aria-label="${x[1]}">${x[0]}</button>`).join('')}</div><div class="next"><button class="btn" id="go" disabled style="opacity:.5">Next →</button></div>`}
+else if(sc.type==='text'){body=`<p class="st">${sc.t}</p><textarea id="tx" maxlength="300" rows="3" placeholder="${sc.ph}" style="width:100%;margin-top:10px;padding:13px 14px;border-radius:14px;border:1px solid var(--gb);background:#ffffff14;color:#fff;font:700 1.05rem var(--f);resize:vertical"></textarea><div class="next"><button class="btn ghost" id="sk">Skip</button>&nbsp;<button class="btn" id="go">Send ✉️</button></div>`}
+else if(sc.type==='doors'){body=`<p class="st">${sc.t}</p><div class="doors">${sc.o.map((x,i)=>`<button class="door ${i?'b2':''}" data-i="${i}"><span class="big">${x[0]}</span>${x[1]}</button>`).join('')}</div>`}
+else if(sc.type==='conseq'){const c=CONSEQ[ST0.ans.find(a=>a.id==='B7')?.f==='shortcut'?'shortcut':'safe'];sc.t=c.t;sc.o=c.o;body=opts(sc)}
+else body=`<p class="st">${sc.t}</p>${opts(sc)}`;
+const sayTxt=sc.type==='quiz'?quizSay(sc):sc.say;
+app.innerHTML=`<section class="scr">${curZone!=='pro'?progress():''}<div class="glass"><div class="row"><span class="zh">${z.e} ${z.hn||z.n}</span>${sc.timer?`<div class="timer"><svg width="62" height="62"><circle cx="31" cy="31" r="26" stroke="#ffffff22" stroke-width="6" fill="none"/><circle id="tc" cx="31" cy="31" r="26" stroke="var(--zc)" stroke-width="6" fill="none" stroke-dasharray="163.4" stroke-dashoffset="0" stroke-linecap="round"/></svg><span id="tn">${sc.timer}</span></div>`:''}</div>
+${say(sayTxt,sc.mood||'happy')}${body}<div id="fbk"></div></div></section>`;
+if(sc.timer){let left=sc.timer*10;TIMER=setInterval(()=>{left--;const el=$('#tn'),c=$('#tc');if(!el){clearInterval(TIMER);return}el.textContent=Math.ceil(left/10);c.setAttribute('stroke-dashoffset',163.4*(1-left/(sc.timer*10)));if(left%10===0&&left<=50&&left>0)tone(880,.05,'square',.03);if(left<=0){clearInterval(TIMER);record(sc,-1,{to:1});feedback(sc,'⏰ Time is up! No problem — in real life too, the clock sometimes runs fast.','sad')}},100)}
+bind(sc)}
+const QSAY=['Let us do the maths this job needs 🧮','Time to use your brain a little 🧠','This mission needs one important fact 📡','Tell me, do you know this one? 😉'];
+function quizSay(sc){return QSAY[(S.indexOf(sc))%QSAY.length]}
+function opts(sc){return `<div class="opts ${sc.grid?'g2 picg':''}">${sc.o.map((x,i)=>`<button class="opt ${sc.grid?'pic':''}" data-i="${i}"><span class="e">${x[0]}</span><span>${x[1]}</span></button>`).join('')}</div>`}
+function bind(sc){
+if(sc.type==='rank'){const ord=[];const upd=()=>{document.querySelectorAll('.rk').forEach(b=>{const p=ord.indexOf(+b.dataset.i);b.classList.toggle('sel',p>=0);b.querySelector('b').textContent=p>=0?p+1:''});const ok=ord.length===sc.o.length;$('#go').disabled=!ok;$('#go').style.opacity=ok?1:.5};
+document.querySelectorAll('.rk').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!ord.includes(i)){ord.push(i);sfx.tap();upd()}});$('#rz').onclick=()=>{ord.length=0;upd()};$('#go').onclick=()=>{record(sc,ord);ST0.i++;next()};return}
+if(sc.type==='text'){const done=sk=>{const v=sk?'':$('#tx').value.trim().slice(0,300);ST0.ans.push({id:sc.id,type:'text',kind:sc.kind,txt:v,ms:Date.now()-T0});sfx.ok();lockOpts();$('#go').disabled=true;$('#sk').disabled=true;feedback(sc,v?['Your words touched my heart 💛','Beautifully written! ✨','Wow! I will remember that 🤖'][S.indexOf(sc)%3]:'No problem, let us move on 😊','happy')};$('#go').onclick=()=>{if($('#tx').value.trim().length<3){$('#tx').focus();$('#tx').placeholder='Write a little, or press Skip 🙂';return}done(0)};$('#sk').onclick=()=>done(1);return}
+if(sc.type==='mood'){const v={};['m1','m2'].forEach(id=>document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{v[id]=+b.dataset.v;document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));sfx.tap();if(v.m1&&v.m2){$('#go').disabled=false;$('#go').style.opacity=1}}));$('#go').onclick=()=>{ST0.mood=v.m1;ST0.energy=v.m2;ST0.i++;next()};return}
+document.querySelectorAll('.opt,.door').forEach(b=>b.onclick=()=>choose(sc,+b.dataset.i,b))}
+function lockOpts(){document.querySelectorAll('.opt,.door').forEach(b=>b.disabled=true)}
+function choose(sc,i,btn){clearInterval(TIMER);lockOpts();
+if(sc.type==='quiz'){const [,o,a]=sc.L[ST0.lv];const ok=i===a;record(sc,i,{ok});btn.classList.add(ok?'ok':'no');if(!ok)document.querySelectorAll('.opt')[a].classList.add('ok');ok?sfx.ok():sfx.no();
+return feedback(sc,ok?['Absolutely right! 🌟','Wow, brilliant! ⚡','Spot on! 🎯'][Math.floor(Math.random()*3)]:`The correct answer was: <b>${esc(o[a])}</b>. No problem, keep learning! 💪`,ok?'happy':'sad')}
+if(sc.type==='method'){record(sc,i);btn.classList.add('pick');sfx.tap();const [q,o,a]=sc.q;
+const box=$('#fbk');box.innerHTML=`<div class="fb"><p class="st">${q}</p><div class="opts">${o.map((x,j)=>`<button class="opt" data-j="${j}"><span class="e">${['🅰','🅱','🅲','🅳'][j]}</span>${x}</button>`).join('')}</div></div>`;const t1=Date.now();
+box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j,ok=j===a;box.querySelectorAll('.opt').forEach(x=>x.disabled=true);b.classList.add(ok?'ok':'no');if(!ok)box.querySelectorAll('.opt')[a].classList.add('ok');ok?sfx.ok():sfx.no();
+ST0.ans.push({id:sc.id+'q',type:'quiz',subj:'Maths',ok,ms:Date.now()-t1});feedback(sc,ok?'Correct! The sum of 1 to 20 is 210. (1+20 = 21, and there are 10 such pairs!) 🎉':'The correct answer is 210 — 1+20, 2+19… every pair makes 21, and there are 10 such pairs! 😊',ok?'happy':'sad')});return}
+if(sc.type==='doors'){btn.classList.add('open');sfx.tap();let msg;if(i===1){const win=Math.random()<(sc.id==='B1'?.5:.3);record(sc,i,{win});msg=win?'🎉 Luck was on your side! You won the big prize!':'🙃 Nothing this time… that is how risk works!'}else{record(sc,i);msg='✅ You got the sure prize!'}return feedback(sc,msg,'wow')}
+btn.classList.add('pick');sfx.tap();record(sc,i);
+if(sc.after){return feedback(sc,sc.after,'happy',sc.dance)}
+feedback(sc,['Okay, noted! 📝','Got it! Let us go on 🚀','Interesting choice! 🤔','Okay, moving ahead ✨'][S.indexOf(sc)%4],'happy')}
+function feedback(sc,msg,mood,dance){const box=$('#fbk');box.innerHTML=`<div class="fb">${say(msg,mood)}<div class="next"><button class="btn" id="nx">Next →</button></div></div>`;
+if(dance){const b=box.querySelector('.bot');b.classList.add('dance');confetti(90);sfx.win()}
+box.scrollIntoView({behavior:'smooth',block:'nearest'});$('#nx').onclick=()=>{sfx.tap();ST0.i++;next()}}
+function record(sc,i,x={}){const ms=Date.now()-T0;let o=null;
+if(sc.type==='rank'){ST0.ans.push({id:sc.id,type:'rank',ord:i,ms});return}
+if(sc.type==='quiz'){ST0.ans.push({id:sc.id,type:'quiz',subj:sc.subj,ok:x.ok,ms});return}
+if(x.to){ST0.ans.push({id:sc.id,type:'choice',to:1,w:W(sc.to[0]),ev:sc.to[1],ms,f:'froze',min:{},max:{}});addRange(sc);return}
+o=sc.o[i];const rec={id:sc.id,len:(sc.t||'').length+sc.o.reduce((a,x)=>a+x[1].length,0),type:sc.type,i,w:sc.type==='method'?{}:W(o[2]),ev:o[3],f:o[4]||'',ms,txt:o[1],win:x.win};
+if(sc.type==='method')rec.style=o[2];ST0.ans.push(rec);addRange(sc,rec)}
+function addRange(sc,rec){rec=rec||ST0.ans[ST0.ans.length-1];if(sc.type==='method')return;const ws=sc.o.map(o=>W(o[2]));if(sc.to)ws.push(W(sc.to[0]));const keys=new Set(ws.flatMap(Object.keys));rec.min={};rec.max={};keys.forEach(k=>{const v=ws.map(w=>w[k]||0);rec.min[k]=Math.min(...v);rec.max[k]=Math.max(...v)})}
+/* Quiz objects get ids for storage */
+S.forEach((s,i)=>{if(!s.id)s.id='Q'+i;if(s.type==='quiz'){s.z=S[i-1].z}});
+
+function finish(){const prevZ=curZone;zoneEnd(prevZ,()=>{curZone=null;returnTrip()})}
+function returnTrip(){sfx.warp();const d=document.createElement('div');d.id='tm';d.innerHTML=`<div class="core"></div><div class="yr" id="yr">2040</div><div class="msg" id="tmm"></div>`;document.body.appendChild(d);WARP=0;let y=2040;const ramp=setInterval(()=>{WARP=Math.min(1,WARP+.05)},60);
+const iv=setInterval(()=>{y--;$('#yr').textContent=y;if(y<=2026){clearInterval(iv);clearInterval(ramp);WARP=0;typeMsg('Back home! Your Future Passport is ready 🛂',()=>setTimeout(()=>{d.remove();const R=analyse(ST0);const all=load();all.push(R);saveAll(all);report(R)},900))}},160)}
+
+/* =========================================================================
+   ANALYSIS ENGINE
+   ========================================================================= */
+const KEYS=['O','C','E','A','ST','sa','sr','mo','em','ss','r','vH','vK','vR','vF'];
+const HK=['hR','hI','hA','hS','hE','hC'];
+function perm(a){if(a.length<2)return[a];return a.flatMap((x,i)=>perm([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]))}
+const RMUL=[1.5,.75,0,-.25,-.75];
+function analyse(st){
+ const sum={},mn={},mx={},hol={hR:0,hI:0,hA:0,hS:0,hE:0,hC:0},ev={};KEYS.concat(HK).forEach(k=>{sum[k]=0;mn[k]=0;mx[k]=0;ev[k]=[]});
+ const per={};/* per-scene normalized position for consistency */
+ const addEv=(k,v,t)=>{if(t&&v)ev[k]&&ev[k].push({v,t})};
+ for(const a of st.ans){
+  if(a.type==='rank'){const sc=S.find(s=>s.id===a.id);const ws=sc.o.map(o=>W(o[2]));const keys=new Set(ws.flatMap(Object.keys));const P=perm([0,1,2,3,4]);
+   keys.forEach(k=>{const score=ord=>ord.reduce((s,it,p)=>s+(ws[it][k]||0)*RMUL[p],0);const v=score(a.ord);const all=P.map(score);sum[k]+=v;mn[k]+=Math.min(...all);mx[k]+=Math.max(...all);if(HK.includes(k))hol[k]+=v});
+   a.first=sc.o[a.ord[0]][3];a.last=sc.o[a.ord[4]][3];continue}
+  if(a.type==='quiz')continue;
+  if(!a.w)continue;
+  Object.keys(a.max||{}).forEach(k=>{const v=a.w[k]||0;sum[k]+=v;mn[k]+=a.min[k];mx[k]+=a.max[k];if(a.max[k]>a.min[k]){(per[k]=per[k]||[]).push({id:a.id,p:(v-a.min[k])/(a.max[k]-a.min[k])})}});
+  Object.entries(a.w).forEach(([k,v])=>{if(HK.includes(k))hol[k]+=v;else addEv(k,v,a.ev)});
+ }
+ const sc={};KEYS.forEach(k=>{sc[k]=mx[k]>mn[k]?Math.round((sum[k]-mn[k])/(mx[k]-mn[k])*100):50});
+ /* zone enjoyment -> Holland */
+ Object.entries(st.rate).forEach(([z,v])=>{const zz=Z(z);if(zz&&zz.hol)Object.entries(W(zz.hol)).forEach(([k,w])=>hol[k]+=w*(v-3)*.8)});
+ /* subjects */
+ const subj={};Object.keys(SUBJ).forEach(s=>subj[s]={c:0,n:0,ms:0});
+ st.ans.filter(a=>a.type==='quiz').forEach(a=>{const s=subj[a.subj];s.n++;s.c+=a.ok?1:0;s.ms+=a.ms});
+ Object.values(subj).forEach(s=>{s.p=s.n?Math.round(s.c/s.n*100):0;s.avg=s.n?Math.round(s.ms/s.n/1000):0});
+ const SH={Maths:'hI0.6 hC0.6 hR0.4',Science:'hI1 hR0.4',English:'hE0.5 hA0.4 hS0.3',SST:'hS0.6 hE0.5',GK:'hI0.4 hE0.3',Reasoning:'hI0.6 hC0.5'};
+ Object.entries(subj).forEach(([s,v])=>Object.entries(W(SH[s])).forEach(([k,w])=>hol[k]+=w*(v.p-50)/50));
+ hol.hS+=(sc.em-50)/25;hol.hE+=(sc.E-50)/40;hol.hA+=(sc.O-50)/40;hol.hC+=(sc.C-50)/50;
+ /* consistency (disguised repeats) */
+ const groups={sr:['H4','B5','S5','R6'],em:['D1','D5','S7'],mo:['B5','D7','R6','H4'],C:['H1','B7','R2']};
+ const sds=[];const incons=[];
+ Object.entries(groups).forEach(([k,ids])=>{const xs=(per[k]||[]).filter(x=>ids.includes(x.id)).map(x=>x.p);if(xs.length>=3){const m=xs.reduce((a,b)=>a+b)/xs.length;const sd=Math.sqrt(xs.reduce((a,b)=>a+(b-m)**2,0)/xs.length);sds.push(sd);if(sd>.38)incons.push(k)}});
+ const sdAvg=sds.length?sds.reduce((a,b)=>a+b)/sds.length:0;
+ const lies=st.ans.filter(a=>a.f==='lie').length;
+ const choiceAns=st.ans.filter(a=>a.type==='choice'&&!a.to&&a.max);
+ const ideal=choiceAns.filter(a=>{const ks=Object.keys(a.max).filter(k=>!HK.includes(k)&&k!=='r');return ks.length&&ks.every(k=>(a.w[k]||0)>=a.max[k])}).length;
+ const idealRate=choiceAns.length?ideal/choiceAns.length:0;
+ const rushN=st.ans.filter(a=>a.len&&!a.to&&a.ms<Math.max(1500,a.len*18)).length;
+ let cons=Math.round(100-sdAvg*130-lies*14-(idealRate>.8?12:0)-Math.max(0,rushN-3)*4);cons=Math.max(20,Math.min(100,cons));
+ /* decision profile */
+ const ch=st.ans.filter(a=>(a.type==='choice'||a.type==='doors'||a.type==='conseq')&&!a.to);
+ const msArr=ch.map(a=>a.ms).sort((a,b)=>a-b);const med=msArr.length?msArr[Math.floor(msArr.length/2)]:0;
+ const info=st.ans.filter(a=>a.f==='info').length;const froze=st.ans.filter(a=>a.f==='froze').length;
+ const timed=st.ans.filter(a=>['H1','B7','R2'].includes(a.id));const timedMs=timed.filter(a=>!a.to).map(a=>a.ms);
+ const quits=st.ans.filter(a=>a.f==='quit').length;const blames=st.ans.filter(a=>a.f==='blame').length;
+ const r1=st.ans.find(a=>a.id==='R1');const shortcut=st.ans.find(a=>a.id==='B7')?.f==='shortcut';
+ const method=st.ans.find(a=>a.id==='B2');const meth=method?method.style:'';
+ const doors=st.ans.filter(a=>a.type==='doors');const riskN=doors.filter(a=>a.i===1).length+(shortcut?1:0)+(st.ans.find(a=>a.id==='R2')?.i===1?1:0);
+ const voice=st.ans.find(a=>a.id==='R8');const rank=st.ans.find(a=>a.id==='P2');const wall=st.ans.find(a=>a.id==='P1');
+ const holSorted=HK.slice().sort((a,b)=>hol[b]-hol[a]);
+ /* counsellor flag */
+ const lowEm=['D1','D5'].every(id=>{const a=st.ans.find(x=>x.id===id);return a&&(a.w.em||0)<0});
+ const supFlag=st.ans.filter(a=>a.f==='sup:No one').length>=2;
+ const care=(quits>=3)||(quits>=2&&sc.ST<35)||(lowEm&&sc.em<30)||(sc.sr<20&&st.ans.filter(a=>(a.w&&a.w.sr||0)<=-2).length>=3);
+ /* typed answers: careful keyword + length heuristic (low weight, lower confidence) */
+ const texts=st.ans.filter(a=>a.type==='text');const tx={};
+ const EMW=['sorry','with you','here for you','i am here','im here','i\'m here','i’m here','always there','dont worry','do not worry','don\'t worry','don’t worry','worry','help','care','friend','brother','sister','buddy','miss','hug','pray','okay','ok?','are you ok','talk','listen','support','together','get well','feel better','be strong','stay strong','strong','love','you can tell me','tell me','what happened','how is','how are','i understand','take care','call me','tension','hope','courage','all will be fine','everything will be','alright'];
+ const GROW=['again','try','learn','practice','practise','improve','next time','keep going','never give up','do not give up','dont give up','don\'t give up','don’t give up','not give up','believe','brave','courage','smile','dream','goal','hard work','work hard','fear','confident','confidence','step by step','prepare','one day','i will do it','i can do it','proud'];
+ const NEG=['i cant','i can not','i cannot','i can\'t','i can’t','cannot do','can not do','not possible','impossible','useless','hopeless','worthless','no use','hate','stupid','i give up','i gave up','want to give up','i quit','i will quit','i am a failure','i am bad at','i am weak'];
+ texts.forEach(a=>{const t=(a.txt||'').toLowerCase();const hit=l=>l.filter(w=>t.includes(w.toLowerCase())).length;const words=t.split(/\s+/).filter(Boolean).length;
+  const r={txt:a.txt,words,em:hit(EMW),gr:hit(GROW),neg:hit(NEG),q:/[?？]/.test(t)};tx[a.kind]=r;
+  if(!a.txt)return;
+  if(a.kind==='em'){const v=Math.min(2,r.em*.7+(r.q?.5:0)+(words>=8?.5:0));sum.em+=v;mx.em+=2;ev.em.push({v:v>=1?1:-0.5,t:v>=1?`In your message to Aarav, you wrote caring words: “${esc(a.txt.slice(0,80))}”`:`Your message to Aarav was short and direct: “${esc(a.txt.slice(0,60))}”`})}
+  if(a.kind==='story'){const v=Math.min(2,r.gr*.8+(words>=8?.5:0))-r.neg;sum.mo+=v;mx.mo+=2;mn.mo+=-1;if(r.gr)ev.mo.push({v:1,t:`In your stage story, you wrote: “${esc(a.txt.slice(0,80))}”`});if(r.neg)ev.ST.push({v:-1,t:`In your story, you wrote: “${esc(a.txt.slice(0,80))}”`})}
+ });
+ KEYS.forEach(k=>{sc[k]=mx[k]>mn[k]?Math.round((sum[k]-mn[k])/(mx[k]-mn[k])*100):50});
+ const care2=texts.some(a=>a.txt&&['kill myself','killing myself','suicide','want to die','wanna die','end my life','end it all','hurt myself','harm myself','cut myself','self harm','no reason to live','do not want to live','dont want to live','don\'t want to live','better off dead','die'].some(w=>a.txt.toLowerCase().includes(w)));
+ const persona=personaOf(sc,holSorted);
+ /* confidence per trait: number of independent scenes + spread */
+ const conf={};KEYS.forEach(k=>{const xs=(per[k]||[]).map(x=>x.p);const n=xs.length;let sd=0;if(n>1){const m=xs.reduce((a,b)=>a+b)/n;sd=Math.sqrt(xs.reduce((a,b)=>a+(b-m)**2,0)/n)}conf[k]={n,sd:Math.round(sd*100)/100,c:n>=4&&sd<.32?'s':n>=3&&sd<.42?'m':'w'}});
+ /* reading-speed sanity check: too fast for the amount of text */
+ const rushed=st.ans.filter(a=>a.len&&!a.to&&a.ms<Math.max(1500,a.len*18)).length;
+ const rushedQ=st.ans.filter(a=>a.type==='quiz'&&a.ms<1800).length;
+ const anger=['H4','B5','S5','R6'].map(id=>st.ans.find(a=>a.id===id)).filter(Boolean).map(a=>a.ev);
+ return {v:1,name:st.name,cls:st.cls,lv:st.lv,date:new Date().toISOString().slice(0,10),mins:Math.round((Date.now()-st.start)/60000),
+  sc,hol,holSorted,subj,ev,cons,incons,lies,idealRate:Math.round(idealRate*100),med,info,froze,timedMs,quits,blames,r1:r1?{f:r1.f,ev:r1.ev}:null,shortcut,meth,riskN,
+  doors:doors.map(a=>({id:a.id,i:a.i,win:a.win})),voice:voice?voice.txt:'',rank:rank?rank.ord.map(i=>S.find(s=>s.id==='P2').o[i][3]):[],wall:wall?wall.txt:'',rate:st.rate,care:care||care2,care2,supFlag,tx,persona,sup:st.ans.filter(a=>a.f&&a.f.startsWith('sup:')).map(a=>a.f.slice(4)),conf,rushed,rushedQ,anger,mood:st.mood||0,energy:st.energy||0,evAll:st.ans.filter(a=>a.ev).map(a=>a.ev)}}
+
+function personaOf(sc,hs){const t=[['O','💡','Calm Explorer','a mind that loves to discover and understand new things'],['C','🛡️','Trusted Captain','gets the job done with planning and responsibility'],['E','🔥','Fiery Leader','steps forward and brings people together'],['em','💖','Heart Connector','feels the pain of others and reaches out to help'],['sr','🌊','Patient Warrior','stays calm even in a storm'],['mo','🚀','Unstoppable','gets back up after every fall'],['ss','🤝','Heart of the Team','brings people together and settles fights']];
+ const best=t.slice().sort((a,b)=>sc[b[0]]-sc[a[0]]);const h=hs[0];let [k,e,n,d]=best[0];
+ if(h==='hI'&&(k==='O'||sc.O>60)){n='Logic Detective';e='🔍';d='reaches the truth through evidence, patterns and questions'}
+ else if(h==='hA'&&sc.O>=55){n='Dream Builder';e='🎨';d='turns imagination into real things'}
+ else if(h==='hE'&&sc.E>=55){n='Stage Star';e='🌟';d='makes an impact by speaking, persuading and leading'}
+ return {k,e,n,d,second:best[1][2]}}
+
+/* =========================================================================
+   REPORT
+   ========================================================================= */
+const lvl=v=>v>=67?['h','Strong']:v>=40?['m','Growing']:['l','Needs attention'];
+const lvlTxt=(k,v)=>DESC[k][v>=67?'h':v>=40?'m':'l'];
+function meter(label,v,c,cf){v=Math.max(0,Math.min(100,Math.round(v)));return `<div class="m"><span>${label}${cf?`<br><span class="small">🔎 ${cf}</span>`:''}</span><div class="tr"><b style="--c:${c||'#ff7ac6'}" data-w="${v}"></b></div><span>${v}</span></div>`}
+const CFT={s:'Strong signal',m:'Moderate confidence',w:'Needs more evidence'};
+const colr=v=>v>=67?'#1fbf7a':v>=40?'#ffc94d':'#ff5d73';
+function measures(R){const s=R.sc;const cf=k=>R.conf&&R.conf[k]?CFT[R.conf[k].c]+' · '+R.conf[k].n+' scenes':'';
+ const holV=k=>Math.max(5,Math.min(98,50+R.hol[k]*5));
+ const speed=Math.max(0,Math.min(100,100-(R.med-3000)/120));
+ const ownV=R.r1?{own:90,hide:55,blame:20}[R.r1.f]||50:50;
+ const press=Math.max(0,100-R.froze*34-(R.timedMs&&R.timedMs.length?Math.max(0,(R.timedMs.reduce((a,b)=>a+b,0)/R.timedMs.length-9000)/150):0));
+ const grp=(t,rows)=>`<div class="dd"><h4>${t}</h4><div class="mt" style="margin-top:8px">${rows.join('')}</div></div>`;
+ const sub=Object.entries(R.subj).filter(([,v])=>v.n);
+ return grp('📚 Subjects (% correct)',sub.map(([k,v])=>meter(SUBJ[k],v.p,colr(v.p),`${v.c}/${v.n} correct · avg ${v.avg}s`)))+
+ grp('🧩 Big Five personality',['O','C','E','A','ST'].map(k=>meter(B5[k][2]+' '+B5[k][0],s[k],'#ff7ac6',cf(k))))+
+ grp('💓 Emotional intelligence (Goleman)',['sa','sr','mo','em','ss'].map(k=>meter(EI[k][2]+' '+EI[k][0],s[k],'#2fe3c8',cf(k))))+
+ grp('🛂 Career interests (Holland RIASEC)',R.holSorted.map(k=>meter(HOL[k][0]+' · '+HOL[k][1],holV(k),HOL[k][3])))+
+ grp('🌡️ Temperament',[meter('🌊 Control over anger and irritation',s.sr,colr(s.sr),cf('sr')),meter('🧘 Steadiness under pressure',s.ST,colr(s.ST),cf('ST')),meter('🔥 Never giving up',s.mo,colr(s.mo),cf('mo'))])+
+ grp('⚖️ Decisions and risk',[meter('🎲 Willingness to take risks',s.r,'#ffc94d',cf('r')+' · a style, not good or bad'),meter('⚡ Decision speed',speed,'#8ab4ff','higher = quick, lower = thoughtful'),meter('🔎 Getting information first',R.info/3*100,'#8ab4ff',R.info+'/3 chances'),meter('⏱️ Deciding against the clock',press,colr(press),R.froze+' times ran out of time'),meter('🙋 Owning up to mistakes',ownV,colr(ownV),'based on the evening outcome')])+
+ grp('🧠 Thinking style',[`<p><b>${thinkTxt(R)[0]}</b></p>`,meter('🧩 Reasoning',R.subj.Reasoning.p,colr(R.subj.Reasoning.p),'on the puzzles'),meter('💡 Openness / fresh thinking',s.O,colr(s.O),cf('O'))])+
+ grp('🌟 Values (shared by every faith and culture)',['vH','vK','vR','vF'].map(k=>meter(VAL[k][2]+' '+VAL[k][0],s[k],'#ffe27a',cf(k))))+
+ grp('🔒 How reliable this report is',[meter('Honesty and consistency of answers',R.cons,colr(R.cons),'hidden repeats + "never" questions + reading speed')])}
+function summary(R){const s=R.sc;const nameOf=k=>(B5[k]||EI[k]);
+ const cand=['O','C','A','ST','sa','sr','mo','em','ss','E','vH','vK','vR','vF'].map(k=>({k,v:s[k],t:NM(k)[2]+' '+NM(k)[0],e:evList(R,k,1)[0]||DESC[k].h}));
+ Object.entries(R.subj).filter(([,v])=>v.n&&v.p>=67).forEach(([k,v])=>cand.push({k,v:v.p,t:SUBJ[k],e:`${v.c}/${v.n} questions correct`}));
+ const top=cand.sort((a,b)=>b.v-a.v).slice(0,3);
+ const low=['O','C','A','ST','sa','sr','mo','em','ss','vH','vK','vR','vF'].map(k=>({k,v:s[k],t:NM(k)[2]+' '+NM(k)[0],e:evList(R,k,-1)[0]||DESC[k].l,tip:DESC[k].kid}));
+ Object.entries(R.subj).filter(([,v])=>v.n).forEach(([k,v])=>low.push({k,v:v.p,t:SUBJ[k],e:`${v.c}/${v.n} questions correct`,tip:SUBTIP[k]}));
+ const two=low.sort((a,b)=>a.v-b.v).slice(0,2);
+ return `<div class="sec glass"><h3>📋 At a glance</h3>
+ <p style="font-weight:800;margin-top:6px">💪 Your 3 biggest strengths</p><div class="plan">${top.map((x,i)=>`<div><b>${i+1}.</b><span><b>${x.t}</b> (${x.v}) — ${x.e}</span></div>`).join('')}</div>
+ <p style="font-weight:800;margin-top:12px">🌱 2 areas where you can grow</p><div class="plan">${two.map((x,i)=>`<div><b>${i+1}.</b><span><b>${x.t}</b> (${x.v}) — ${x.e}<br><span class="small">Small task: ${x.tip}</span></span></div>`).join('')}</div>
+ <p style="font-weight:800;margin-top:12px">🗓️ Small tasks for the next 30 days</p><div class="plan">${plan(R,two).map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div></div>`}
+function radar(R){const ks=['O','C','E','A','ST','sa','sr','mo','em','ss'];const lab={O:'Openness',C:'Conscientious',E:'Extraversion',A:'Agreeable',ST:'Stability',sa:'Self-aware',sr:'Self-control',mo:'Motivation',em:'Empathy',ss:'Social'};
+ const cx=170,cy=160,r=110,n=ks.length;const pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n;return [cx+Math.cos(a)*r*v,cy+Math.sin(a)*r*v]};
+ const grid=[.25,.5,.75,1].map(g=>`<polygon points="${ks.map((_,i)=>pt(i,g).join(',')).join(' ')}" fill="none" stroke="#ffffff22"/>`).join('');
+ const poly=ks.map((k,i)=>pt(i,Math.max(.06,R.sc[k]/100)).join(',')).join(' ');
+ return `<svg viewBox="0 0 340 320" style="width:100%;max-width:420px;display:block;margin:auto">${grid}${ks.map((k,i)=>{const [x,y]=pt(i,1.18);return `<line x1="${cx}" y1="${cy}" x2="${pt(i,1)[0]}" y2="${pt(i,1)[1]}" stroke="#ffffff18"/><text x="${x}" y="${y}" fill="#cbbfe0" font-size="11" text-anchor="middle" dominant-baseline="middle">${lab[k]}</text>`}).join('')}
+ <polygon points="${poly}" fill="#ff7ac655" stroke="#ff7ac6" stroke-width="2.5"><animate attributeName="opacity" from="0" to="1" dur="1.2s"/></polygon></svg>`}
+function evList(R,k,sign){const e=(R.ev[k]||[]).filter(x=>sign>0?x.v>0:x.v<0).map(x=>x.t);return [...new Set(e)].slice(0,4)}
+function deep(R,k,map){const v=R.sc[k];const [c,t]=lvl(v);const pos=evList(R,k,1),neg=evList(R,k,-1);
+ const cf=R.conf&&R.conf[k];const cft=cf?{s:'Strong signal',m:'Moderate confidence',w:'Needs more evidence'}[cf.c]:'';
+ return `<div class="dd"><h4>${map[k][2]} ${map[k][0]} <span class="small">(${map[k][1]})</span> <span class="lvl ${c}">${t} · ${v}</span>${cft?`<span class="lvl" title="based on ${cf.n} scenes">🔎 ${cft} · ${cf.n} scenes</span>`:''}</h4><p>${lvlTxt(k,v)}</p>
+ ${pos.length||neg.length?`<ul>${pos.map(x=>`<li>✅ ${x}</li>`).join('')}${neg.map(x=>`<li>🌱 ${x}</li>`).join('')}</ul>`:''}</div>`}
+function voiceText(R){const s=R.sc,nm=esc(R.name);const tops=['O','C','E','A','ST','sa','sr','mo','em','ss'].sort((a,b)=>s[b]-s[a]);const lows=tops.slice().reverse();
+ const nameOf=k=>(B5[k]||EI[k])[0];const fav=Object.entries(R.rate).sort((a,b)=>b[1]-a[1])[0];const favZ=fav?Z(fav[0]):null;
+ const ev1=(evList(R,tops[0],1)[0]||'');const evL=(evList(R,lows[0],-1)[0]||'');
+ const press=R.froze?'Under time pressure, you sometimes freeze':R.med<5000?'You make decisions very quickly':R.med>13000?'You stop and think before every decision':'You think things through, yet still decide on time';
+ const own=R.r1?(R.r1.f==='own'?'When things went wrong, you took responsibility for fixing them':R.r1.f==='blame'?'When things went wrong, your first instinct was to point a finger at others':'When things went wrong, you handled it, but you hesitated to say so openly'):'';
+ return `${nm}, your choices paint a clear picture: your biggest strengths are <b>${nameOf(tops[0])}</b> and <b>${nameOf(tops[1])}</b>. ${ev1?ev1+' — this is a glimpse of the real you. ':''}${favZ?`You had the most fun in the <b>${favZ.e} ${favZ.hn}</b>, and that points towards your career direction. `:''}${press}. ${own?own+'. ':''}One thing inside you is still growing: <b>${nameOf(lows[0])}</b>${evL?` (for example, ${evL})`:''}. This is not a weakness, it is your next step — and it can be learned.`}
+function riskTxt(R){const n=R.riskN;return n>=3?['Bold (likes big risks)','You are not afraid to take risks for a big reward. That is entrepreneur thinking — just learn to weigh the possible loss before every "all or nothing" choice.']:n>=1?['Balanced','You read the situation and sometimes pick the sure path, sometimes the risk — a wise balance.']:['Prefers the safe path','You choose sure, safe paths. That makes you dependable; now and then a small, well-thought-out risk can open new doors.']}
+function thinkTxt(R){return {step:['Step-by-step thinker (Sequential)','You work in order, one step at a time — this really helps in Maths, programming and accounts. Practising how to spot shortcuts and patterns will make you even faster.'],pattern:['Pattern spotter (Intuitive)','You catch the hidden pattern in the whole question — this is the high-level thinking used in research, design and Maths. When you are in a hurry, do not forget to write the steps.'],tool:['Tool user (Practical)','You make work easier by using the right tool — a real strength in technology and engineering. Keep practising mental maths alongside it.']}[R.meth]||['—','']}
+function decTxt(R){const sp=R.med<5000?'Quick':R.med>13000?'Thoughtful':'Balanced';const out=[];
+ out.push(`Decision speed: <b>${sp}</b> (about ${Math.round(R.med/1000)} seconds per decision).`);
+ out.push(R.info>=2?'You collect information or advice before deciding — the sign of a good decision-maker.':R.info===1?'Sometimes you collect information before deciding.':'You mostly decide on your own; for hard decisions, asking first will help.');
+ out.push(R.froze?`Under time pressure, you could not decide ${R.froze} time(s) — practise choosing "the first right step" when under pressure.`:'Even under time pressure, you decided on time.');
+ if(R.shortcut)out.push('In the morning you took a shortcut to save time, and its effect showed up in the evening.');
+ if(R.r1)out.push(R.r1.ev+'.');
+ return out}
+function dayNote(R){const n=[];if(R.mood&&R.mood<=2)n.push('At the start of the journey you said you were feeling a little low today');if(R.energy&&R.energy<=1)n.push('You were very tired today');if(R.rushed>=5)n.push(`Many decisions (${R.rushed}) were made very fast, maybe without reading fully`);return n.length?`<div class="note warn" style="margin-top:12px">📝 Please note: ${n.join('; ')}. On days like this, answers can come out a little different, so treat this report as "a snapshot of today" and repeat the journey on a better day.</div>`:''}
+function supKid(R){const s=R.sup||[];if(!s.length)return '';const ppl=s.filter(x=>x!=='No one');return `<p>${ppl.length?`In hard moments you turned to: <b>${[...new Set(ppl)].join(', ')}</b>. That is a strength — stay close to these people. 💛`:'You often prefer to handle hard moments on your own.'}</p>${s.includes('No one')?'<p class="small">Remember: whatever it is, sharing it with a trusted adult (parent, teacher, school counsellor) is not weakness, it is courage.</p>':''}`}
+function supTeacher(R){const s=R.sup||[];const none=s.filter(x=>x==='No one').length;return `<p>In two hidden scenes (after a hard day, and in a moment of fear) the child chose: <b>${s.join(' · ')||'—'}</b>.</p>${none>=2?'<div class="note warn">💬 Both times the child chose "No one". This is not a diagnosis, but it is a gentle sign that the child may feel alone when things are hard. A relaxed chat with the school counsellor is suggested.</div>':none===1?'<p class="small">Chose "No one" once — this can be normal; just keep an eye on it.</p>':''}`}
+function careFlag(R){return R.care2?`<div class="note warn" style="margin-top:12px">💬 Something in the child’s written words needs an adult’s attention. Please talk to the child gently today and let the school counsellor know. For help in India: Tele-MANAS 14416 (24x7, free).</div>`:R.care?`<div class="note warn" style="margin-top:12px">💬 At some moments in this journey, a pattern of giving up, deep sadness or anger showed up. This is not a label — just a signal. If you see the same at home or at school, it would be good to talk once with the school counsellor.</div>`:''}
+function plan(R,two){if(two){const t=two.map(x=>x.tip);const h=HOL[R.holSorted[0]];return [['Days 1–7',t[0]],['Days 8–14',t[1]],['Days 15–21',`${EI[['sa','sr','mo','em','ss'].sort((a,b)=>R.sc[a]-R.sc[b])[0]][0]}: ${DESC[['sa','sr','mo','em','ss'].sort((a,b)=>R.sc[a]-R.sc[b])[0]].kid}`],['Days 22–30',`A small project on your strength: ${h[2]} — find out about "${h[4][0]}" and talk for 10 minutes with someone who does this work.`],['After 90 days','Take ChronoPass 2040 again and see what has changed! 🔁']]}
+ const sub=Object.entries(R.subj).filter(([,v])=>v.n).sort((a,b)=>a[1].p-b[1].p)[0];const lowEI=['sa','sr','mo','em','ss'].sort((a,b)=>R.sc[a]-R.sc[b])[0];const lowB5=['O','C','A','ST'].sort((a,b)=>R.sc[a]-R.sc[b])[0];const h=HOL[R.holSorted[0]];
+ return [['Week 1',`${SUBJ[sub[0]]}: ${SUBTIP[sub[0]]}`],['Week 2',`${EI[lowEI][0]}: ${DESC[lowEI].kid}`],['Week 3',`${B5[lowB5][0]}: ${DESC[lowB5].kid}`],['Week 4',`A small project on your strength: ${h[2]} — for example, find out about "${h[4][0]}" and talk to someone for 10 minutes.`],['After 90 days','Take ChronoPass 2040 again and see what has changed! 🔁']]}
+function stamps(R){return R.holSorted.slice(0,3).map((k,i)=>{const h=HOL[k];return `<div class="stamp" style="--c:${h[3]};--r:${[-3,2,-1][i]}deg;animation-delay:${.3+i*.35}s"><div class="code">${h[0]}</div><b>${h[1]}</b><p class="small" style="margin:4px 0">${h[2]}</p><p style="margin:6px 0;font-weight:700">${h[4].join(' · ')}</p><a href="../#careers">See careers →</a></div>`}).join('')}
+function compare(R){const prev=load().filter(x=>x.name.toLowerCase()===R.name.toLowerCase()&&x.date<R.date);if(!prev.length)return '';const p=prev[prev.length-1];const ks=['O','C','E','A','ST','sa','sr','mo','em','ss'];
+ const ch=ks.map(k=>[k,R.sc[k]-p.sc[k]]).filter(x=>Math.abs(x[1])>=8);return `<div class="sec"><h3>📈 Compared with your last journey (${p.date})</h3>${ch.length?`<ul>${ch.map(([k,d])=>`<li>${(B5[k]||EI[k])[0]}: ${d>0?'⬆️ +':'⬇️ '}${d}</li>`).join('')}</ul>`:'<p class="small">Most things are the same as before — staying steady is a good thing too.</p>'}</div>`}
+function report(R,quiet){WARP=0;document.documentElement.style.setProperty('--zc','#ff4fa3');if(!quiet){confetti(160);sfx.win()}
+ const s=R.sc;const sub=Object.entries(R.subj).filter(([,v])=>v.n);const nextDate=new Date(Date.now()+90*864e5).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+ const strengths=['O','C','E','A','ST','sa','sr','mo','em','ss'].filter(k=>s[k]>=60).sort((a,b)=>s[b]-s[a]);const grows=['O','C','A','ST','sa','sr','mo','em','ss'].filter(k=>s[k]<45).sort((a,b)=>s[a]-s[b]);
+ const strongSub=sub.filter(([,v])=>v.p>=67).map(([k])=>SUBJ[k]);const weakSub=sub.filter(([,v])=>v.p<50).map(([k])=>SUBJ[k]);
+ const nameOf=k=>(B5[k]||EI[k]);const [rt,rd]=riskTxt(R);const [tt,td]=thinkTxt(R);
+ const consTxt=R.cons>=75?['High','Your answers felt consistent and honest all through the journey — this report is reliable.']:R.cons>=50?['Medium','Most answers were consistent; in a few places, different tendencies showed up.']:['Take note','Some answers do not match each other, or there were many "trying to look good" answers. Check this report through a conversation with the counsellor.'];
+ app.innerHTML=`<section class="scr" id="report">
+ <div class="pp"><div class="pph"><img src="../logo.webp" alt=""><div><div class="seal">FUTURE PASSPORT · 2040</div><div style="font-weight:800;font-size:1.4rem">${esc(R.name)}</div><div class="small">Class ${R.cls} · ${R.date} · Hanifa Elevate AI</div></div></div>
+ <div style="margin-top:14px"><div class="small">Personality name</div><div class="persona">${R.persona.e} ${R.persona.n}</div><div class="small">${R.persona.d} · Also a glimpse of: ${R.persona.second}</div></div>
+ <div class="badges">${ZONES.slice(1).map(z=>`<span title="${z.bn}">${z.badge}</span>`).join('')}</div>
+ <div class="row" style="margin-top:10px"><span class="chip">Holland code: <b>${R.holSorted.slice(0,3).map(k=>HOL[k][0]).join('')}</b></span><span class="chip">Answer consistency: <b>${consTxt[0]}</b></span></div></div>
+ <div class="tabs noprint"><button class="on" data-p="kid">🧒 For me</button><button data-p="par">👨‍👩‍👧 Parents</button><button data-p="tch">👩‍🏫 Teacher</button></div>
+ <div class="pane" data-p="kid">
+  ${dayNote(R)}
+  ${summary(R)}
+  <div class="sec"><h3>🔮 The voice of your inner self</h3><div class="voice">${voiceText(R)}</div>${R.voice?`<p class="small" style="margin-top:10px;text-align:center">The 2040 you said this to the you of today:</p><div class="quote">${esc(R.voice)}</div>`:''}${R.tx&&R.tx.voice&&R.tx.voice.txt?`<p class="small" style="text-align:center">And you wrote in your own words:</p><div class="quote" style="font-size:1.15rem">“${esc(R.tx.voice.txt)}”</div>`:''}</div>
+  <div class="sec glass"><h3>🧭 Map of your personality and feelings</h3>${radar(R)}<p class="small" style="text-align:center">Big Five + Goleman EI · 0–100 (higher means "showed up more", not "a better person")</p></div>
+  <div class="sec"><h3>📏 Full measurement</h3><p class="small">Every item on a 0–100 scale, with a confidence level (🔎) — how many different scenes showed the same thing.</p>${measures(R)}</div>
+  <div class="sec" hidden><h3>📚 Subject strengths</h3><div class="mt">${sub.map(([k,v])=>meter(SUBJ[k],v.p,v.p>=67?'#1fbf7a':v.p>=40?'#ffc94d':'#ff5d73')).join('')}</div><p class="small" style="margin-top:6px">These are signals based on ${sub.reduce((a,[,v])=>a+v.n,0)} questions inside the story (class level ${R.lv}), not a full exam.${strongSub.length?' Strong: '+strongSub.join(', ')+'.':''}${weakSub.length?' Needs practice: '+weakSub.join(', ')+'.':''}</p></div>
+  <div class="sec"><h3>🧩 Big Five personality — in depth</h3>${['O','C','E','A','ST'].map(k=>deep(R,k,B5)).join('')}</div>
+  <div class="sec"><h3>💓 Emotional intelligence (Goleman) — in depth</h3>${['sa','sr','mo','em','ss'].map(k=>deep(R,k,EI)).join('')}</div>
+  <div class="sec"><h3>🌟 Values — in depth</h3><p class="small">No religion or faith is measured here — only the values shared by every faith and culture.</p>${['vH','vK','vR','vF'].map(k=>deep(R,k,VAL)).join('')}</div>
+  <div class="sec"><h3>🫂 Who supports you in hard times</h3>${supKid(R)}</div>
+  <div class="sec"><h3>⚖️ Decisions, risk and your way of thinking</h3>
+   <div class="dd"><h4>🎯 Decision-making</h4><ul>${decTxt(R).map(x=>`<li>${x}</li>`).join('')}</ul></div>
+   <div class="dd"><h4>🎲 Risk style: <span class="lvl">${rt}</span></h4><p>${rd}</p><ul>${R.doors.map(d=>`<li>${d.id==='B1'?'Steel deal':'Treasure'}: ${d.i?'risky door'+(d.win?' (won the prize)':' (empty this time)'):'safe door'}</li>`).join('')}</ul></div>
+   <div class="dd"><h4>🧠 Thinking style: <span class="lvl">${tt}</span></h4><p>${td}</p><p class="small">"Thinking ability" is not a single number — here we only look at your style, not IQ.</p></div>
+   <div class="dd"><h4>🌱 Moments of anger and irritation</h4><ul>${(R.anger||[]).map(x=>`<li>${x}</li>`).join('')}</ul><p>${lvlTxt('sr',s.sr)}</p></div>
+  </div>
+  <div class="sec"><h3>💪 Your strengths</h3>${strengths.length||strongSub.length?`<ul>${strengths.map(k=>`<li><b>${nameOf(k)[2]} ${nameOf(k)[0]}:</b> ${DESC[k].h}</li>`).join('')}${strongSub.map(x=>`<li>You have a good grip on <b>${x}</b>.</li>`).join('')}</ul>`:'<p>Your strengths are balanced — no single one stands far above the rest, and all are growing together.</p>'}</div>
+  <div class="sec"><h3>🌱 Where to grow (suggestions, not labels)</h3>${grows.length||weakSub.length?`<ul>${grows.map(k=>`<li><b>${nameOf(k)[2]} ${nameOf(k)[0]}:</b> ${DESC[k].l} <i>Tip:</i> ${DESC[k].kid}</li>`).join('')}${weakSub.map(x=>`<li><b>${x}:</b> ${SUBTIP[Object.keys(SUBJ).find(k=>SUBJ[k]===x)]}</li>`).join('')}</ul>`:'<p>No big weakness showed up! Polish your lowest-scoring areas a little more.</p>'}</div>
+
+  <div class="sec"><h3>🛂 Your career visa stamps (Holland RIASEC)</h3><div class="stamps">${stamps(R)}</div><p class="small" style="margin-top:8px">Built from your wall picture, how much you enjoyed each zone, your subject strengths and your decisions. Next step: <a href="../#path">My Career Path</a> · <a href="../#session">Book a career session</a></p></div>
+  ${compare(R)}${careFlag(R)}
+ </div>
+ <div class="pane" data-p="par" hidden>
+  <div class="note warn" style="margin-top:6px">🧭 <b>This is a guidance snapshot, not a diagnosis.</b> It is based on the choices made in a one-day story. Please do not put a label on your child; use it to start a conversation, and if needed, read it together with the school counsellor.</div>${dayNote(R)}
+  ${summary(R)}
+  <div class="sec"><h3>👨‍👩‍👧 For parents: understanding ${esc(R.name)}</h3><div class="voice">${voiceText(R)}</div></div>
+  <div class="sec"><h3>🏠 What to do at home</h3><div class="plan">${['O','C','E','A','ST','sa','sr','mo','em','ss'].sort((a,b)=>s[a]-s[b]).slice(0,4).map(k=>`<div><b>${nameOf(k)[2]}</b><span><b>${nameOf(k)[0]}:</b> ${DESC[k].par}</span></div>`).join('')}</div></div>
+  <div class="sec"><h3>👏 What to praise</h3><ul>${(strengths.length?strengths:['O','C','E','A','ST','sa','sr','mo','em','ss'].sort((a,b)=>s[b]-s[a]).slice(0,2)).slice(0,3).map(k=>`<li><b>${nameOf(k)[0]}:</b> ${(evList(R,k,1)[0]||DESC[k].h)}</li>`).join('')}</ul></div>
+  <div class="sec"><h3>📚 Help with studies</h3><ul>${sub.sort((a,b)=>a[1].p-b[1].p).slice(0,2).map(([k])=>`<li><b>${SUBJ[k]}:</b> ${SUBTIP[k]}</li>`).join('')}</ul></div>
+  <div class="sec"><h3>🧭 Career direction</h3><p>Holland code <b>${R.holSorted.slice(0,3).map(k=>HOL[k][0]).join('')}</b>: ${R.holSorted.slice(0,3).map(k=>HOL[k][1]+' ('+HOL[k][2]+')').join('; ')}. Treat this as the start of a conversation, not a final decision. Introduce your child to people who work in these fields.</p></div>
+  <div class="note">Next journey: around <b>${nextDate}</b> (3 months from now) — to see what has changed.</div>${careFlag(R)}
+ </div>
+ <div class="pane" data-p="tch" hidden>
+  <div class="sec"><h3>👩‍🏫 Summary for the teacher</h3><div class="tw"><table><tr><th>Area</th><th>Score</th><th>Level</th></tr>${['O','C','E','A','ST'].map(k=>`<tr><td>${B5[k][0]}</td><td>${s[k]}</td><td>${lvl(s[k])[1]}</td></tr>`).join('')}${['sa','sr','mo','em','ss'].map(k=>`<tr><td>EI · ${EI[k][0]}</td><td>${s[k]}</td><td>${lvl(s[k])[1]}</td></tr>`).join('')}${sub.map(([k,v])=>`<tr><td>${SUBJ[k]}</td><td>${v.c}/${v.n}</td><td>${v.p}% · avg ${v.avg}s</td></tr>`).join('')}</table></div></div>
+  <div class="sec"><h3>🫂 Support network</h3>${supTeacher(R)}</div>
+  <div class="sec"><h3>🌟 Values</h3><div class="tw"><table><tr><th>Value</th><th>Score</th><th>Confidence</th></tr>${['vH','vK','vR','vF'].map(k=>`<tr><td>${VAL[k][0]}</td><td>${s[k]}</td><td>${R.conf&&R.conf[k]?CFT[R.conf[k].c]:''}</td></tr>`).join('')}</table></div></div>
+  <div class="sec"><h3>🔎 Reliability of answers</h3><p>Consistency score: <b>${R.cons}</b> (${consTxt[0]}). ${consTxt[1]}</p><ul><li>Differences in the hidden repeat scenes: ${R.incons.length?R.incons.map(k=>(B5[k]||EI[k])[0]).join(', '):'No big difference'}</li><li>"Socially ideal" (never) answers: ${R.lies}/2</li><li>Picked the most ideal option every time: ${R.idealRate}%</li><li>Very fast (probably unread) answers: ${R.rushed||0} decisions, ${R.rushedQ||0} questions</li><li>Mood at the start: ${R.mood||'—'}/5 · Energy: ${R.energy||'—'}/4</li><li>Average decision time: ${Math.round(R.med/1000)}s · Timed out: ${R.froze} · Giving-up choices: ${R.quits} · Blaming choices: ${R.blames}</li></ul></div>
+  ${R.tx?`<div class="sec"><h3>✍️ The child’s written answers</h3><ul>${[['em','Message to Aarav'],['story','Stage story'],['voice','Message to self']].map(([k,l])=>R.tx[k]?`<li><b>${l}:</b> ${R.tx[k].txt?esc(R.tx[k].txt):'<i>(skipped)</i>'} <span class="small">· ${R.tx[k].words} words${k==='em'?' · caring words: '+R.tx[k].em:''}</span></li>`:'').join('')}</ul><p class="small">The analysis of written answers is based only on words and length, so it is low-confidence — please read them yourself.</p></div>`:''}
+  ${trCompare(R)}
+  <div class="sec"><h3>🧾 Evidence: the child’s own choices</h3><ul class="small">${R.evAll.map(x=>`<li>${x}</li>`).join('')}${R.rank.length?`<li>Holiday ranking: ${R.rank.join(' → ')}</li>`:''}<li>Zone enjoyment (1–5): ${Object.entries(R.rate).map(([k,v])=>Z(k).hn+' '+v).join(', ')}</li></ul></div>
+  ${careFlag(R)}
+ </div>
+ <div class="note" style="margin-top:16px">ℹ️ This is a <b>guidance tool</b>, not a clinical or psychological test. It is best read together with the school counsellor. No IQ number is given. Data stays only on this device.</div>
+ <div class="row noprint" style="justify-content:center;margin-top:16px"><button class="btn" onclick="print()">🖨️ Print Passport / PDF</button><button class="btn ghost" id="again">🔁 New journey</button><button class="btn ghost" id="tv">👩‍🏫 All Passports</button></div>
+ </section>`;
+ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.dataset.p!==b.dataset.p);animBars()});
+ $('#again').onclick=()=>{curZone=null;home()};$('#tv').onclick=teacher;scrollTo(0,0);setTimeout(animBars,200)}
+function animBars(){document.querySelectorAll('.tr b').forEach(b=>b.style.width=b.dataset.w+'%')}
+
+/* ---------------- teacher rating (pilot mode) ---------------- */
+const TRK=['O','C','E','A','ST','sa','sr','mo','em','ss'];
+function trIdx(R){return load().findIndex(x=>x.name===R.name&&x.date===R.date&&x.mins===R.mins&&x.cons===R.cons)}
+function trCompare(R){const all=load();const idx=trIdx(R);const tr=(idx>=0&&all[idx].tr)||R.tr;
+ let h=`<div class="sec"><h3>🧪 Match with the teacher’s view (Pilot)</h3><p class="small">You see this child every day. Rate each trait from 1 to 5 and see how closely the report matches your view. Doing this for ~30 children helps check how accurate the test is (it also goes into the CSV).</p>`;
+ if(tr){const rows=TRK.map(k=>{const t=(tr[k]-1)*25,d=Math.abs(t-R.sc[k]);return [k,t,d]});const mad=Math.round(rows.reduce((a,r)=>a+r[2],0)/rows.length);const agree=Math.max(0,100-mad*2);
+  h+=`<div class="tw"><table><tr><th>Trait</th><th>Report</th><th>Teacher</th><th>Gap</th></tr>${rows.map(([k,t,d])=>`<tr><td>${(B5[k]||EI[k])[0]}</td><td>${R.sc[k]}</td><td>${t}</td><td>${d>30?'⚠️ ':''}${d}</td></tr>`).join('')}</table></div><p style="margin-top:6px">Agreement: <b>${agree}%</b>${agree>=70?' — the report closely matches your view.':agree>=50?' — some things match; talk with the child about the ⚠️ items.':' — there is a big gap; read this report with care.'}</p>`}
+ if(idx>=0)h+=`<details${tr?'':' open'} style="margin-top:8px"><summary style="cursor:pointer;font-weight:800">${tr?'Change rating':'✏️ Give your rating'}</summary><div class="mt" style="margin-top:8px">${TRK.map(k=>`<label class="m" style="grid-template-columns:170px 1fr 30px"><span>${(B5[k]||EI[k])[0]}</span><input type="range" min="1" max="5" value="${tr?tr[k]:3}" data-k="${k}" oninput="this.nextElementSibling.textContent=this.value"><span>${tr?tr[k]:3}</span></label>`).join('')}</div><button class="btn" style="margin-top:10px" onclick="saveTR(${idx})">💾 Save rating</button></details>`;
+ return h+'</div>'}
+function saveTR(i){const all=load();const tr={};document.querySelectorAll('input[type=range][data-k]').forEach(x=>tr[x.dataset.k]=+x.value);all[i].tr=tr;saveAll(all);report(all[i],1);setTimeout(()=>{const b=document.querySelector('.tabs button[data-p=tch]');b&&b.click()},50)}
+
+/* ---------------- teacher / class overview ---------------- */
+function teacher(){const all=load();WARP=0;
+app.innerHTML=`<section class="scr glass"><h2>👩‍🏫 Class overview (on this device)</h2><p class="small" style="margin:6px 0 12px">A summary of every child who took the journey on this phone or computer. Data is not sent anywhere.</p>
+${all.length?`<div class="tw"><table><tr><th>Name</th><th>Class</th><th>Date</th><th>Personality</th><th>Holland</th><th>Subject avg</th><th>Consistency</th><th></th></tr>${all.map((r,i)=>{const sb=Object.values(r.subj).filter(v=>v.n);const av=sb.length?Math.round(sb.reduce((a,v)=>a+v.p,0)/sb.length):0;return `<tr><td>${esc(r.name)}${r.care||r.supFlag?' 💬':''}</td><td>${r.cls}</td><td>${r.date}</td><td>${r.persona.e} ${r.persona.n}</td><td>${r.holSorted.slice(0,3).map(k=>HOL[k][0]).join('')}</td><td>${av}%</td><td>${r.cons}</td><td><button class="ib" data-i="${i}">Open</button></td></tr>`}).join('')}</table></div>
+<p class="small" style="margin-top:8px">💬 = a chat with the counsellor is suggested</p>
+<div class="row" style="margin-top:14px"><button class="btn" id="csv">⬇️ Download CSV</button><button class="btn ghost" id="clr">🗑️ Delete all</button><button class="btn ghost" id="hm">← Back</button></div>`:`<p>No Passports yet.</p><div class="row" style="margin-top:12px"><button class="btn" id="hm">← Back</button></div>`}</section>`;
+$('#hm').onclick=home;document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{ST0=null;report(all[+b.dataset.i])});
+if($('#csv'))$('#csv').onclick=()=>{const ks=['O','C','E','A','ST','sa','sr','mo','em','ss'];const head=['name','class','date','persona','holland',...ks,'honesty','kindness','responsibility','fairness','support',...Object.keys(SUBJ),'consistency','counsellor_note','mood','energy','rushed',...ks.map(k=>'teacher_'+k)];
+ const rows=all.map(r=>[r.name,r.cls,r.date,r.persona.n,r.holSorted.slice(0,3).map(k=>HOL[k][0]).join(''),...ks.map(k=>r.sc[k]),r.sc.vH,r.sc.vK,r.sc.vR,r.sc.vF,(r.sup||[]).join(' / '),...Object.keys(SUBJ).map(k=>r.subj[k].n?r.subj[k].p:''),r.cons,r.care||r.supFlag?'yes':'',r.mood||'',r.energy||'',r.rushed||0,...ks.map(k=>r.tr?(r.tr[k]-1)*25:'')]);
+ const csv='\ufeff'+[head,...rows].map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='chronopass-2040-class.csv';a.click()};
+if($('#clr'))$('#clr').onclick=()=>{if(confirm('Delete all Passports on this device?')){saveAll([]);teacher()}}}
+
+/* test hook: ?demo=auto plays random answers (for checking) */
+home();
+</script>
+</body>
+</html>
